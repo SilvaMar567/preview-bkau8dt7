@@ -1,0 +1,1770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ridgeline Roofing · Roof replacement in Ottawa (Concept site)</title>
+<meta name="description" content="Concept site: a one-page website for a fictional Ottawa roofing company. Run the storm test, compare materials and get a roof estimate in days and dollars.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ridgeline Roofing · Concept site by Ottawa Web SEO">
+<meta property="og:description" content="One roof. Thirty winters. A concept one-page website for Ottawa roofers.">
+<meta property="og:url" content="https://silvamar567.github.io/preview-bkau8dt7/roofing/">
+<meta property="og:image" content="https://silvamar567.github.io/preview-bkau8dt7/roofing/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ridgeline Roofing, a concept roofing website by Ottawa Web SEO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0D10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="preload" as="image" href="assets/hero.jpg" imagesrcset="assets/m/hero-1280.jpg 1280w, assets/m/hero-1800.jpg 1800w, assets/hero.jpg 2560w" imagesizes="(max-width:600px) 144vw, (max-width:1000px) 105vw, 115vw">
+<style>
+:root{
+  --night:#0B0D10; --night2:#111419; --ink:#ECE8E1; --muted:#8A9099; --copper:#C8743A; --copper2:#E0965E; --slate:#3A4048;
+  --hair:rgba(236,232,225,.12); --hair2:rgba(236,232,225,.24);
+  --disp:"Bebas Neue", Impact, "Arial Narrow", sans-serif; --sans:Inter, system-ui, sans-serif; --mono:"JetBrains Mono", ui-monospace, monospace;
+  --gut:clamp(20px,4vw,64px); --sec:clamp(96px,12vw,180px);
+  --ease:cubic-bezier(.16,1,.3,1); --ease2:cubic-bezier(.7,0,.2,1);
+  --qw:clamp(340px,27vw,400px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--night);color:var(--ink);-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;font-family:var(--sans);font-size:16px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+::selection{background:var(--copper);color:var(--night)}
+:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-variant-numeric:tabular-nums}
+.wrap{padding-inline:var(--gut);max-width:1680px;margin-inline:auto}
+.disp{font-family:var(--disp);font-weight:400;letter-spacing:.005em;line-height:.86;text-transform:uppercase;margin:0}
+.cu{color:var(--copper)}
+
+/* concept bar */
+.cbar{background:#0D0C0B;color:#EDE6DA;font:12px/1 Inter,system-ui,sans-serif;min-height:34px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px var(--gut);position:relative;z-index:60;border-bottom:1px solid rgba(237,230,218,.08)}
+.cbar__l{display:flex;align-items:center;gap:10px;min-width:0}
+.cbar__dot{width:6px;height:6px;border-radius:50%;background:#C9A25B;flex:none}
+.cbar__tag{font-family:"JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.14em;font-size:11px;color:#C9A25B}
+.cbar__txt{opacity:.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cbar a{color:#EDE6DA;text-decoration:none;white-space:nowrap;border-bottom:1px solid rgba(237,230,218,.3);padding-bottom:1px}
+.cbar a:hover{border-color:#C9A25B}
+.cbar .s{display:none}
+/* on tablets keep the part of the notice that matters: this is not a real company */
+@media (max-width:1100px){.cb1{display:none}}
+@media (max-width:380px){.cbar__tag{display:none}}
+@media (max-width:760px){.cbar .l{display:none}.cbar .s{display:inline}.cbar{padding:8px 14px;gap:10px;font-size:11.5px}.cbar__l{gap:7px}}
+
+/* loader */
+.loader{position:fixed;inset:0;z-index:100;background:var(--night);display:grid;place-items:center;transition:clip-path .5s var(--ease2);clip-path:inset(0)}
+.loader.out{clip-path:inset(0 0 100% 0);pointer-events:none}
+.loader svg{width:120px;height:60px;overflow:visible}
+.loader path{fill:none;stroke:var(--copper);stroke-width:2;stroke-dasharray:200;stroke-dashoffset:200;animation:draw .6s var(--ease) forwards}
+.loader .w{font-family:var(--disp);font-size:34px;letter-spacing:.18em;text-align:center;margin-top:14px;color:var(--ink)}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:50;height:76px;margin-bottom:-76px;transition:background .5s,transform .6s var(--ease)}
+.hdr::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(11,13,16,.75),rgba(11,13,16,0));pointer-events:none}
+.hdr.solid{background:rgba(11,13,16,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hdr.solid::before{opacity:0}
+.hdr.hide{transform:translateY(-100%)}
+.hdr__in{position:relative;display:flex;align-items:center;justify-content:space-between;height:100%;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:30px;height:16px;stroke:var(--copper);fill:none;stroke-width:2}
+.brand b{font-family:var(--disp);font-weight:400;font-size:28px;letter-spacing:.14em;line-height:1;padding-top:3px}
+.nav{display:flex;align-items:center;gap:clamp(18px,2.4vw,36px)}
+.nav a.l{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:rgba(236,232,225,.8);position:relative;padding:6px 0}
+.nav a.l::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--copper);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+.nav a.l:hover{color:var(--ink)}.nav a.l:hover::after{transform:scaleX(1);transform-origin:left}
+.tel{font-family:var(--mono);font-size:12px;text-decoration:none;color:var(--ink)}
+@media (max-width:1000px){.nav a.l{display:none}}
+@media (max-width:520px){.hdr .btn{display:none}.brand b{font-size:24px}}
+
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;gap:14px;padding:15px 24px;border:1px solid var(--copper);border-radius:999px;background:var(--copper);color:var(--night);font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;overflow:hidden;isolation:isolate;transition:color .45s var(--ease),transform .2s}
+.btn::before{content:"";position:absolute;inset:-1px;background:var(--ink);border-radius:inherit;clip-path:circle(0% at var(--mx,50%) var(--my,50%));transition:clip-path .6s var(--ease);z-index:-1}
+.btn:hover::before{clip-path:circle(150% at var(--mx,50%) var(--my,50%))}
+.btn .ar{transition:transform .45s var(--ease)}
+.btn:hover .ar{transform:translateX(4px)}
+.btn:active{transform:scale(.97)}
+.btn--ghost{background:transparent;color:var(--ink);border-color:var(--hair2)}
+.btn--ghost:hover{color:var(--night)}
+@media (hover:none){.btn:hover::before{clip-path:circle(0% at 50% 50%)}.btn--ghost:hover{color:var(--ink)}}
+.btn--sm{padding:11px 18px;font-size:11px}
+
+/* reveals */
+.js [data-r="up"]{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform 1.2s var(--ease);transition-delay:var(--d,0s)}
+.js [data-r="up"].in{opacity:1;transform:none}
+.js [data-r="mask"]{overflow:hidden;display:block}
+.js [data-r="mask"]>span{display:block;transform:translateY(102%) skewY(4deg);transform-origin:0 100%;transition:transform 1.1s var(--ease);transition-delay:var(--d,0s)}
+.js [data-r="mask"].in>span{transform:none}
+.js [data-r="wipe"]{clip-path:inset(0 100% 0 0);transition:clip-path 1.4s var(--ease2);transition-delay:var(--d,0s)}
+.js [data-r="wipe"].in{clip-path:inset(0 0 0 0)}
+.js [data-r="photo"]{clip-path:inset(100% 0 0 0);transition:clip-path 1.5s var(--ease2);transition-delay:var(--d,0s)}
+.js [data-r="photo"].in{clip-path:inset(0 0 0 0)}
+.js [data-r="photo"] img{transform:scale(1.06);transition:transform 2.6s var(--ease);transition-delay:var(--d,0s)}
+.js [data-r="photo"].in img{transform:none}
+
+/* placeholder */
+.ph{position:relative;overflow:hidden;background:
+  radial-gradient(90% 70% at 78% 18%,rgba(200,116,58,.28),transparent 60%),
+  radial-gradient(70% 90% at 12% 100%,rgba(58,64,72,.9),transparent 70%),
+  linear-gradient(170deg,#1A1E24,#0C0E11)}
+.ph::before{content:"";position:absolute;inset:0;opacity:.5;mix-blend-mode:soft-light;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.ph::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(236,232,225,.04) 0 1px,transparent 1px 22px)}
+.ph__cap{position:absolute;left:14px;bottom:12px;z-index:1;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(236,232,225,.5)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}
+
+/* ============ STORM TEST (hero) ============ */
+.storm{position:relative;height:560vh;background:var(--night)}
+.storm__stage{position:sticky;top:0;height:100vh;height:100svh;min-height:600px;overflow:hidden}
+.storm__shake{position:absolute;inset:-14px;will-change:transform}
+.storm__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:64% 50%;will-change:filter}
+.storm__tint{position:absolute;inset:0;pointer-events:none}
+.storm canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.storm__flash{position:absolute;inset:0;background:#DDE6F2;mix-blend-mode:overlay;opacity:0;pointer-events:none}
+.storm__grad{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,13,16,.72) 0%,rgba(11,13,16,.25) 38%,transparent 60%),linear-gradient(0deg,rgba(11,13,16,.85) 0%,transparent 36%);pointer-events:none}
+.storm__word{position:absolute;left:0;top:34%;white-space:nowrap;font-family:var(--disp);font-size:clamp(120px,22vw,380px);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(236,232,225,.22);pointer-events:none;will-change:transform}
+.storm__copy{position:absolute;left:var(--gut);bottom:max(48px,6vh);right:calc(var(--gut) * 2 + var(--qw) + 24px);display:flex;justify-content:space-between;align-items:flex-end;gap:32px}
+.storm h1{font-size:clamp(64px,9.6vw,180px)}
+.storm h1 .cu{display:block}
+.storm__sub{max-width:380px;color:rgba(236,232,225,.82);margin:22px 0 24px;font-size:16px}
+.storm__ctas{display:flex;gap:14px 22px;flex-wrap:wrap;align-items:center}
+.tlink{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:rgba(236,232,225,.8);position:relative;padding:6px 0}
+.tlink::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--copper);transform:scaleX(.3);transform-origin:left;transition:transform .5s var(--ease)}
+.tlink:hover{color:var(--ink)}.tlink:hover::after{transform:scaleX(1)}
+.hint{display:flex;align-items:center;gap:12px;white-space:nowrap;margin-top:18px}
+.hint i{width:1px;height:42px;background:rgba(236,232,225,.2);position:relative;overflow:hidden}
+.hint i::after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--copper);animation:drip 1.8s var(--ease) infinite}
+@keyframes drip{to{top:110%}}
+/* readout */
+.ro{position:absolute;right:var(--gut);top:clamp(96px,14vh,140px);width:min(300px,34vw);border-top:1px solid var(--hair2);font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.ro__h{display:flex;justify-content:space-between;gap:14px;padding:10px 0;color:var(--muted);border-bottom:1px solid var(--hair)}
+.ro__h b{color:var(--copper);font-weight:500}
+.ro__r{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:9px 0;border-bottom:1px solid var(--hair)}
+.ro__r span{color:var(--muted)}
+.ro__r b{font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums;text-align:right;min-width:9ch}
+.ro__bar{grid-column:1/-1;height:2px;background:rgba(236,232,225,.08);position:relative;overflow:hidden}
+.ro__bar i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(var(--v,0))}
+.ro__r.status b{color:var(--copper)}
+/* rail */
+.rail{position:absolute;left:var(--gut);top:clamp(96px,14vh,140px);display:flex;flex-direction:column;gap:2px}
+.rail button{display:flex;align-items:center;gap:12px;background:none;border:0;padding:6px 0;cursor:pointer;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(236,232,225,.7);transition:color .4s}
+.rail button i{width:18px;height:1px;background:currentColor;transition:width .5s var(--ease),background .4s}
+.rail button:hover{color:var(--ink)}
+.rail button.on{color:var(--ink)}
+.rail button.on i{width:42px;background:var(--copper)}
+/* stamp */
+.stamp{position:absolute;left:34%;top:clamp(120px,17vh,200px);width:clamp(240px,28vw,420px);aspect-ratio:1.9/1;background:rgba(11,13,16,.4);display:grid;place-items:center;border:3px solid var(--copper);border-radius:10px;color:var(--copper);opacity:0;pointer-events:none;transform:rotate(-8deg) scale(2.4)}
+.stamp::before{content:"";position:absolute;inset:7px;border:1px solid var(--copper);border-radius:5px}
+.stamp b{font-family:var(--disp);font-weight:400;font-size:clamp(64px,8vw,124px);line-height:.85;letter-spacing:.02em}
+.stamp small{position:absolute;bottom:14px;font-family:var(--mono);font-size:10px;letter-spacing:.2em}
+.stamp small.t{top:14px;bottom:auto}
+@media (max-width:900px){
+  .storm{height:460vh}
+  .storm__img{object-position:74% 50%}
+  .stamp{left:calc(50% - 110px);top:24%;width:220px}.stamp b{font-size:58px}
+  .storm__copy{flex-direction:column;align-items:flex-start;gap:20px;right:var(--gut);bottom:calc(max(48px,6vh) + var(--qch,390px) + 16px)}
+  .storm h1{font-size:clamp(48px,14.2vw,100px)}
+  .storm__sub,.storm__ctas{display:none}
+  .ro{top:auto;bottom:auto;top:96px;right:14px;width:auto;left:auto;font-size:9.5px;border:0;background:rgba(11,13,16,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:8px 12px;border-radius:6px}
+  .ro__h{padding:4px 0 6px}
+  .ro__r{padding:5px 0;gap:2px 10px}
+  .ro__r.opt{display:none}
+  .ro__bar{display:none}
+  .rail{top:96px;left:14px;gap:0}
+  .rail button{padding:4px 10px 4px 0;min-height:28px;min-width:48px;font-size:9.5px}
+  .rail button span{display:none}
+  .rail button.on span{display:inline}
+  .hint{display:none}
+  .storm__grad{background:linear-gradient(0deg,rgba(11,13,16,.95) 0%,rgba(11,13,16,.8) 46%,rgba(11,13,16,.35) 62%,transparent 76%)}
+}
+
+@media (min-width:901px) and (max-height:820px){.storm h1{font-size:clamp(64px,min(9.6vw,15.5vh),180px)}.storm .hint{display:none}}
+@media (max-width:900px) and (max-height:780px){.ro__r.load{display:none}.storm h1{font-size:clamp(44px,13vw,80px)}}
+
+/* ============ hero side column: storm readout + quote ticket ============ */
+.hside{position:absolute;right:var(--gut);top:clamp(96px,13vh,128px);bottom:max(48px,6vh);width:var(--qw);display:flex;flex-direction:column;justify-content:flex-start;gap:16px;pointer-events:none}
+.hside .qc{margin-top:auto}
+.hside>*{pointer-events:auto}
+@media (min-width:901px){.hside .ro{position:relative;top:auto;right:auto;width:auto;border:1px solid var(--hair);border-radius:10px;padding:0 16px;background:rgba(11,13,16,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}.hside .ro__r.status{border-bottom:0}}
+@media (min-width:901px) and (max-height:880px){.hside .ro__bar,.hside .ro__r.opt{display:none}.hside .ro__r{padding:7px 0}.hside .ro__h{padding:8px 0}}
+@media (min-width:901px) and (max-height:1080px){.storm.q-done .hside .ro{display:none}}
+@media (max-width:900px){.storm.q-done .ro{display:none}}
+@media (max-width:520px){.storm.q-done .storm__copy{visibility:hidden}}
+/* phones: the stamp takes the readout's corner when it lands, so nothing covers it */
+@media (max-width:520px){.ro{transition:opacity .35s}.storm.landed .ro{opacity:0}.stamp{left:auto;right:18px;top:98px;width:180px}.stamp b{font-size:46px}.stamp small{font-size:8.5px;bottom:11px}.stamp small.t{top:11px}}
+/* short phone screens (browser bars showing): stage buttons in a row and the readout as one strip, so the headline never lands on them */
+@media (max-width:900px) and (max-height:735px){
+  .rail{flex-direction:row;top:84px}.rail button{min-width:40px}
+  .ro{left:14px;right:14px;top:122px;display:flex;justify-content:space-between;gap:12px;padding:5px 12px}
+  .ro__h{display:none}.ro__r{display:flex;border:0;padding:0}.ro__r b{min-width:0}
+  .stamp{left:auto;right:18px;top:122px;width:150px}.stamp b{font-size:39px}.stamp small{font-size:7px;bottom:8px}.stamp small.t{top:8px}
+}
+@media (max-width:900px) and (max-height:650px){.ro{display:none}.stamp{right:14px;top:102px;width:112px}.stamp b{font-size:29px}.stamp small{display:none}.rail{top:78px}.storm h1{font-size:40px}}
+@media (min-width:521px) and (max-width:900px) and (min-height:651px) and (max-height:735px){.storm h1{font-size:44px}}
+.nb{white-space:nowrap}
+@media (max-width:900px){.hside{display:contents}}
+
+.qc{position:relative;background:rgba(11,13,16,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--hair2);border-radius:10px;padding:16px 20px 14px;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+/* wipes in with a mask, not clip-path: a mask never blocks clicks */
+.js .qc[data-r]{opacity:0;-webkit-mask:linear-gradient(#000,#000) no-repeat 0 0/100% 0%;mask:linear-gradient(#000,#000) no-repeat 0 0/100% 0%;transition:-webkit-mask-size .9s var(--ease2),mask-size .9s var(--ease2),opacity .3s}
+.js .qc[data-r].in{opacity:1;-webkit-mask-size:100% 100%;mask-size:100% 100%}
+.js .qc[data-r].seen{-webkit-mask:none;mask:none}
+.qc.qc-call{animation:qcCall 1.1s var(--ease)}
+@keyframes qcCall{0%,45%{border-color:var(--copper);box-shadow:0 0 0 4px rgba(200,116,58,.35),0 40px 80px -40px rgba(0,0,0,.8)}}
+.qc__bar{position:absolute;left:12px;right:12px;top:-1px;height:2px;background:rgba(236,232,225,.1);overflow:hidden}
+.qc__bar i{position:absolute;inset:0;background:var(--copper);transform-origin:left;transform:scaleX(var(--qp,.3333));transition:transform .9s var(--ease)}
+.qc__hd{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:11px;border-bottom:1px solid var(--hair);margin-bottom:14px}
+.qc__hd span:first-child{display:inline-flex;align-items:center;gap:9px;color:rgba(236,232,225,.8)}
+.qc__hd span:first-child::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--copper)}
+.qc__hd b{color:var(--copper);font-weight:500}
+.qc__body{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto}
+.qc__pane{grid-area:1/1;min-width:0;pointer-events:none;opacity:0;visibility:hidden;transform:translateX(16px);transition:opacity .4s var(--ease),transform .8s var(--ease),visibility 0s linear .4s}
+.qc__pane.was{transform:translateX(-16px)}
+.qc__pane.on{pointer-events:auto;opacity:1;visibility:visible;transform:none;transition:opacity .5s var(--ease) .12s,transform .9s var(--ease) .12s,visibility 0s}
+.qc__done{grid-row:1/3}
+.qc__done:not(.on){contain:size} /* an old thank-you must not keep the card tall after "Change my answers" */
+.qc__q{font-family:var(--disp);font-weight:400;font-size:clamp(30px,2.4vw,38px);line-height:.92;margin:0 0 14px;text-transform:uppercase;letter-spacing:.01em;overflow-wrap:anywhere}
+.qc__q:focus{outline:none}
+.qc__sub{display:block;margin:0 0 8px}
+.qc__grp+.qc__grp{margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;display:block}
+.chips input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid var(--hair2);border-radius:6px;font-size:14px;line-height:1.2;cursor:pointer;transition:border-color .3s,background .3s,transform .2s}
+.chips label:hover span{border-color:rgba(236,232,225,.55)}
+.chips label:active span{transform:scale(.97)}
+.chips input:checked+span{border-color:var(--copper);background:rgba(200,116,58,.16)}
+.chips input:focus-visible+span{outline:2px solid var(--copper);outline-offset:2px}
+.chips .urg span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--copper);flex:none}
+.qc__msg{min-height:19px;margin:10px 0 0;font-size:13px;line-height:1.4;color:var(--copper2)}
+.qc__fields{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px}
+.qf{display:flex;flex-direction:column;gap:0;min-width:0}
+.qf label{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.qf label em{font-style:normal;color:rgba(138,144,153,.7)}
+.qf input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--hair2);border-radius:0;padding:7px 0 6px;font-size:16px;transition:border-color .3s}
+.qf input:focus{outline:none;border-color:var(--copper)}
+.qf small{display:block;min-height:17px;padding-top:3px;font-size:11.5px;line-height:1.3;color:var(--copper2)}
+.qf.bad input{border-color:var(--copper2)}
+.qc__ft{grid-area:2/1;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;transition:opacity .3s}
+.qc.is-done .qc__ft{visibility:hidden;opacity:0}
+.qc__back{background:none;border:0;padding:10px 2px;cursor:pointer;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);transition:color .3s,opacity .3s}
+.qc__back:hover{color:var(--ink)}
+.qc__back.off{visibility:hidden;opacity:0}
+.qc .btn{padding:14px 22px}
+.rate{display:flex;align-items:center;flex-wrap:wrap;gap:4px 9px;margin:12px 0 0;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;color:rgba(236,232,225,.72)}
+.rate b{font-weight:500;color:var(--ink);font-size:12px}
+.rate .stars{letter-spacing:2px;font-size:10px}
+.rate .pill{padding:2px 7px;font-size:9px}
+.qd__ok{display:flex;justify-content:space-between;gap:10px;margin:0 0 10px}
+.qd__ok span:first-child{color:var(--copper)}
+.qd__urg{margin:0 0 10px;padding:10px 0;border-block:1px solid var(--hair)}
+.qd__tel{display:block;font-family:var(--disp);font-size:clamp(42px,3.4vw,54px);line-height:.9;color:var(--copper);text-decoration:none;letter-spacing:.01em;margin-top:4px}
+.qd__tel:hover{color:var(--copper2)}
+.qd__next{list-style:none;margin:0 0 10px;padding:0;font-size:14px;line-height:1.42;color:rgba(236,232,225,.86)}
+.qd__next li{display:flex;gap:10px;padding:3px 0}
+.qd__next li::before{content:"→";font-family:var(--mono);font-size:11px;color:var(--copper);padding-top:2px;flex:none}
+.qd__recap{margin:0;overflow-wrap:anywhere;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:9px 0;border-top:1px solid var(--hair);line-height:1.7}
+.qd__edit{background:none;border:0;padding:8px 0 4px;cursor:pointer;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);text-decoration:underline;text-decoration-color:var(--copper);text-underline-offset:5px}
+.qd__edit:hover{color:var(--copper2)}
+.qd__demo{margin:6px 0 0;font-size:12px;color:var(--muted);line-height:1.45}
+.qd__demo a{color:rgba(236,232,225,.9);text-decoration:none;border-bottom:1px solid var(--hair2);transition:border-color .3s,color .3s}
+.qd__demo a:hover{color:var(--ink);border-color:var(--copper)}
+@media (max-width:900px){
+  .qc{position:absolute;left:14px;right:14px;bottom:max(48px,6vh);margin-left:auto;max-width:460px;padding:13px 16px 12px}
+  .qc__q{font-size:28px;margin-bottom:10px}
+  .qc__hd{margin-bottom:11px;padding-bottom:9px}
+  .chips{gap:7px}
+  .chips span{padding:9px 12px;font-size:13.5px}
+  .qc__ft{margin-top:10px}
+  .qc .btn{padding:13px 20px}
+  .rate{margin-top:9px}
+}
+
+/* ============ credentials strip ============ */
+.cred{border-block:1px solid var(--hair)}
+.cred__in{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,3vw,56px);align-items:center;padding-block:clamp(28px,3.2vw,44px)}
+.cred__lab{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.cred__list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.cred__list li{padding:2px clamp(14px,1.6vw,26px);border-left:1px solid var(--hair);display:flex;flex-direction:column;gap:8px}
+.cred__list b{font-family:var(--disp);font-weight:400;font-size:clamp(24px,2.1vw,36px);line-height:.95;letter-spacing:.01em;text-transform:uppercase}
+.cred__list .mono{font-size:10px}
+.cred__list .mono i{font-style:normal;color:var(--copper)}
+@media (max-width:900px){.cred__in{grid-template-columns:1fr}.cred__list{grid-template-columns:1fr 1fr;gap:22px 0}.cred__list li:nth-child(odd){border-left:0;padding-left:0}.cred__list li:last-child{grid-column:1/-1;padding-left:0;border-left:0}}
+
+/* ============ every layer ============ */
+.lay{position:relative;height:340vh}
+.lay__pin{position:sticky;top:0;height:100vh;height:100svh;min-height:620px;overflow:hidden;display:flex;align-items:center}
+.lay__stage{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.25fr);gap:clamp(24px,4vw,72px);align-items:center;width:100%;padding-top:40px}
+.lay__h{font-size:clamp(52px,5.8vw,108px);margin-bottom:clamp(18px,2.2vw,30px)}
+.lay__tog{position:relative;display:inline-flex;border:1px solid var(--hair2);border-radius:999px;padding:3px;margin-bottom:clamp(18px,2.2vw,28px)}
+.lay__tog i{position:absolute;top:3px;bottom:3px;left:0;border-radius:999px;background:var(--copper);transform:translateX(var(--tx,3px));width:var(--tw,80px);transition:transform .7s var(--ease),width .7s var(--ease)}
+.lay__tog button{position:relative;z-index:1;background:none;border:0;border-radius:999px;padding:9px 20px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);cursor:pointer;transition:color .45s}
+.lay__tog button:hover{color:var(--ink)}
+.lay__tog button[aria-checked="true"]{color:var(--night)}
+.lay__list{list-style:none;margin:0;padding:0;border-top:1px solid var(--hair2);counter-reset:l}
+.lay__list button{width:100%;display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:12px;padding:11px 0;background:none;border:0;border-bottom:1px solid var(--hair);text-align:left;cursor:pointer;color:rgba(236,232,225,.34);transition:color .5s,padding .6s var(--ease)}
+.lay__list .n{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;transition:color .5s}
+.lay__list .t{font-size:16px;font-weight:500}
+.lay__list .w{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:rgba(138,144,153,.6)}
+.lay__list li.down button{color:rgba(236,232,225,.78)}
+.lay__list li.on button{color:var(--ink);padding-left:10px}
+.lay__list li.on .n{color:var(--copper)}
+.lay__list button:hover{color:var(--ink)}
+.lay__why{margin-top:18px;min-height:100px}
+.lay__why p{margin:8px 0 0;max-width:440px;color:rgba(236,232,225,.84);font-size:15.5px;transition:opacity .3s,transform .5s var(--ease)}
+.lay__why p.out{opacity:0;transform:translateY(6px)}
+.lay__why .mono b{color:var(--copper);font-weight:500}
+.lay__fig{margin:0;position:relative}
+.lay__fig svg{display:block;width:100%;height:auto;max-height:calc(100svh - 150px);overflow:visible;touch-action:pan-y}
+.lay__fig figcaption{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--hair);padding-top:10px}
+.lay svg .lg{cursor:pointer;will-change:transform}
+.lay svg .lg .top{transition:stroke .4s}
+.lay svg .lg.on .top{stroke:var(--copper);stroke-width:1.6}
+.lay svg .mk circle{fill:var(--night);stroke:rgba(236,232,225,.7);stroke-width:1.2;transition:fill .4s,stroke .4s}
+.lay svg .mk text{font-family:var(--mono);font-size:11px;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.lay svg .lg.on .mk circle{fill:var(--copper);stroke:var(--copper)}
+.lay svg .lg.on .mk text{fill:var(--night)}
+.lay svg .roofin{transition:opacity .6s var(--ease)}
+.lay svg .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;fill:rgba(236,232,225,.62);paint-order:stroke;stroke:#0B0D10;stroke-width:3px;stroke-linejoin:round}
+@media (max-width:900px){
+  .lay{height:300vh}
+  .lay__stage{grid-template-columns:minmax(0,1fr);gap:10px;padding-top:56px}
+  .lay__txt{display:contents}
+  .lay__txt .lab{order:1;margin-bottom:0}
+  .lay__h{order:2;font-size:clamp(42px,11.5vw,72px);margin-bottom:0}
+  .lay__fig{order:3}
+  .lay__fig svg{max-height:40svh}
+  .lay__fig figcaption,.lay svg .lbl{display:none}
+  .lay__tog{order:4;justify-self:start;margin-bottom:0}
+  .lay__list{order:5;display:flex;gap:5px;border:0}
+  .lay__list li{flex:1}
+  .lay__list button{display:block;padding:8px 0 14px;border:0;border-top:2px solid rgba(236,232,225,.16);font-size:0}
+  .lay__list li.on button{padding-left:0}
+  .lay__list .n{font-size:9.5px}
+  .lay__list .t,.lay__list .w{display:none}
+  .lay__list li.down button{border-top-color:var(--copper)}
+  .lay__why{order:6;margin-top:-12px;min-height:128px}
+  .lay__why p{font-size:14.5px}
+}
+@media (min-width:901px) and (max-height:840px){
+  .lay__stage{padding-top:20px}
+  .lay__txt .lab{margin-bottom:18px}
+  .lay__h{font-size:clamp(48px,min(5.8vw,9.4vh),108px);margin-bottom:16px}
+  .lay__tog{margin-bottom:16px}
+  .lay__list button{padding:7px 0}
+  .lay__list .t{font-size:15px}
+  .lay__why{margin-top:14px}
+}
+@media (max-width:900px) and (max-height:780px){.lay__stage{gap:6px;padding-top:24px}.lay__fig svg{max-height:34svh}}
+
+/* ============ before / after ============ */
+.ba__top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 40px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,56px)}
+.ba__frame{position:relative;aspect-ratio:16/8;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize;--pos:50%}
+.ba__frame>.ph{position:absolute;inset:0}
+.ba__after{z-index:0}
+.ba__before{z-index:1;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.ba__before .ph__cap{left:auto;right:calc(100% - var(--pos) + 14px)}
+.js .ba__frame[data-r="photo"]{clip-path:none;opacity:0;transition:opacity .8s var(--ease)}
+.js .ba__frame[data-r="photo"].in{opacity:1}
+.ba__tag{position:absolute;top:16px;z-index:3;padding:7px 11px;border-radius:99px;background:rgba(11,13,16,.88);color:var(--ink);pointer-events:none;transition:opacity .25s}
+.ba__tag.gone{opacity:0}
+.ba__tag.b{left:16px}.ba__tag.a{right:16px}
+.ba__h{position:absolute;top:0;bottom:0;left:var(--pos);z-index:4;width:0;outline:none;cursor:ew-resize}
+.ba__h::before{content:"";position:absolute;top:0;bottom:0;left:-1px;width:2px;background:var(--ink);box-shadow:0 0 0 1px rgba(11,13,16,.25)}
+.ba__h b{position:absolute;top:50%;left:0;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--night);border:1px solid var(--ink);display:grid;place-items:center;transition:transform .45s var(--ease),background .35s,border-color .35s}
+.ba__h b svg{width:26px;height:12px;stroke:var(--ink);fill:none;stroke-width:1.5;transition:stroke .35s}
+.ba__frame:hover .ba__h b,.ba__h:focus-visible b{background:var(--copper);border-color:var(--copper)}
+.ba__frame:hover .ba__h b svg,.ba__h:focus-visible b svg{stroke:var(--night)}
+.ba__h:focus-visible b{outline:2px solid var(--ink);outline-offset:4px}
+.ba__frame.drag .ba__h b{transform:scale(.9)}
+.ba__meta{display:flex;justify-content:space-between;gap:10px 18px;flex-wrap:wrap;align-items:center;margin-top:16px}
+@media (max-width:900px){.ba__frame{aspect-ratio:4/3.4}.ba__h b{width:50px;height:50px;margin:-25px 0 0 -25px}}
+
+/* ============ owner + crew ============ */
+.own__g{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,110px);align-items:end}
+.own__ph{aspect-ratio:4/5}
+.own__q{margin:0;font-size:clamp(18px,1.45vw,21px);line-height:1.55;color:rgba(236,232,225,.88);max-width:600px}
+.own__q p{margin:0 0 14px}
+.own__sig{display:flex;align-items:baseline;gap:10px 16px;flex-wrap:wrap;margin:22px 0 clamp(36px,4vw,56px)}
+.own__sig b{font-family:var(--disp);font-weight:400;font-size:46px;line-height:.9;color:var(--copper)}
+.own__crew{display:grid;grid-template-columns:clamp(140px,14vw,220px) minmax(0,1fr);gap:22px;align-items:center;padding-top:22px;border-top:1px solid var(--hair2)}
+.own__crew .ph{aspect-ratio:16/10}
+.own__crew p{margin:0 0 8px;font-size:15px;color:rgba(236,232,225,.8)}
+.own__crew p b{color:var(--ink);font-weight:500}
+@media (max-width:900px){.own__g{grid-template-columns:1fr}.own__ph{max-width:440px;aspect-ratio:4/4.4}.own__crew{grid-template-columns:116px minmax(0,1fr);gap:16px}}
+
+/* ============ sections ============ */
+.sec{padding-block:var(--sec);position:relative}
+.lab{display:flex;align-items:center;gap:14px;margin-bottom:clamp(28px,4vw,52px)}
+.lab::before{content:"";width:28px;height:1px;background:var(--copper)}
+.h2{font-size:clamp(60px,8.4vw,150px)}
+.lede{max-width:480px;color:rgba(236,232,225,.75)}
+
+/* materials ledger */
+.mat__top{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:clamp(40px,6vw,80px);flex-wrap:wrap}
+.ledger{border-top:1px solid var(--hair2)}
+.row{border-bottom:1px solid var(--hair2)}
+.row__h{width:100%;display:grid;grid-template-columns:70px 1fr repeat(3,minmax(90px,150px)) 40px;align-items:center;gap:20px;padding:clamp(18px,2.4vw,30px) 0;background:none;border:0;text-align:left;cursor:pointer}
+.row__n{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.14em}
+.row__t{font-family:var(--disp);font-size:clamp(44px,6vw,104px);line-height:.85;transition:color .4s,transform .7s var(--ease)}
+.row__h:hover .row__t,.row.open .row__t{color:var(--copper);transform:translateX(12px)}
+.meter{display:flex;flex-direction:column;gap:7px}
+.meter span{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.meter i{display:flex;gap:3px}
+.meter i b{flex:1;height:6px;background:rgba(236,232,225,.1);transition:background .5s}
+.meter i b.f{background:var(--ink)}
+.row.open .meter i b.f{background:var(--copper)}
+.row__x{width:22px;height:22px;position:relative;justify-self:end}
+.row__x::before,.row__x::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--ink);transition:transform .5s var(--ease)}
+.row__x::after{transform:rotate(90deg)}
+.row.open .row__x::after{transform:rotate(0)}
+.row__b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .7s var(--ease)}
+.row.open .row__b{grid-template-rows:1fr}
+.row__b>div{overflow:hidden}
+.row__in{display:grid;grid-template-columns:70px 1fr 1fr 1.1fr;gap:20px 32px;padding-bottom:36px}
+.row__in .ph{grid-column:4;aspect-ratio:16/10;grid-row:1/3}
+.row__in p{margin:0;color:rgba(236,232,225,.78);font-size:15px}
+.pc{list-style:none;margin:0;padding:0;font-size:14px}
+.pc li{padding:7px 0;border-bottom:1px solid var(--hair);display:flex;gap:10px;color:rgba(236,232,225,.82)}
+.pc li::before{font-family:var(--mono);font-size:11px;width:14px;flex:none;padding-top:2px}
+.pc.pro li::before{content:"+";color:var(--copper)}
+.pc.con li::before{content:"–";color:var(--muted)}
+@media (max-width:900px){
+  .row__h{grid-template-columns:1fr 24px;gap:12px}
+  .row__n{display:none}
+  .row__h .meter{display:none}
+  .row__in{grid-template-columns:1fr;padding-bottom:28px}
+  .row__in .ph{grid-column:1;grid-row:auto}
+  .row__in .meters-m{display:flex!important;gap:18px}
+  .row__in .meters-m .meter{flex:1}
+}
+.meters-m{display:none}
+
+/* estimator */
+.est{border-block:1px solid var(--hair)}
+.est__g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(40px,6vw,110px);align-items:start}
+.est .q{margin-bottom:30px}
+.est .q>.mono{display:block;margin-bottom:12px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.seg span{display:inline-flex;flex-direction:column;gap:2px;padding:12px 16px;border:1px solid var(--hair2);border-radius:6px;cursor:pointer;font-size:14px;transition:border-color .3s,background .3s,color .3s;min-width:110px}
+.seg span small{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.seg label:hover span{border-color:var(--ink)}
+.seg input:checked+span{border-color:var(--copper);background:rgba(200,116,58,.12)}
+.seg input:focus-visible+span{outline:2px solid var(--copper);outline-offset:2px}
+.wo{position:sticky;top:96px}
+.wo__draw{position:relative;border:1px solid var(--hair);background:
+  linear-gradient(var(--hair) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,var(--hair) 1px,transparent 1px) 0 0/24px 24px;background-color:rgba(11,13,16,.6)}
+.wo__draw svg{display:block;width:100%;height:auto}
+.wo__tag{position:absolute;left:14px;top:12px}
+.wo__out{display:grid;grid-template-columns:1fr auto;align-items:end;gap:20px;padding:22px 0;border-bottom:1px solid var(--hair2)}
+.wo__num{font-family:var(--disp);font-size:clamp(64px,7.4vw,128px);line-height:.85;white-space:nowrap}
+.wo__num span{color:var(--copper)}
+.wo__days{text-align:right}
+.wo__days b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(40px,4vw,64px);line-height:.9}
+.wo__note{font-size:13px;color:var(--muted);margin:14px 0 22px}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+@media (max-width:900px){.est__g{grid-template-columns:1fr}.wo{position:relative;top:0}.seg label{flex:1 1 30%;display:flex}.seg span{min-width:0;flex:1;padding:12px 11px}}
+
+/* inspection */
+.insp__g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,90px);align-items:start}
+.plan{position:relative;border:1px solid var(--hair);padding:clamp(16px,2vw,28px);background:radial-gradient(80% 80% at 50% 40%,rgba(58,64,72,.35),transparent)}
+.plan svg{display:block;width:100%;height:auto}
+.plan .roofp{fill:rgba(58,64,72,.55);stroke:rgba(236,232,225,.55);stroke-width:1.2}
+.plan .ridge{stroke:rgba(236,232,225,.55);stroke-width:1.2;fill:none}
+.plan .dim{stroke:rgba(236,232,225,.3);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.plan text{font-family:var(--mono);font-size:10px;letter-spacing:.12em;fill:var(--muted)}
+.pin{cursor:pointer}
+.pin circle.r{fill:var(--night);stroke:var(--ink);stroke-width:1.2;transition:fill .3s,stroke .3s}
+.pin circle.h{fill:transparent;stroke:none}
+.pin circle.p{pointer-events:none;fill:none;stroke:var(--copper);stroke-width:1;opacity:0;transform-box:fill-box;transform-origin:center;animation:ping 2.4s var(--ease) infinite}
+.pin text{fill:var(--ink);font-size:11px;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.pin.on circle.r,.pin:hover circle.r{fill:var(--copper);stroke:var(--copper)}
+.pin.on text{fill:var(--night)}
+.pin:focus{outline:none}.pin:focus-visible circle.r{stroke:var(--copper);stroke-width:3}
+@keyframes ping{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(2.6)}}
+.rep{border-top:1px solid var(--hair2)}
+.rep__h{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--hair)}
+.rep__ph{aspect-ratio:16/10;margin:18px 0}
+.rep__t{font-family:var(--disp);font-size:clamp(36px,3.4vw,56px);line-height:.9;margin:0 0 10px}
+.sev{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:99px;border:1px solid currentColor}
+.sev.hi{color:var(--copper)}.sev.md{color:#D9C28A}.sev.ok{color:#9FB39A}
+.rep p{color:rgba(236,232,225,.78);margin:14px 0 0}
+.rep__swap{transition:opacity .35s,transform .5s var(--ease)}
+.rep__swap.out{opacity:0;transform:translateY(8px)}
+@media (max-width:900px){.insp__g{grid-template-columns:1fr}}
+
+/* projects reel */
+.reel{position:relative}
+.reel__stick{touch-action:pan-y;position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+@media (min-width:901px) and (prefers-reduced-motion:no-preference){.reel__stick{cursor:grab;user-select:none;-webkit-user-select:none}.reel__stick.drag{cursor:grabbing}}
+.reel__track{display:flex;gap:clamp(20px,3vw,48px);padding-left:var(--gut);will-change:transform;align-items:flex-end}
+.reel__intro{flex:0 0 clamp(300px,30vw,480px);align-self:center;padding-right:2vw}
+.card{flex:0 0 auto;width:clamp(300px,46vw,760px)}
+.card:nth-child(odd){margin-bottom:6vh}
+.card .ph{aspect-ratio:16/10}
+.card:nth-child(3) .ph{aspect-ratio:4/5;width:70%}
+.card__m{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:14px;border-top:1px solid var(--hair2);margin-top:14px}
+.card__m b{font-family:var(--disp);font-weight:400;font-size:clamp(30px,2.6vw,44px);line-height:.9}
+.reel__prog{position:absolute;left:var(--gut);right:var(--gut);bottom:40px;height:1px;background:var(--hair)}
+.reel__prog i{position:absolute;inset:0;background:var(--copper);transform-origin:left;transform:scaleX(var(--p,0))}
+@media (max-width:900px){
+  .reel__stick{touch-action:auto;position:relative;height:auto;padding-block:var(--sec)}
+  .reel__track{overflow-x:auto;scroll-snap-type:x mandatory;padding-right:var(--gut);transform:none!important;-webkit-overflow-scrolling:touch;scrollbar-width:none;align-items:stretch}
+  .reel__track::-webkit-scrollbar{display:none}
+  .reel__intro{flex:0 0 78vw;scroll-snap-align:start}
+  .reel__track{scroll-padding-left:var(--gut)}
+  .card{width:80vw;scroll-snap-align:start;margin-bottom:0!important}
+  .card:nth-child(3) .ph{width:100%;aspect-ratio:16/10}
+  .reel__prog{display:none}
+}
+
+/* warranty */
+.war__g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(40px,6vw,110px);align-items:start}
+.war__big{font-size:clamp(84px,8.6vw,168px)}.war__big span{white-space:nowrap}
+.war table{width:100%;border-collapse:collapse;font-size:15px}
+.war th{font-family:var(--mono);font-weight:400;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10px 0;border-bottom:1px solid var(--hair2)}
+.war td{padding:16px 16px 16px 0;border-bottom:1px solid var(--hair);vertical-align:top;color:rgba(236,232,225,.85)}
+.war td:last-child{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--ink);padding-right:0;width:34%}
+.war td:last-child.us{color:var(--copper)}
+@media (max-width:900px){.war__g{grid-template-columns:1fr}.war td:last-child{width:40%}}
+
+/* reviews */
+.rev{color:var(--ink);overflow:hidden}
+.rev__g{display:grid;grid-template-columns:220px 1fr;gap:clamp(32px,5vw,90px)}
+.rev__nav{display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.rev__ctrl{display:flex;gap:10px}
+.rev__ctrl button{width:52px;height:52px;border-radius:50%;border:1px solid var(--hair2);background:none;cursor:pointer;font-family:var(--mono);transition:background .3s,color .3s,border-color .3s}
+.rev__ctrl button:hover{background:var(--ink);color:var(--slate);border-color:var(--ink)}
+@media (hover:none){.rev__ctrl button:hover{background:none;color:var(--ink);border-color:var(--hair2)}}
+.rev__count{font-family:var(--disp);font-size:64px;line-height:.9}
+.rev__count span{color:rgba(236,232,225,.4)}
+.slides{display:grid;position:relative;min-height:clamp(320px,30vw,420px)}
+.slide{grid-area:1/1;min-width:0;opacity:0;pointer-events:none}
+.slide.on{opacity:1;pointer-events:auto}
+.slide blockquote{margin:0;font-family:var(--disp);font-size:clamp(46px,5.2vw,92px);line-height:.92;text-transform:uppercase}
+.slide blockquote .w{display:inline-block;overflow:hidden;vertical-align:top}
+.slide blockquote .w>span{display:inline-block;transform:translateY(105%);transition:transform .9s var(--ease)}
+.slide.on blockquote .w>span{transform:none}
+.slide .who{display:flex;gap:14px;align-items:center;margin-top:28px;flex-wrap:wrap;opacity:0;transition:opacity .6s .4s}
+.slide.on .who{opacity:1}
+.pill{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--hair2);border-radius:99px;padding:4px 9px;color:rgba(236,232,225,.7)}
+.stars{color:var(--copper);letter-spacing:3px}
+@media (max-width:900px){.rev__g{grid-template-columns:1fr}.rev__nav{flex-direction:row;align-items:center;order:2}.slides{min-height:clamp(360px,100vw,480px)}}
+
+/* faq */
+.faq__g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,90px)}
+.qa{border-bottom:1px solid var(--hair2)}
+.qa:first-child{border-top:1px solid var(--hair2)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;background:none;border:0;text-align:left;cursor:pointer;font-size:clamp(18px,1.5vw,21px);font-weight:500}
+.qa button span.n{font-family:var(--mono);font-size:11px;color:var(--copper);margin-right:16px;letter-spacing:.1em}
+.qa button i{flex:none;width:12px;height:12px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);transform:rotate(45deg) translate(-3px,-3px);transition:transform .5s var(--ease)}
+.qa button[aria-expanded="true"] i{transform:rotate(225deg)}
+.qa__a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
+.qa.open .qa__a{grid-template-rows:1fr}
+.qa__a>div{overflow:hidden}
+.qa__a p{margin:0;padding:0 0 24px 44px;color:rgba(236,232,225,.75);max-width:640px}
+@media (max-width:900px){.faq__g{grid-template-columns:1fr}.qa__a p{padding-left:0}}
+
+/* area map */
+.area__g{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,90px);align-items:center}
+.map{position:relative;border:1px solid var(--hair);background:radial-gradient(70% 70% at 52% 40%,rgba(58,64,72,.32),transparent 75%)}
+.map svg{display:block;width:100%;height:auto}
+.map .riv{fill:none;stroke:#1C2733;stroke-linecap:round;stroke-linejoin:round}
+.map .riv.o{stroke-width:18}.map .riv.r{stroke-width:5}
+.map .riv-e{fill:none;stroke:rgba(126,160,190,.32);stroke-width:1;stroke-linecap:round}
+.map .ring{fill:none;stroke:rgba(236,232,225,.14);stroke-dasharray:2 6}
+.map .road{fill:none;stroke:rgba(236,232,225,.13);stroke-width:1.3;stroke-dasharray:7 6}
+.map text{font-family:var(--mono);font-size:10px;letter-spacing:.12em;fill:var(--muted)}
+.map .wtr{fill:rgba(126,160,190,.55);font-size:9px;letter-spacing:.2em}
+.map .hood circle{fill:var(--night);stroke:rgba(236,232,225,.4);transition:stroke .3s,fill .3s}
+.map .hood text{transition:fill .3s}
+.map .hood.on circle{stroke:var(--copper);fill:var(--copper)}
+.map .hood.on text{fill:var(--copper)}
+.map .job{cursor:pointer;outline:none}
+.map .job .c{fill:var(--ink);transition:fill .3s}
+.map .job .f{fill:none;stroke:var(--copper);stroke-width:1.4;opacity:0;transition:opacity .3s}
+.map .job:hover .c,.map .job:focus-visible .c,.map .job.on .c{fill:var(--copper)}
+.map .job:focus-visible .f,.map .job.on .f{opacity:1}
+.map .sweep{transform-origin:420px 250px;animation:sweep 9s linear infinite}
+@keyframes sweep{to{transform:rotate(360deg)}}
+.map__tag{position:absolute;left:14px;top:12px;z-index:4}
+.map__scroll{position:relative}
+.map__tip{position:absolute;z-index:3;left:0;top:0;pointer-events:none;min-width:180px;padding:10px 13px 11px;background:rgba(11,13,16,.95);border:1px solid var(--hair2);border-radius:6px;opacity:0;transform:translate(-50%,calc(-100% - 14px));transition:opacity .25s}
+.map__tip.below{transform:translate(-50%,16px)}
+.map__tip.on{opacity:1}
+.map__tip b{display:block;font-family:var(--disp);font-weight:400;font-size:26px;line-height:1;margin:5px 0 3px}
+.map__tip span{font-size:13px;color:rgba(236,232,225,.8)}
+.map__tip .mono{font-size:10.5px;color:var(--muted)}
+.chk{margin:28px 0 30px;max-width:470px}
+.chk label{display:block;margin-bottom:8px}
+.chk__row{display:flex;gap:12px;align-items:flex-end}
+.chk input{flex:1;min-width:0;background:transparent;border:0;border-bottom:1px solid var(--hair2);padding:10px 0;font-size:17px;border-radius:0;transition:border-color .3s}
+.chk input:focus{outline:none;border-color:var(--copper)}
+.chk input{text-overflow:ellipsis}@media (max-width:520px){.chk input::placeholder{font-size:14px}}
+.chk__out{min-height:50px;margin:12px 0 0;font-size:15px;line-height:1.5;color:rgba(236,232,225,.86)}
+.chk__out b{color:var(--copper);font-weight:500}
+.alist{list-style:none;margin:0;padding:0;columns:2;column-gap:32px}
+.alist li{align-items:baseline;break-inside:avoid;border-bottom:1px solid var(--hair);display:flex;justify-content:space-between;padding:9px 0;cursor:default;transition:color .3s;font-size:15px}
+.alist li span:last-child{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.alist li.on,.alist li:hover{color:var(--copper)}
+@media (max-width:900px){.area__g{grid-template-columns:minmax(0,1fr);gap:0}.map{min-width:0}.area__txt{display:contents}.area__txt h2{order:1}.area__txt .lede{order:2}.chk{order:3}.map{order:4;margin:0 calc(var(--gut) * -1) 32px;border-inline:0}.alist{order:5;columns:2;column-gap:20px}.map__scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}.map__scroll::-webkit-scrollbar{display:none}.map__scroll svg{width:760px;max-width:none}.map__tag{top:10px}}
+
+/* final cta */
+.fin{position:relative;overflow:hidden;padding-block:clamp(120px,16vw,240px);text-align:left;border-top:1px solid var(--hair)}
+.fin__bg{position:absolute;inset:0;background:radial-gradient(60% 70% at 85% 100%,rgba(200,116,58,.22),transparent 70%)}
+.fin__t{font-size:clamp(80px,13vw,240px);position:relative}
+.fin__row{position:relative;display:flex;gap:20px 48px;align-items:center;flex-wrap:wrap;margin-top:clamp(32px,4vw,56px)}
+.fin__c a{display:block;font-family:var(--mono);font-size:13px;text-decoration:none;padding:3px 0}
+.fin__c a:hover{color:var(--copper)}
+.fin__stamp{position:absolute;right:var(--gut);top:clamp(60px,8vw,120px);transform:rotate(-8deg);border:2px solid var(--copper);border-radius:8px;padding:14px 22px;color:var(--copper);font-family:var(--disp);font-size:clamp(32px,3vw,52px);line-height:.9;text-align:center}
+.fin__stamp small{display:block;font-family:var(--mono);font-size:9px;letter-spacing:.2em;margin-top:6px}
+@media (max-width:900px){.fin__stamp{position:relative;right:auto;top:auto;display:inline-block;margin-bottom:28px}}
+
+/* footer */
+.ftr{border-top:1px solid var(--hair);padding-block:48px 36px;font-size:14px;color:rgba(236,232,225,.65)}
+.ftr__g{display:flex;justify-content:space-between;gap:24px 48px;flex-wrap:wrap;align-items:flex-end}
+.ftr a{text-decoration:none}.ftr a:hover{color:var(--ink)}
+.ftr__line{margin-top:32px;padding-top:18px;border-top:1px solid var(--hair);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.ftr__line a{border-bottom:1px solid var(--hair2)}
+
+/* phone call + quote bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,13,16,.94);border-top:1px solid var(--hair2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transform:translateY(110%);transition:transform .6s var(--ease)}
+.mbar.on{transform:none}
+.mbar a{flex:1;display:flex;align-items:center;justify-content:center;height:48px;border-radius:99px;font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:transform .2s,background .3s}
+.mbar a:active{transform:scale(.97)}
+.mbar .c{border:1px solid var(--hair2);flex:.7}
+.mbar .q{background:var(--copper);color:var(--night)}
+@media (max-width:767px){.lay__pin{padding-bottom:64px}.mbar{display:flex}body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+  .js [data-r]{opacity:1!important;transform:none!important;clip-path:none!important}
+  .js [data-r="mask"]>span{transform:none!important}
+  .js .qc[data-r]{-webkit-mask:none!important;mask:none!important}
+  .storm{height:auto}
+  .storm__stage{position:relative}
+  .reel__stick{touch-action:auto;position:relative;height:auto;padding-block:var(--sec)}
+  .reel__track{overflow-x:auto;transform:none!important;padding-right:var(--gut)}
+  .map .sweep{display:none}
+  .js [data-r="photo"] img{transform:none!important}
+  .lay{height:auto}
+  .lay__pin{position:relative;height:auto;min-height:0;padding-block:var(--sec)}
+  .hint{display:none}
+}
+
+/* ---------- phone + tablet menu ---------- */
+.phm-btn{display:none;align-items:center;justify-content:center;min-height:44px;min-width:44px;margin:0;padding:0;background:none;border:0;color:inherit;cursor:pointer;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.phm{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:112px var(--gut) calc(26px + env(safe-area-inset-bottom));overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;visibility:hidden;pointer-events:none;transition:visibility 0s .5s}
+.phm.phm-on{visibility:visible;pointer-events:auto;transition-delay:0s}
+/* only the background animates open, never the menu itself: a clipped menu ignores taps until it finishes */
+.phm::before{content:"";position:fixed;inset:0;z-index:-1}
+.phm>*{opacity:0;transition:opacity .14s linear}
+.phm.phm-on>*{opacity:1;transition:opacity .28s linear .2s}
+.phm__x,.phm__k{position:fixed;z-index:1}.phm__x{display:inline-flex}.phm__k{margin:0;left:var(--gut);height:44px;display:flex;align-items:center}
+.phm nav{display:flex;flex-direction:column}
+.phm nav a{display:flex;align-items:center;text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
+.phm nav a>*{transform:translateY(16px);transition:transform 0s .5s}
+.phm.phm-on nav a>*{transform:none;transition:transform .6s cubic-bezier(.16,1,.3,1) calc(.14s + var(--i)*.035s)}
+.phm__f{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px}
+.phm__f a.phm__t{color:inherit;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.tc{display:none}
+@media (max-width:1000px){.phm-btn{display:inline-flex}}
+@media (max-height:520px){.phm{padding-top:104px;gap:12px}.phm nav{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}}
+@media (prefers-reduced-motion:reduce){.phm,.phm *,.phm::before,.phm::after{transition:none!important}}
+/* a gable roof rises until it covers the page */
+.phm-btn{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.phm{color:var(--ink)}
+.phm::before{background:repeating-linear-gradient(90deg,transparent 0 59px,rgba(236,232,225,.05) 59px 60px),var(--night2);clip-path:polygon(0 130%,50% 100%,100% 130%,100% 130%,0 130%);transition:clip-path .6s cubic-bezier(.6,0,.2,1)}
+.phm.phm-on::before{clip-path:polygon(0 0,50% -30%,100% 0,100% 130%,0 130%)}
+.phm__k{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.phm nav a{gap:20px;padding:.05em 0;font:400 58px/1.02 var(--disp);letter-spacing:.005em;transition:color .3s;font-size:min(clamp(50px,16vw,124px),max(30px,calc((100vh - 270px)/6.96)));font-size:min(clamp(50px,16vw,124px),max(30px,calc((100svh - 270px)/6.96)))}
+.phm nav b{font-weight:400}
+.phm nav i{flex:none;width:22px;font:400 11px/1 var(--mono);letter-spacing:.1em;color:var(--copper)}
+.phm nav a:hover,.phm nav a:active,.phm nav a[aria-current]{color:var(--copper2)}
+.phm__f{border-top:1px solid var(--hair2);padding-top:16px}
+.phm__t{font-family:var(--mono);font-size:14px}
+@media (max-width:460px){.hdr .tel .tn{display:none}.hdr .tel .tc{display:inline}}
+
+</style>
+<noscript><style>.loader{display:none}</style></noscript>
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true">
+  <div><svg viewBox="0 0 120 60"><path d="M4 56 L60 6 L116 56"/></svg><div class="w">Ridgeline</div></div>
+</div>
+
+<div class="cbar" role="note">
+  <div class="cbar__l"><span class="cbar__dot"></span><span class="cbar__tag">Concept</span>
+    <span class="cbar__txt l"><span class="cb1">A one-page website designed by Ottawa Web SEO for Ottawa roofers. </span>Ridgeline Roofing is not a real company.</span>
+    <span class="cbar__txt s">Concept site by Ottawa Web SEO</span></div>
+  <a href="/preview-bkau8dt7/#top"><span class="l">Want this for your business? →</span><span class="s">Want this? →</span></a>
+</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" href="#top" aria-label="Ridgeline Roofing, back to top"><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M1 15 L15 2 L29 15"/></svg><b>Ridgeline</b></a>
+    <nav class="nav" aria-label="Main">
+      <a class="l" href="#materials">Materials</a>
+      <a class="l" href="#layers">Every layer</a>
+      <a class="l" href="#estimate">Estimate</a>
+      <a class="l" href="#area">Service area</a>
+      <a class="tel" href="tel:+16135550177" aria-label="Call (613) 555-0177"><span class="tn">(613) 555-0177</span><span class="tc">Call</span></a>
+      <a class="btn btn--sm mag" href="#quote">Free roof check <span class="ar">→</span></a>
+    <button type="button" class="phm-btn" id="pmBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="phm">Menu</button></nav>
+  </div>
+</header>
+
+<div class="phm" id="phm" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent inert>
+  <p class="phm__k">Ridgeline · Roofing</p>
+  <button type="button" class="phm-btn phm__x" id="pmX">Close</button>
+  <nav aria-label="Menu">
+    <a href="#materials" style="--i:0"><i aria-hidden="true">01</i><b>Materials</b></a>
+    <a href="#layers" style="--i:1"><i aria-hidden="true">02</i><b>Every layer</b></a>
+    <a href="#estimate" style="--i:2"><i aria-hidden="true">03</i><b>Estimate</b></a>
+    <a href="#work" style="--i:3"><i aria-hidden="true">04</i><b>Work</b></a>
+    <a href="#faq" style="--i:4"><i aria-hidden="true">05</i><b>Questions</b></a>
+    <a href="#area" style="--i:5"><i aria-hidden="true">06</i><b>Service area</b></a>
+  </nav>
+  <div class="phm__f"><a class="phm__t" href="tel:+16135550177">(613) 555-0177</a><a class="btn" href="#quote">Free roof check <span class="ar">→</span></a></div>
+</div>
+
+<main id="top">
+<!-- 01 HERO / STORM TEST -->
+<section class="storm" id="storm" aria-labelledby="h-hero" data-bg="#0B0D10">
+  <div class="storm__stage" id="stage">
+    <div class="storm__shake" id="shake">
+      <img class="storm__img" id="heroImg" src="assets/hero.jpg" srcset="assets/m/hero-1280.jpg 1280w, assets/m/hero-1800.jpg 1800w, assets/hero.jpg 2560w" sizes="(max-width:600px) 144vw, (max-width:1000px) 105vw, 115vw" alt="A modern Ottawa house with a dark standing-seam metal roof at dusk, warm light inside" fetchpriority="high">
+      <div class="storm__tint" id="tint"></div>
+      <canvas id="wx" aria-hidden="true"></canvas>
+      <div class="storm__flash" id="flash"></div>
+    </div>
+    <div class="storm__grad"></div>
+    <div class="storm__word" id="word" aria-hidden="true">Clear</div>
+
+    <div class="rail" id="rail" role="group" aria-label="Storm stages">
+      <button type="button" data-s="0" class="on" aria-label="01 Clear"><i></i><span>01 Clear</span></button>
+      <button type="button" data-s="1" aria-label="02 Wind"><i></i><span>02 Wind</span></button>
+      <button type="button" data-s="2" aria-label="03 Driving rain"><i></i><span>03 Driving rain</span></button>
+      <button type="button" data-s="3" aria-label="04 Heavy snow"><i></i><span>04 Heavy snow</span></button>
+      <button type="button" data-s="4" aria-label="05 −30 freeze"><i></i><span>05 −30 freeze</span></button>
+      <div class="hint mono" data-r="up" style="--d:.6s"><i></i>Scroll to run the storm</div>
+    </div>
+
+    <div class="stamp" id="stamp" aria-hidden="true"><small class="t">Ridgeline · tested</small><b>Still dry.</b><small>−30°C · 90 km/h</small></div>
+
+    <div class="storm__copy">
+      <div>
+        <h1 class="disp" id="h-hero"><span data-r="mask"><span>One roof.</span></span><span data-r="mask" style="--d:.12s"><span class="cu">Thirty winters.</span></span></h1>
+        <p class="storm__sub" data-r="up" style="--d:.35s">Metal, asphalt and cedar roofs for Ottawa homes, installed for wind, ice and the freeze-thaw that wrecks the rest.</p>
+        <div class="storm__ctas" data-r="up" style="--d:.45s"><a class="btn btn--ghost mag" href="tel:+16135550177">Call (613) 555-0177</a><a class="tlink" href="#estimate">Or price it yourself ↓</a></div>
+      </div>
+    </div>
+
+    <div class="hside">
+      <div class="ro" id="ro" aria-live="off">
+        <div class="ro__h"><span>Storm test</span><b id="roStage">01 / 05</b></div>
+        <div class="ro__r"><span>Wind</span><b id="roWind">4 km/h</b><div class="ro__bar"><i id="brWind"></i></div></div>
+        <div class="ro__r"><span>Temp</span><b id="roTemp">18°C</b><div class="ro__bar"><i id="brTemp"></i></div></div>
+        <div class="ro__r opt"><span>Precip</span><b id="roPrec">0 mm/h</b><div class="ro__bar"><i id="brPrec"></i></div></div>
+        <div class="ro__r load"><span>Load</span><b id="roLoad">0 kg/m²</b><div class="ro__bar"><i id="brLoad"></i></div></div>
+        <div class="ro__r status"><span>Attic</span><b>Dry</b></div>
+      </div>
+
+      <aside class="qc" id="quote" data-r="card" aria-labelledby="qcLabel">
+        <div class="qc__bar" aria-hidden="true"><i id="qcProg"></i></div>
+        <div class="qc__hd mono"><span id="qcLabel">Free roof quote</span><b id="qcN" aria-live="polite">01 / 03</b></div>
+        <form class="qc__body" id="qcForm" novalidate>
+          <div class="qc__pane on" data-step="1" role="group" aria-labelledby="q1">
+            <h2 class="qc__q" id="q1" tabindex="-1">What's the job?</h2>
+            <div class="chips" role="radiogroup" aria-labelledby="q1">
+              <label><input type="radio" name="job" value="replace"><span>Full replacement</span></label>
+              <label><input type="radio" name="job" value="repair"><span>Repair</span></label>
+              <label class="urg"><input type="radio" name="job" value="leak"><span>Leak right now</span></label>
+              <label><input type="radio" name="job" value="inspect"><span>Inspection</span></label>
+              <label><input type="radio" name="job" value="metal"><span>Metal roof</span></label>
+            </div>
+            <p class="qc__msg" data-msg></p>
+          </div>
+          <div class="qc__pane" data-step="2" role="group" aria-labelledby="q2">
+            <h2 class="qc__q" id="q2" tabindex="-1">Tell us about the house.</h2>
+            <div class="qc__grp"><span class="qc__sub mono" id="q2a">House</span>
+              <div class="chips" role="radiogroup" aria-labelledby="q2a">
+                <label><input type="radio" name="house" value="bung"><span>Bungalow</span></label>
+                <label><input type="radio" name="house" value="two"><span>Two-storey</span></label>
+                <label><input type="radio" name="house" value="large"><span>Larger</span></label>
+              </div></div>
+            <div class="qc__grp"><span class="qc__sub mono" id="q2b">Is it leaking?</span>
+              <div class="chips" role="radiogroup" aria-labelledby="q2b">
+                <label class="urg"><input type="radio" name="leak" value="now"><span>Yes, now</span></label>
+                <label><input type="radio" name="leak" value="rain"><span>After big rain</span></label>
+                <label><input type="radio" name="leak" value="no"><span>No</span></label>
+              </div></div>
+            <p class="qc__msg" data-msg></p>
+          </div>
+          <div class="qc__pane" data-step="3" role="group" aria-labelledby="q3">
+            <h2 class="qc__q" id="q3" tabindex="-1">Where do we send it?</h2>
+            <div class="qc__fields">
+              <div class="qf"><label for="qfName">First name</label><input id="qfName" name="name" autocomplete="given-name" autocapitalize="words" enterkeyhint="next"><small aria-live="polite"></small></div>
+              <div class="qf"><label for="qfPhone">Phone</label><input id="qfPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="next"><small aria-live="polite"></small></div>
+              <div class="qf"><label for="qfWhere">Postal code or area</label><input id="qfWhere" name="where" autocomplete="postal-code" autocapitalize="characters" enterkeyhint="next"><small aria-live="polite"></small></div>
+              <div class="qf"><label for="qfEmail">Email <em>· optional</em></label><input id="qfEmail" name="email" type="email" inputmode="email" autocomplete="email" enterkeyhint="send"><small aria-live="polite"></small></div>
+            </div>
+          </div>
+          <div class="qc__pane qc__done" data-step="4" role="status">
+            <p class="qd__ok mono"><span>Request received</span><span id="qdTime"></span></p>
+            <h2 class="qc__q" id="qdT" tabindex="-1">Got it.</h2>
+            <div class="qd__urg" id="qdUrg" hidden><span class="mono">Water coming in? Call now</span><a class="qd__tel" href="tel:+16135550177">(613) 555-0177</a></div>
+            <ul class="qd__next" id="qdNext"></ul>
+            <p class="qd__recap" id="qdRecap"></p>
+            <button type="button" class="qd__edit" id="qdEdit">Change my answers</button>
+            <p class="qd__demo">This is a demo site by Ottawa Web SEO. <a href="/preview-bkau8dt7/#top">Want one like it for your business?&nbsp;→</a></p>
+          </div>
+          <div class="qc__ft">
+            <button type="button" class="qc__back off" id="qcBack">← Back</button>
+            <button type="submit" class="btn mag" id="qcGo"><span id="qcGoT">Continue</span> <span class="ar">→</span></button>
+          </div>
+        </form>
+        <p class="rate"><span class="sr">Rated 4.9 out of 5 from 212 Google reviews (example figures).</span><b aria-hidden="true">4.9</b><span class="stars" aria-hidden="true">★★★★★</span><span aria-hidden="true">212 Google reviews</span><span class="pill">Example</span></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- credentials strip -->
+<section class="cred" aria-label="Warranty, insurance and licences" data-bg="#0B0D10">
+  <div class="wrap cred__in">
+    <div class="cred__lab"><span class="mono">On paper</span><span class="pill">Example</span></div>
+    <ul class="cred__list">
+      <li data-r="wipe"><span class="mono"><i>C-01</i> · Workmanship</span><b>10-year warranty</b></li>
+      <li data-r="wipe" style="--d:.08s"><span class="mono"><i>C-02</i> · Insurance</span><b>$5M liability</b></li>
+      <li data-r="wipe" style="--d:.16s"><span class="mono"><i>C-03</i> · Safety</span><b>WSIB cleared</b></li>
+      <li data-r="wipe" style="--d:.24s"><span class="mono"><i>C-04</i> · Crew</span><b>Working at Heights trained</b></li>
+      <li data-r="wipe" style="--d:.32s"><span class="mono"><i>C-05</i> · City of Ottawa</span><b>Permits pulled for you</b></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 02 MATERIALS -->
+<section class="sec wrap" id="materials" aria-labelledby="h-mat" data-bg="#0B0D10">
+  <div class="mat__top">
+    <div>
+      <div class="lab mono">02 · Materials, side by side</div>
+      <h2 class="disp h2" id="h-mat"><span data-r="mask"><span>Pick the roof</span></span><span data-r="mask" style="--d:.1s"><span>for <span class="cu">your</span> house.</span></span></h2>
+    </div>
+    <p class="lede" data-r="up">There's no best roof, only the right one for the house, the budget and how long you plan to stay. Here's the honest version.</p>
+  </div>
+  <div class="ledger" id="ledger">
+    <div class="row open">
+      <button class="row__h" aria-expanded="true"><span class="row__n">M-01</span><span class="row__t disp">Standing-seam metal</span>
+        <span class="meter"><span>Lifespan</span><i><b class="f"></b><b class="f"></b><b class="f"></b><b class="f"></b><b class="f"></b></i></span>
+        <span class="meter"><span>Sheds snow</span><i><b class="f"></b><b class="f"></b><b class="f"></b><b class="f"></b><b class="f"></b></i></span>
+        <span class="meter"><span>Upfront cost</span><i><b class="f"></b><b class="f"></b><b class="f"></b><b class="f"></b><b></b></i></span>
+        <span class="row__x" aria-hidden="true"></span></button>
+      <div class="row__b"><div><div class="row__in">
+        <span></span>
+        <p>Concealed-fastener steel panels with seams every 16 inches. Snow slides off instead of loading the roof, and there's nothing for ice to pry up. Expect 40 to 60 years. Plan for snow guards over doors and walkways.</p>
+        <div><ul class="pc pro"><li>Longest life of the three</li><li>Sheds snow and ice</li><li>Fire and wind resistant</li></ul><ul class="pc con" style="margin-top:10px"><li>Roughly double asphalt upfront</li><li>Needs snow guards over entries</li></ul></div>
+        <div class="ph" data-r="photo"><span class="ph__cap">Photo · detail-seam.jpg</span><img src="assets/detail-seam.jpg" srcset="assets/m/detail-seam-640.jpg 640w, assets/m/detail-seam-960.jpg 960w, assets/m/detail-seam-1400.jpg 1400w, assets/detail-seam.jpg 1800w" sizes="(max-width:600px) 65vw, (max-width:1000px) 83vw, 29vw" alt="Close-up of standing seams on a charcoal steel roof with frost" loading="lazy" onerror="this.remove()"></div>
+      </div></div></div>
+    </div>
+    <div class="row">
+      <button class="row__h" aria-expanded="false"><span class="row__n">M-02</span><span class="row__t disp">Architectural asphalt</span>
+        <span class="meter"><span>Lifespan</span><i><b class="f"></b><b class="f"></b><b class="f"></b><b></b><b></b></i></span>
+        <span class="meter"><span>Sheds snow</span><i><b class="f"></b><b class="f"></b><b></b><b></b><b></b></i></span>
+        <span class="meter"><span>Upfront cost</span><i><b class="f"></b><b class="f"></b><b></b><b></b><b></b></i></span>
+        <span class="row__x" aria-hidden="true"></span></button>
+      <div class="row__b"><div><div class="row__in">
+        <span></span>
+        <p>Laminated shingles rated for high wind, over ice-and-water membrane at every eave and valley. The sensible choice for most Ottawa houses: 25 to 30 years when the attic is vented properly.</p>
+        <div><ul class="pc pro"><li>Lowest cost per square</li><li>Quick install, 1 to 3 days</li><li>Easy, cheap repairs</li></ul><ul class="pc con" style="margin-top:10px"><li>Shorter life</li><li>Holds snow on low pitches</li></ul></div>
+        <div class="ph" data-r="photo"><img src="assets/project-orleans.jpg" srcset="assets/m/project-orleans-640.jpg 640w, assets/m/project-orleans-960.jpg 960w, assets/m/project-orleans-1400.jpg 1400w, assets/project-orleans.jpg 1800w" sizes="(max-width:600px) 89vw, (max-width:1000px) 105vw, 93vw" alt="Architectural asphalt shingle roof on a two-storey home in Orléans" loading="lazy" onerror="this.remove()"></div>
+      </div></div></div>
+    </div>
+    <div class="row">
+      <button class="row__h" aria-expanded="false"><span class="row__n">M-03</span><span class="row__t disp">Cedar shake</span>
+        <span class="meter"><span>Lifespan</span><i><b class="f"></b><b class="f"></b><b class="f"></b><b class="f"></b><b></b></i></span>
+        <span class="meter"><span>Sheds snow</span><i><b class="f"></b><b class="f"></b><b></b><b></b><b></b></i></span>
+        <span class="meter"><span>Upfront cost</span><i><b class="f"></b><b class="f"></b><b class="f"></b><b class="f"></b><b></b></i></span>
+        <span class="row__x" aria-hidden="true"></span></button>
+      <div class="row__b"><div><div class="row__in">
+        <span></span>
+        <p>Hand-split western red cedar on an open, breathable deck. Silvers beautifully and suits Rockcliffe and Manotick heritage homes. Lasts 30 to 40 years if you keep moss and needles off it.</p>
+        <div><ul class="pc pro"><li>Unmatched on heritage houses</li><li>Natural insulation</li></ul><ul class="pc con" style="margin-top:10px"><li>Needs upkeep every few years</li><li>Check your insurer first</li></ul></div>
+        <div class="ph" data-r="photo"><img src="assets/project-rockcliffe.jpg" srcset="assets/m/project-rockcliffe-640.jpg 640w, assets/m/project-rockcliffe-960.jpg 960w, assets/m/project-rockcliffe-1400.jpg 1400w, assets/project-rockcliffe.jpg 1800w" sizes="(max-width:600px) 65vw, (max-width:1000px) 83vw, 46vw" alt="Cedar shake roof on a heritage house in Rockcliffe Park" loading="lazy" onerror="this.remove()"></div>
+      </div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 EVERY LAYER -->
+<section class="lay" id="layers" aria-labelledby="h-lay" data-bg="#0C1016">
+  <div class="lay__pin">
+    <div class="wrap lay__stage">
+      <div class="lay__txt">
+        <div class="lab mono">03 · Every layer</div>
+        <h2 class="disp lay__h" id="h-lay"><span data-r="mask"><span>Six layers.</span></span><span data-r="mask" style="--d:.1s"><span class="cu">One dry attic.</span></span></h2>
+        <div class="lay__tog" id="layTog" role="radiogroup" aria-label="Roof finish"><i aria-hidden="true"></i><button type="button" role="radio" aria-checked="true" data-m="shingle">Shingle</button><button type="button" role="radio" aria-checked="false" data-m="metal" tabindex="-1">Metal</button></div>
+        <ol class="lay__list" id="layList">
+          <li><button type="button" data-i="0"><span class="n">L-01</span><span class="t">Sheathing</span><span class="w">The deck</span></button></li>
+          <li><button type="button" data-i="1"><span class="n">L-02</span><span class="t">Ice &amp; water shield</span><span class="w">Eaves, valleys</span></button></li>
+          <li><button type="button" data-i="2"><span class="n">L-03</span><span class="t">Synthetic underlayment</span><span class="w">Everywhere else</span></button></li>
+          <li><button type="button" data-i="3"><span class="n">L-04</span><span class="t">Drip edge</span><span class="w">The edges</span></button></li>
+          <li><button type="button" data-i="4"><span class="n">L-05</span><span class="t" id="layFinT">Shingles</span><span class="w">What you see</span></button></li>
+          <li><button type="button" data-i="5"><span class="n">L-06</span><span class="t">Ridge vent</span><span class="w">The peak</span></button></li>
+        </ol>
+        <div class="lay__why" aria-live="polite"><span class="mono" id="layK"><b>L-01</b> · Sheathing</span><p id="layP">Solid boards under everything. We walk the whole deck and replace every sheet that's gone soft, because that's where nails stop holding and ice dams find their way in.</p></div>
+      </div>
+      <figure class="lay__fig">
+        <svg viewBox="0 0 720 640" id="laySvg" role="img" aria-labelledby="layFigT"><title id="layFigT">Exploded roof section, built layer by layer from the deck up to the ridge vent</title></svg>
+        <figcaption class="mono"><span>FIG. R-2 · Roof section · <span id="layMode">Shingle</span></span><span>Not to scale</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 04 ESTIMATOR -->
+<section class="sec est" id="estimate" aria-labelledby="h-est" data-bg="#111419">
+  <div class="wrap est__g">
+    <div>
+      <div class="lab mono">04 · Roof estimator</div>
+      <h2 class="disp h2" id="h-est" style="font-size:clamp(56px,6.6vw,120px);margin-bottom:clamp(32px,4vw,56px)"><span data-r="mask"><span>Days and dollars,</span></span><span data-r="mask" style="--d:.1s"><span class="cu">before we visit.</span></span></h2>
+      <form id="est" onsubmit="return false">
+        <div class="q"><span class="mono">01 · Home</span><div class="seg">
+          <label><input type="radio" name="home" value="bung" checked><span>Bungalow<small>≈ 1,200 sq ft</small></span></label>
+          <label><input type="radio" name="home" value="two"><span>Two-storey<small>≈ 2,000 sq ft</small></span></label>
+          <label><input type="radio" name="home" value="large"><span>Large<small>3,000+ sq ft</small></span></label>
+        </div></div>
+        <div class="q"><span class="mono">02 · Pitch</span><div class="seg">
+          <label><input type="radio" name="pitch" value="low"><span>Low<small>≤ 4/12</small></span></label>
+          <label><input type="radio" name="pitch" value="med" checked><span>Medium<small>5–8/12</small></span></label>
+          <label><input type="radio" name="pitch" value="steep"><span>Steep<small>9/12 +</small></span></label>
+        </div></div>
+        <div class="q"><span class="mono">03 · Material</span><div class="seg">
+          <label><input type="radio" name="mat" value="asph" checked><span>Asphalt<small>Architectural</small></span></label>
+          <label><input type="radio" name="mat" value="metal"><span>Metal<small>Standing seam</small></span></label>
+          <label><input type="radio" name="mat" value="cedar"><span>Cedar<small>Shake</small></span></label>
+        </div></div>
+        <div class="q"><span class="mono">04 · Layers to tear off</span><div class="seg">
+          <label><input type="radio" name="tear" value="1" checked><span>One<small>Most homes</small></span></label>
+          <label><input type="radio" name="tear" value="2"><span>Two<small>Roofed over before</small></span></label>
+          <label><input type="radio" name="tear" value="0"><span>Not sure<small>We'll check</small></span></label>
+        </div></div>
+      </form>
+    </div>
+    <div class="wo" aria-live="polite">
+      <div class="wo__draw">
+        <span class="wo__tag mono">Elevation · not to scale</span>
+        <svg viewBox="0 0 640 340" id="elev" aria-hidden="true">
+          <defs><clipPath id="roofClip"><path id="roofClipPath" d=""/></clipPath></defs>
+          <line x1="20" y1="300" x2="620" y2="300" stroke="rgba(236,232,225,.35)"/>
+          <rect id="wall" fill="rgba(58,64,72,.5)" stroke="rgba(236,232,225,.5)" stroke-width="1.2"/>
+          <g id="wins"></g>
+          <path id="roof" fill="#1A1E24" stroke="#ECE8E1" stroke-width="1.4"/>
+          <g clip-path="url(#roofClip)" id="pattern" stroke="rgba(236,232,225,.38)" stroke-width="1"></g>
+          <path id="roofEdge" fill="none" stroke="#C8743A" stroke-width="2"/>
+          <g id="dims" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.2" fill="#8A9099"></g>
+        </svg>
+      </div>
+      <div class="wo__out">
+        <div><div class="mono" style="margin-bottom:10px">Ballpark, installed, tax extra</div><div class="wo__num" id="woNum">$11k <span>–</span> $15k</div></div>
+        <div class="wo__days"><b id="woDays">2–3</b><span class="mono">days on the roof</span></div>
+      </div>
+      <p class="wo__note" id="woNote">≈ 19 squares · includes tear-off, ice-and-water membrane, ventilation and cleanup.</p>
+      <button class="btn mag" type="button" id="woGo" style="width:100%;justify-content:center">Turn this into a written quote <span class="ar">→</span></button>
+      <p class="rate"><span class="sr">Rated 4.9 out of 5 from 212 Google reviews (example figures).</span><b aria-hidden="true">4.9</b><span class="stars" aria-hidden="true">★★★★★</span><span aria-hidden="true">212 Google reviews</span><span class="pill">Example</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 05 INSPECTION -->
+<section class="sec wrap" id="inspection" aria-labelledby="h-insp" data-bg="#0B0D10">
+  <div class="lab mono">05 · The roof check</div>
+  <div class="insp__g">
+    <div>
+      <h2 class="disp h2" id="h-insp" style="font-size:clamp(56px,6.6vw,120px);margin-bottom:24px"><span data-r="mask"><span>You see what</span></span><span data-r="mask" style="--d:.1s"><span class="cu">we see.</span></span></h2>
+      <p class="lede" data-r="up" style="margin-bottom:36px">A drone pass and a walk of the roof, then a photo report on your phone within 48 hours. Every finding marked on a plan of your roof, with how urgent it really is. Tap a pin.</p>
+      <div class="plan" data-r="up">
+        <svg viewBox="0 0 560 380" id="planSvg">
+          <rect x="1" y="1" width="558" height="378" fill="none" stroke="none"/>
+          <path class="roofp" d="M60 70 H500 V310 H60 Z"/>
+          <path class="ridge" d="M60 70 L170 190 H390 L500 70 M60 310 L170 190 M390 190 L500 310 M100 310 L148 262 L196 310 M148 262 V310"/>
+          <rect x="420" y="96" width="34" height="34" fill="#0B0D10" stroke="rgba(236,232,225,.55)"/>
+          <rect x="210" y="228" width="44" height="30" fill="rgba(126,160,190,.25)" stroke="rgba(236,232,225,.55)"/>
+          <circle cx="300" cy="120" r="6" fill="none" stroke="rgba(236,232,225,.5)"/><circle cx="330" cy="120" r="6" fill="none" stroke="rgba(236,232,225,.5)"/>
+          <path class="dim" d="M60 344 H500 M60 336 V352 M500 336 V352"/><text x="280" y="368" text-anchor="middle">42 FT · N ↑</text>
+          <text x="66" y="58">FIG. R-1 · PLAN · EXAMPLE HOUSE</text>
+          <g class="pin on" tabindex="0" role="button" aria-label="Finding 1, chimney flashing" data-i="0" transform="translate(437,113)"><circle class="h" r="36"/><circle class="p" r="12"/><circle class="r" r="12"/><text>1</text></g>
+          <g class="pin" tabindex="0" role="button" aria-label="Finding 2, valley" data-i="1" transform="translate(124,286)"><circle class="h" r="36"/><circle class="p" r="12"/><circle class="r" r="12"/><text>2</text></g>
+          <g class="pin" tabindex="0" role="button" aria-label="Finding 3, skylight" data-i="2" transform="translate(232,243)"><circle class="h" r="36"/><circle class="p" r="12"/><circle class="r" r="12"/><text>3</text></g>
+          <g class="pin" tabindex="0" role="button" aria-label="Finding 4, north slope" data-i="3" transform="translate(280,110)"><circle class="h" r="36"/><circle class="p" r="12"/><circle class="r" r="12"/><text>4</text></g>
+        </svg>
+      </div>
+    </div>
+    <div class="rep" data-r="up" style="--d:.15s">
+      <div class="rep__h mono"><span>Report · example</span><span id="repN">Finding 1 of 4</span></div>
+      <div class="rep__swap" id="repSwap">
+        <div class="ph rep__ph" id="repPh" data-r="photo"><span class="ph__cap" id="repCap">Photo · inspection-flashing.jpg</span></div>
+        <span class="sev hi" id="repSev">Fix this season</span>
+        <h3 class="rep__t disp" id="repT" style="margin-top:14px">Chimney flashing lifting</h3>
+        <p id="repP">The step flashing has pulled away on the uphill side. That's where spring melt gets in. A half-day repair now, not a ceiling later.</p>
+        <div class="mono" style="margin-top:16px" id="repC">Est. $450 – $750</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 PROJECTS REEL -->
+<section class="reel" id="work" aria-labelledby="h-work" data-bg="#0B0D10">
+  <div class="reel__wrap" id="reelWrap">
+    <div class="reel__stick">
+      <div class="reel__track" id="reelTrack">
+        <div class="reel__intro">
+          <div class="lab mono">06 · Recent roofs</div>
+          <h2 class="disp h2" id="h-work" style="font-size:clamp(56px,6vw,110px)">Up there<br><span class="cu">this year.</span></h2>
+          <p class="lede" style="margin-top:20px">A few of the roofs we've put on around Ottawa. Swipe or keep scrolling.</p>
+        </div>
+        <article class="card"><div class="ph" data-r="photo"><span class="ph__cap">Photo · project-manotick.jpg</span><img src="assets/project-manotick.jpg" srcset="assets/m/project-manotick-640.jpg 640w, assets/m/project-manotick-960.jpg 960w, assets/m/project-manotick-1400.jpg 1400w, assets/project-manotick.jpg 1800w" sizes="(max-width:600px) 58vw, (max-width:1000px) 72vw, 46vw" alt="Charcoal standing-seam metal roof on a farmhouse in Manotick after snowfall" loading="lazy" onerror="this.remove()"></div>
+          <div class="card__m"><b>Manotick</b><span class="mono">Standing seam · 31 sq · 4 days</span></div></article>
+        <article class="card"><div class="ph" data-r="photo"><span class="ph__cap">Photo · project-orleans.jpg</span><img src="assets/project-orleans.jpg" srcset="assets/m/project-orleans-640.jpg 640w, assets/m/project-orleans-960.jpg 960w, assets/m/project-orleans-1400.jpg 1400w, assets/project-orleans.jpg 1800w" sizes="(max-width:600px) 89vw, (max-width:1000px) 105vw, 93vw" alt="New architectural asphalt shingle roof on a two-storey home in Orléans" loading="lazy" onerror="this.remove()"></div>
+          <div class="card__m"><b>Orléans</b><span class="mono">Architectural asphalt · 24 sq · 2 days</span></div></article>
+        <article class="card"><div class="ph" data-r="photo"><span class="ph__cap">Photo · project-rockcliffe.jpg</span><img src="assets/project-rockcliffe.jpg" srcset="assets/m/project-rockcliffe-640.jpg 640w, assets/m/project-rockcliffe-960.jpg 960w, assets/m/project-rockcliffe-1400.jpg 1400w, assets/project-rockcliffe.jpg 1800w" sizes="(max-width:600px) 65vw, (max-width:1000px) 83vw, 46vw" alt="Cedar shake roof on a heritage house in Rockcliffe Park" loading="lazy" onerror="this.remove()"></div>
+          <div class="card__m"><b>Rockcliffe Park</b><span class="mono">Cedar shake · 38 sq · 6 days</span></div></article>
+        <article class="card"><div class="ph" data-r="photo"><span class="ph__cap">Photo · crew-tearoff.jpg</span><img src="assets/crew-tearoff.jpg" srcset="assets/m/crew-tearoff-640.jpg 640w, assets/m/crew-tearoff-960.jpg 960w, assets/m/crew-tearoff-1400.jpg 1400w, assets/crew-tearoff.jpg 1800w" sizes="(max-width:600px) 58vw, (max-width:1000px) 72vw, 46vw" alt="Roofer in a harness tearing off old shingles at sunrise" loading="lazy" onerror="this.remove()"></div>
+          <div class="card__m"><b>On the job</b><span class="mono">Tear-off to dry-in by nightfall</span></div></article>
+      </div>
+      <div class="reel__prog" aria-hidden="true"><i id="reelProg"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 BEFORE / AFTER -->
+<section class="sec wrap ba" id="before-after" aria-labelledby="h-ba" data-bg="#0E1014">
+  <div class="ba__top">
+    <div>
+      <div class="lab mono">07 · Before and after</div>
+      <h2 class="disp h2" id="h-ba" style="font-size:clamp(56px,6.6vw,120px)"><span data-r="mask"><span>Same house.</span></span><span data-r="mask" style="--d:.1s"><span class="cu">Two days apart.</span></span></h2>
+    </div>
+    <p class="lede" data-r="up">Orléans, two-storey. Curling shingles and a soft patch over the garage came off on a Tuesday. By Wednesday night it had new decking, ice-and-water membrane at every eave and a ridge vent. Drag to compare.</p>
+  </div>
+  <div class="ba__frame" id="ba" data-r="photo">
+    <div class="ph ba__after"><span class="ph__cap">Photo · project-orleans.jpg</span><img src="assets/project-orleans.jpg" srcset="assets/m/project-orleans-640.jpg 640w, assets/m/project-orleans-960.jpg 960w, assets/m/project-orleans-1400.jpg 1400w, assets/project-orleans.jpg 1800w" sizes="(max-width:600px) 89vw, (max-width:1000px) 105vw, 93vw" alt="After: the Orléans house with a new dark grey architectural shingle roof" loading="lazy" draggable="false" onerror="this.remove()"></div>
+    <div class="ph ba__before"><span class="ph__cap">Photo · before.jpg</span><img src="assets/before.jpg" srcset="assets/m/before-640.jpg 640w, assets/m/before-960.jpg 960w, assets/m/before-1400.jpg 1400w, assets/before.jpg 1800w" sizes="(max-width:600px) 89vw, (max-width:1000px) 105vw, 93vw" alt="Before: the same Orléans house with old, curling asphalt shingles" loading="lazy" draggable="false" onerror="this.remove()"></div>
+    <span class="ba__tag mono b">Before</span><span class="ba__tag mono a">After</span>
+    <div class="ba__h" id="baH" role="slider" tabindex="0" aria-label="Before and after comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% before"><b><svg viewBox="0 0 26 12" aria-hidden="true"><path d="M7 1 L2 6 L7 11 M19 1 L24 6 L19 11"/></svg></b></div>
+  </div>
+  <div class="ba__meta"><span class="mono">Orléans · architectural asphalt · 24 sq · 2 days on the roof</span><span class="pill">Example job</span></div>
+</section>
+
+<!-- 08 WARRANTY -->
+<section class="sec wrap war" id="warranty" aria-labelledby="h-war" data-bg="#0B0D10">
+  <div class="lab mono">08 · Warranty, explained</div>
+  <div class="war__g">
+    <div>
+      <h2 class="disp war__big" id="h-war"><span data-r="mask"><span>10 years.</span></span><span data-r="mask" style="--d:.1s"><span class="cu">In writing.</span></span></h2>
+      <p class="lede" data-r="up" style="margin-top:24px">Our workmanship warranty covers how the roof was put on: ten years, transferable once if you sell. The manufacturer covers the material. Here's who handles what, in plain words.</p>
+    </div>
+    <table data-r="up" style="--d:.1s">
+      <thead><tr><th>If this happens</th><th>Who handles it</th></tr></thead>
+      <tbody>
+        <tr><td>A leak from flashing, nailing or anything we installed</td><td class="us">Ridgeline, 10 years</td></tr>
+        <tr><td>Ice dam leak where we did the ventilation and membrane</td><td class="us">Ridgeline, 10 years</td></tr>
+        <tr><td>Shingles or panels fail from a defect</td><td>Manufacturer (we register it for you)</td></tr>
+        <tr><td>A tree comes down in a storm</td><td>Your home insurance. We document it with photos for the claim.</td></tr>
+        <tr><td>You want a check-up after a bad winter</td><td class="us">Free, first two springs</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 09 REVIEWS -->
+<section class="sec rev" aria-labelledby="h-rev" data-bg="#3A4048">
+  <div class="wrap">
+    <div class="lab mono" style="color:rgba(236,232,225,.65)">09 · What neighbours say</div>
+    <h2 class="sr" id="h-rev">Reviews</h2>
+    <div class="rev__g">
+      <div class="rev__nav">
+        <div class="rev__count" aria-live="polite"><b id="revI" style="font-weight:400">01</b> <span>/ 03</span></div>
+        <div class="rev__ctrl"><button type="button" id="revPrev" aria-label="Previous review">←</button><button type="button" id="revNext" aria-label="Next review">→</button></div>
+      </div>
+      <div class="slides" id="slides">
+        <div class="slide on"><blockquote>They sent photos of the flashing before they touched it. First roofer who showed me the problem.</blockquote>
+          <div class="who"><span class="stars" aria-label="5 out of 5 stars, example">★★★★★</span><span class="mono" style="color:var(--ink)">Marc L. · Kanata</span><span class="pill">Example review</span></div></div>
+        <div class="slide"><blockquote>Tear-off at seven, dry-in by dark, magnets over the lawn twice.</blockquote>
+          <div class="who"><span class="stars" aria-label="5 out of 5 stars, example">★★★★★</span><span class="mono" style="color:var(--ink)">Sandra P. · Alta Vista</span><span class="pill">Example review</span></div></div>
+        <div class="slide"><blockquote>Metal roof, first winter. The snow slid off in one go. No more raking.</blockquote>
+          <div class="who"><span class="stars" aria-label="5 out of 5 stars, example">★★★★★</span><span class="mono" style="color:var(--ink)">Owen R. · Manotick</span><span class="pill">Example review</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 FAQ -->
+<section class="sec wrap" aria-labelledby="h-faq" data-bg="#0B0D10">
+  <div class="faq__g">
+    <div>
+      <div class="lab mono">10 · Straight answers</div>
+      <h2 class="disp h2" id="h-faq" style="font-size:clamp(56px,6.6vw,120px)"><span data-r="mask"><span>Asked every</span></span><span data-r="mask" style="--d:.1s"><span class="cu">spring melt.</span></span></h2>
+    </div>
+    <div id="faq">
+      <div class="qa"><button aria-expanded="false"><span><span class="n">01</span>What causes ice dams, and can a new roof stop them?</span><i></i></button><div class="qa__a"><div><p>Heat escaping into the attic melts snow, the water refreezes at the cold eave, and it backs up under the shingles. The fix is mostly ventilation and insulation, plus ice-and-water membrane at the eaves. We check all three before quoting.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false"><span><span class="n">02</span>Will my insurance cover a new roof?</span><i></i></button><div class="qa__a"><div><p>Sudden damage (wind, a fallen tree, hail) often is; age and wear usually aren't. We photograph and document everything for your adjuster, but your insurer decides what's covered.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false"><span><span class="n">03</span>Can you roof in the winter?</span><i></i></button><div class="qa__a"><div><p>Metal, yes, most of the winter. Asphalt shingles need to seal in the sun, so below about −5°C we schedule around warm spells or wait for spring. Emergency tarping and repairs happen year-round.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false"><span><span class="n">04</span>Do I need a permit?</span><i></i></button><div class="qa__a"><div><p>Usually not for a like-for-like re-roof in Ottawa. Structural changes, new skylights or dormers can need one. We check with the City for your address and handle it if it's needed.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false"><span><span class="n">05</span>How long does a roof really last here?</span><i></i></button><div class="qa__a"><div><p>Freeze-thaw is hard on roofs. Architectural asphalt: 25 to 30 years with good attic ventilation. Cedar: 30 to 40 with upkeep. Standing-seam metal: 40 years and up.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false"><span><span class="n">06</span>What happens if it rains mid-job?</span><i></i></button><div class="qa__a"><div><p>We only open what we can dry-in the same day, and we watch the radar like hawks. Anything open at day's end is tarped and weighted.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 AREA MAP -->
+<section class="sec wrap area" id="area" aria-labelledby="h-area" data-bg="#0B0F14">
+  <div class="lab mono">11 · Service area</div>
+  <div class="area__g">
+    <div class="area__txt">
+      <h2 class="disp h2" id="h-area" style="font-size:clamp(56px,6.2vw,116px);margin-bottom:24px"><span data-r="mask"><span>Within 35 km</span></span><span data-r="mask" style="--d:.1s"><span class="cu">of Parliament Hill.</span></span></h2>
+      <p class="lede" data-r="up">Every dot is a roof from the past year. Tap or hover over one to see what we did and when.</p>
+      <form class="chk" id="chk" novalidate>
+        <label class="mono" for="chkIn">Do you serve my area?</label>
+        <div class="chk__row"><input id="chkIn" name="area" placeholder="Neighbourhood or postal code, e.g. K2K" autocomplete="off" autocapitalize="words" enterkeyhint="search"><button class="btn btn--sm" type="submit">Check <span class="ar">→</span></button></div>
+        <p class="chk__out" id="chkOut" role="status" aria-live="polite"></p>
+      </form>
+      <ul class="alist" id="alist"></ul>
+    </div>
+    <div class="map" data-r="up">
+      <span class="map__tag pill">Example jobs</span>
+      <div class="map__scroll" id="mapScroll">
+      <svg viewBox="0 0 800 620" id="mapSvg" aria-labelledby="mapT"><title id="mapT">Map of Ottawa with example roofing jobs by neighbourhood</title>
+        <defs><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C8743A" stop-opacity="0"/><stop offset="1" stop-color="#C8743A" stop-opacity=".12"/></linearGradient></defs>
+        <g aria-hidden="true">
+          <circle class="ring" cx="420" cy="250" r="95"/><circle class="ring" cx="420" cy="250" r="190"/><circle class="ring" cx="420" cy="250" r="285"/>
+          <path class="sweep" d="M420 250 L705 250 A285 285 0 0 0 621.5 48.5 Z" fill="url(#sw)"/>
+          <path class="riv-e" d="M-20 222 C 60 228 130 250 200 246 S 320 230 372 236 S 410 242 428 234 S 446 212 466 204 S 520 196 560 198 S 700 178 820 150" stroke-width="20"/>
+          <path class="riv o" d="M-20 222 C 60 228 130 250 200 246 S 320 230 372 236 S 410 242 428 234 S 446 212 466 204 S 520 196 560 198 S 700 178 820 150"/>
+          <path class="riv-e" d="M372 640 C 378 590 382 520 388 476 S 402 410 416 368 S 440 318 440 296 S 446 258 452 232 S 458 214 462 206" stroke-width="7"/>
+          <path class="riv r" d="M372 640 C 378 590 382 520 388 476 S 402 410 416 368 S 440 318 440 296 S 446 258 452 232 S 458 214 462 206"/>
+          <path class="road" d="M-20 300 C 80 296 150 290 194 282 S 300 270 360 262 S 420 262 470 252 S 540 236 600 226 S 720 214 820 206"/>
+          <path class="road" d="M334 268 C 330 320 322 380 318 430 S 306 560 300 640"/>
+          <text x="252" y="266">417</text><text x="300" y="520">416</text>
+          <text class="wtr" x="40" y="214" transform="rotate(4 40 214)">OTTAWA RIVER</text>
+          <text class="wtr" x="398" y="392" transform="rotate(-68 398 392)">RIDEAU</text>
+          <text x="300" y="166">GATINEAU · QC</text>
+          <text x="519" y="248">10 KM</text><text x="609" y="281">20 KM</text><text x="698" y="314">30 KM</text>
+          <path d="M420 250 L420 222" stroke="#C8743A" stroke-width="1"/>
+          <circle cx="420" cy="250" r="5" fill="#C8743A"/>
+          <text x="438" y="214" text-anchor="end" fill="#ECE8E1">PARLIAMENT HILL</text>
+        </g>
+        <g id="hoods" aria-hidden="true"></g>
+        <g id="jobs"></g>
+      </svg>
+      <div class="map__tip" id="mapTip" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 OWNER + CREW -->
+<section class="sec wrap own" id="owner" aria-labelledby="h-own" data-bg="#15110E">
+  <div class="own__g">
+    <figure class="ph own__ph" data-r="photo" style="margin:0"><span class="ph__cap">Photo · owner.jpg</span><img src="assets/owner.jpg" srcset="assets/m/owner-640.jpg 640w, assets/m/owner-960.jpg 960w, assets/owner.jpg 1120w" sizes="(max-width:600px) 65vw, (max-width:1000px) 49vw, 37vw" alt="Will K., owner of Ridgeline Roofing, outside a house with a new metal roof" loading="lazy" onerror="this.remove()"></figure>
+    <div>
+      <div class="lab mono">12 · Who climbs up first</div>
+      <h2 class="disp h2" id="h-own" style="font-size:clamp(56px,6.2vw,116px);margin-bottom:clamp(24px,3vw,40px)"><span data-r="mask"><span>I'm on your roof</span></span><span data-r="mask" style="--d:.1s"><span class="cu">before the quote.</span></span></h2>
+      <blockquote class="own__q" data-r="up">
+        <p>I started tearing off shingles in Barrhaven the summer I turned seventeen. Thirty years on, I still climb every roof before we price it, because what costs you money is never visible from the driveway: a warm attic, a tired valley, flashing someone caulked instead of replaced.</p>
+        <p>If I wouldn't put it on my mother's bungalow in Alta Vista, it doesn't go on your house.</p>
+      </blockquote>
+      <div class="own__sig" data-r="up" style="--d:.1s"><b>Will K.</b><span class="mono">Owner · lead roofer</span><span class="pill">Example</span></div>
+      <div class="own__crew" data-r="up" style="--d:.15s">
+        <div class="ph" data-r="photo" style="--d:.2s"><span class="ph__cap">crew-tearoff.jpg</span><img src="assets/crew-tearoff.jpg" srcset="assets/m/crew-tearoff-640.jpg 640w, assets/m/crew-tearoff-960.jpg 960w, assets/m/crew-tearoff-1400.jpg 1400w, assets/crew-tearoff.jpg 1800w" sizes="(max-width:600px) 58vw, (max-width:1000px) 72vw, 46vw" alt="A Ridgeline roofer in a harness tearing off old shingles at sunrise" loading="lazy" onerror="this.remove()"></div>
+        <div><p><b>The crew.</b> Six roofers, all on our payroll, no subcontractors. The same faces from tear-off at seven to the magnet sweep for nails at dusk.</p><span class="mono">Est. 2009 · Nepean shop · <span style="color:var(--copper)">Example</span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 CTA -->
+<section class="fin" aria-labelledby="h-fin" data-bg="#0B0D10">
+  <div class="fin__bg"></div>
+  <div class="wrap">
+    <div class="fin__stamp" aria-hidden="true">Free<br>roof check<small>Photo report in 48 h</small></div>
+    <div class="lab mono" style="position:relative">13 · Next step</div>
+    <h2 class="disp fin__t" id="h-fin"><span data-r="mask"><span>Before the</span></span><span data-r="mask" style="--d:.1s"><span class="cu">next storm.</span></span></h2>
+    <div class="fin__row">
+      <div><a class="btn mag" href="#quote">Book a free roof check <span class="ar">→</span></a>
+      <p class="rate"><span class="sr">Rated 4.9 out of 5 from 212 Google reviews (example figures).</span><b aria-hidden="true">4.9</b><span class="stars" aria-hidden="true">★★★★★</span><span aria-hidden="true">212 Google reviews</span><span class="pill">Example</span></p></div>
+      <div class="fin__c"><a href="tel:+16135550177">(613) 555-0177</a><a href="mailto:hello@ridgelineroofing.example">hello@ridgelineroofing.example</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__g">
+      <a class="brand" href="#top"><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M1 15 L15 2 L29 15"/></svg><b>Ridgeline</b></a>
+      <div class="mono" style="line-height:2"><a href="#materials">Materials</a> · <a href="#layers">Every layer</a> · <a href="#estimate">Estimate</a> · <a href="#inspection">Inspection</a> · <a href="#warranty">Warranty</a> · <a href="#area">Area</a></div>
+      <div class="mono" style="line-height:2;text-align:right"><a href="tel:+16135550177">(613) 555-0177</a><br><a href="mailto:hello@ridgelineroofing.example">hello@ridgelineroofing.example</a></div>
+    </div>
+    <div class="ftr__line"><span>Concept site designed by <a href="/preview-bkau8dt7/">Ottawa Web SEO</a>. Ridgeline Roofing is fictional.</span><span class="mono">Photos are examples</span></div>
+  </div>
+</footer>
+
+<nav class="mbar" id="mbar" aria-label="Call or get a quote"><a class="c" href="tel:+16135550177">Call</a><a class="q" href="#quote" id="mbarQ">Get a quote →</a></nav>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script>
+(function(){
+"use strict";
+document.documentElement.classList.add('js');
+var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var DESK=window.matchMedia('(min-width: 901px)');
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))},lerp=function(a,b,t){return a+(b-a)*t};
+var sm=function(t){return t*t*(3-2*t)};
+var DPR=Math.min(window.devicePixelRatio||1,2);
+function Spring(v,k,c){this.x=v;this.t=v;this.v=0;this.k=k||170;this.c=c||18}
+Spring.prototype.step=function(dt){if(RM){this.x=this.t;this.v=0;return this.x}dt=Math.max(dt,0);for(var n=Math.max(1,Math.ceil(dt*60)),d=dt/n;n>0;n--){this.v+=(-this.k*(this.x-this.t)-this.c*this.v)*d;this.x+=this.v*d}return this.x};
+// easing by elapsed time, so slow and 120 Hz screens move at the same speed
+function ease(f,dt){return 1-Math.pow(1-f,Math.max(dt,0)*60)}
+Spring.prototype.rest=function(){return Math.abs(this.x-this.t)<.01&&Math.abs(this.v)<.01};
+
+/* ---------- loader ---------- */
+var heroImg=$('#heroImg'),started=false;
+var imgReady=new Promise(function(r){if(heroImg.complete)r();else{heroImg.addEventListener('load',r);heroImg.addEventListener('error',r)}});
+function start(){if(started)return;started=true;$('#loader').classList.add('out');setTimeout(function(){$('#loader').style.display='none'},520);$$('.storm [data-r]').forEach(function(e){e.classList.add('in')});setTimeout(function(){$('#quote').classList.add('seen')},1000)}
+Promise.all([document.fonts?document.fonts.ready:0,imgReady]).then(start);setTimeout(start,400); // a slow font or photo never holds the page
+
+/* ---------- lenis + anchors ---------- */
+var lenis=null;
+window.addEventListener('load',function(){if(!RM&&window.Lenis)lenis=new Lenis({lerp:.085,smoothWheel:true})});
+function goTo(y){if(lenis)lenis.scrollTo(y,{duration:1.6});else window.scrollTo({top:y,behavior:RM?'auto':'smooth'})}
+// a section link pressed while fonts or the scroll library are still arriving: once the page stops, check it really is there
+var aim=null;
+function aimAt(at){aim={at:at,y:-1,still:0,tries:0};goTo(at())}
+['wheel','touchstart','pointerdown','keydown'].forEach(function(t){window.addEventListener(t,function(){aim=null},{passive:true})});
+function aimTick(dt){if(!aim)return;var y=window.scrollY;aim.still=Math.abs(y-aim.y)<.6?aim.still+dt:0;aim.y=y;if(aim.still<.2)return;
+  var to=clamp(aim.at(),0,document.documentElement.scrollHeight-window.innerHeight);
+  if(Math.abs(to-y)<6){if(document.readyState==='complete'&&aim.still>.6)aim=null;return}
+  if(aim.tries++>4){aim=null;return}aim.still=0;goTo(to)}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;var id=a.getAttribute('href');if(id.length<2)return;if(id==='#quote'){e.preventDefault();openQuote();return}var t=document.querySelector(id);if(!t)return;e.preventDefault();aimAt(function(){var tr=t.getBoundingClientRect(),off=id==='#top'?0:60;
+  // "Every layer" is a pinned scene: land where the first layer is already down
+  if(id==='#layers'&&!RM)off=-.18*(tr.height-window.innerHeight);
+  return tr.top+window.scrollY-off})});
+
+/* ---------- phone + tablet menu ---------- */
+(function(){
+  var pm=document.getElementById('phm'),b=document.getElementById('pmBtn'),x=document.getElementById('pmX'),k=pm.querySelector('.phm__k'),wide=window.matchMedia('(min-width:1001px)'),at=-1e4;
+  var links=[].slice.call(pm.querySelectorAll('nav a')),isOpen=function(){return pm.classList.contains('phm-on')};
+  function settled(){return performance.now()-at>350} // Menu and Close share a spot: the second half of a double tap must not undo the first
+  function open(){
+    if(isOpen()||!settled())return;at=performance.now();
+    var r=b.getBoundingClientRect(),t=Math.max(6,r.top+r.height/2-22);x.style.top=k.style.top=t+'px';x.style.right=Math.max(12,document.documentElement.clientWidth-r.right)+'px';
+    pm.style.setProperty('--bx',(r.left+r.width/2)+'px');pm.style.setProperty('--by',(r.top+r.height/2)+'px');
+    var here=null,best=-1e9;links.forEach(function(a){a.removeAttribute('aria-current');var q=document.querySelector(a.getAttribute('href')).getBoundingClientRect();if(q.top<innerHeight*.45&&q.bottom>innerHeight*.3&&q.top>best){best=q.top;here=a}});if(here)here.setAttribute('aria-current','true');
+    pm.inert=false;pm.scrollTop=0;pm.classList.add('phm-on');b.setAttribute('aria-expanded','true');if(lenis)lenis.stop();x.focus({preventScroll:true})}
+  function close(back){if(!isOpen())return;at=performance.now();pm.classList.remove('phm-on');pm.inert=true;b.setAttribute('aria-expanded','false');if(lenis)lenis.start();if(back)b.focus({preventScroll:true})}
+  b.addEventListener('click',open);
+  x.addEventListener('click',function(){if(settled())close(true)});
+  // close first, so the link's own handler finds the page free to scroll
+  pm.addEventListener('click',function(e){if(e.target.closest('a'))close(false)},true);
+  document.addEventListener('keydown',function(e){if(!isOpen())return;
+    if(e.key==='Escape'){close(true);return}
+    if(e.key==='Tab'){var f=[x].concat([].slice.call(pm.querySelectorAll('a'))),i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&(i<0||i===f.length-1)){e.preventDefault();f[0].focus()}return}
+    if(/^(PageUp|PageDown|Home|End|ArrowUp|ArrowDown)$/.test(e.key)&&pm.scrollHeight<=pm.clientHeight+1)e.preventDefault()});
+  ['touchmove','wheel'].forEach(function(t){pm.addEventListener(t,function(e){if(!e.ctrlKey&&(!e.touches||e.touches.length<2)&&pm.scrollHeight<=pm.clientHeight+1)e.preventDefault()},{passive:false})});
+  var w=function(){if(wide.matches)close(false)};wide.addEventListener?wide.addEventListener('change',w):wide.addListener(w);
+})();
+
+/* ---------- reveals ---------- */
+// by position, not IntersectionObserver: a fully clipped photo never counts as visible there, so a fast scroll left it blank
+var hidden=$$('[data-r]').filter(function(el){return !el.closest('.storm')});
+function reveal(){if(!hidden.length)return;var w=window.innerWidth,h=window.innerHeight*.9;
+  var now=hidden.filter(function(el){var r=el.getBoundingClientRect();return r.top<h&&r.left<w&&r.width>0});
+  if(now.length){now.forEach(function(el){el.classList.add('in')});hidden=hidden.filter(function(el){return now.indexOf(el)<0})}}
+['scroll','resize','load'].forEach(function(t){window.addEventListener(t,reveal,{passive:true})});
+
+/* ---------- magnetic buttons + fill origin ---------- */
+if(window.matchMedia('(hover:hover) and (pointer:fine)').matches&&!RM){
+  $$('.mag').forEach(function(b){var sx=new Spring(0,200,16),sy=new Spring(0,200,16),raf=0,last=0;
+    function tick(now){var dt=Math.min((now-last)/1000,.1);last=now;b.style.transform='translate('+sx.step(dt).toFixed(2)+'px,'+sy.step(dt).toFixed(2)+'px)';if(sx.rest()&&sy.rest()&&sx.t===0){raf=0;b.style.transform='';return}raf=requestAnimationFrame(tick)}
+    function kick(){if(!raf){last=performance.now();raf=requestAnimationFrame(tick)}}
+    b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();var x=e.clientX-r.left,y=e.clientY-r.top;b.style.setProperty('--mx',x+'px');b.style.setProperty('--my',y+'px');sx.t=clamp((x+sx.x-r.width/2)*.22,-8,8);sy.t=clamp((y+sy.x-r.height/2)*.3,-5,5);kick()});
+    b.addEventListener('pointerleave',function(){sx.t=0;sy.t=0;kick()});
+  });
+}
+
+/* =========================================================
+   STORM TEST
+   ========================================================= */
+var storm=$('#storm'),stage=$('#stage'),cv=$('#wx'),ctx=cv.getContext('2d'),shake=$('#shake'),tint=$('#tint'),flashEl=$('#flash'),word=$('#word'),stamp=$('#stamp');
+var W=0,H=0,frost=null;
+// keyframes: p, wind km/h, temp, precip mm/h, load kg/m2, leaves, rain, snow, frost, grade
+var KF=[
+  {p:0,   w:4, t:18, pr:0, l:0,  lv:0, rn:0, sn:0, fr:0, b:1,   s:1,   c:1,   h:0,   tint:[11,13,16,0]},
+  {p:.12, w:8, t:16, pr:0, l:0,  lv:.15,rn:0, sn:0, fr:0, b:1,   s:1,   c:1,   h:0,   tint:[11,13,16,0]},
+  {p:.26, w:72,t:9,  pr:2, l:0,  lv:1, rn:.12,sn:0, fr:0, b:.86, s:.85, c:1.04,h:-4,  tint:[30,36,44,.18]},
+  {p:.46, w:90,t:4,  pr:38,l:0,  lv:.2,rn:1,  sn:0, fr:0, b:.66, s:.62, c:1.12,h:-10, tint:[20,30,44,.34]},
+  {p:.66, w:45,t:-12,pr:22,l:120,lv:0, rn:0,  sn:1, fr:.15,b:.92, s:.42, c:.96, h:-12, tint:[150,165,185,.16]},
+  {p:.86, w:20,t:-30,pr:2, l:165,lv:0, rn:0,  sn:.32,fr:1, b:1.02,s:.25, c:1.12,h:-18, tint:[120,150,190,.2]},
+  {p:1,   w:16,t:-30,pr:0, l:165,lv:0, rn:0,  sn:.2,fr:1,  b:1.02,s:.25, c:1.12,h:-18, tint:[120,150,190,.2]}
+];
+var STAGES=[{n:'Clear',at:0},{n:'Wind',at:.26},{n:'Driving rain',at:.46},{n:'Heavy snow',at:.66},{n:'−30 freeze',at:.86}];
+function sample(p){var i=0;while(i<KF.length-2&&p>KF[i+1].p)i++;var a=KF[i],b=KF[i+1],t=sm(clamp((p-a.p)/(b.p-a.p),0,1)),o={};
+  for(var k in a){if(k==='tint')o.tint=a.tint.map(function(v,j){return lerp(v,b.tint[j],t)});else o[k]=lerp(a[k],b[k],t)}return o}
+
+var MOB=!DESK.matches;
+var NR=MOB?360:820,NS=MOB?300:700,NL=MOB?18:40;
+var rain=[],snow=[],leaves=[];
+function rnd(a,b){return a+Math.random()*(b-a)}
+function seed(){rain.length=snow.length=leaves.length=0;
+  for(var i=0;i<NR;i++)rain.push({x:rnd(-300,W+100),y:rnd(-H,H),z:rnd(.35,1)});
+  for(i=0;i<NS;i++)snow.push({x:rnd(-200,W+50),y:rnd(-H,H),z:rnd(.25,1),ph:rnd(0,6.28)});
+  for(i=0;i<NL;i++)leaves.push({x:rnd(-200,W),y:rnd(0,H),z:rnd(.4,1),r:rnd(0,6.28),vr:rnd(-6,6)})}
+function buildFrost(){frost=document.createElement('canvas');frost.width=Math.round(W*DPR);frost.height=Math.round(H*DPR);var f=frost.getContext('2d'),fw=frost.width,fh=frost.height;
+  var g=f.createRadialGradient(fw/2,fh/2,Math.min(fw,fh)*.28,fw/2,fh/2,Math.max(fw,fh)*.72);g.addColorStop(0,'rgba(200,220,240,0)');g.addColorStop(1,'rgba(210,228,245,.55)');f.fillStyle=g;f.fillRect(0,0,fw,fh);
+  f.strokeStyle='rgba(235,244,252,.5)';f.lineWidth=1;
+  f.lineWidth=.7;for(var n=0;n<280;n++){ // crystals grow in from edges
+    var side=n%4,x=side===0?0:side===1?fw:Math.random()*fw,y=side===2?0:side===3?fh:Math.random()*fh;
+    if(side<2)y=Math.random()*fh;else x=Math.random()*fw;
+    var ang=Math.atan2(fh/2-y,fw/2-x)+rnd(-.6,.6),len=rnd(8,Math.min(fw,fh)*.09);
+    (function branch(x,y,a,l,d){if(d>3||l<3)return;var x2=x+Math.cos(a)*l,y2=y+Math.sin(a)*l;f.globalAlpha=.75-d*.15;f.beginPath();f.moveTo(x,y);f.lineTo(x2,y2);f.stroke();
+      for(var k=1;k<=3;k++){var t=k/4;branch(x+(x2-x)*t,y+(y2-y)*t,a+(k%2?1:-1)*1.05,l*.42,d+1)}})(x,y,ang,len,0);
+  }f.globalAlpha=1}
+function resize(){var r=stage.getBoundingClientRect();if(W===r.width+28&&H===r.height+28)return;W=r.width+28;H=r.height+28;cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);ctx.setTransform(DPR,0,0,DPR,0,0);seed();buildFrost()}
+
+var P=0,Pt=0,lastScroll=window.scrollY,vel=0,flash=0,nextFlash=1.5,bolt=null,time=0,curStage=-1,landed=false;
+var stampS=new Spring(0,150,14),shakeS=new Spring(0,500,14);
+var word_x=0;
+function makeBolt(){var x=rnd(W*.06,W*.45),y=0,pts=[[x,y]];while(y<H*rnd(.35,.6)){y+=rnd(12,30);x+=rnd(-18,18);pts.push([x,y])}return pts}
+function stormProgress(){if(RM)return Pt;var r=storm.getBoundingClientRect();return clamp(-r.top/(r.height-window.innerHeight),0,1)}
+function setStageUI(s){if(s===curStage)return;curStage=s;$$('#rail button').forEach(function(b,i){b.classList.toggle('on',i===s)});$('#roStage').textContent='0'+(s+1)+' / 05';word.textContent=STAGES[s].n}
+$$('#rail button').forEach(function(b){b.addEventListener('click',function(){var s=+b.dataset.s,target=s===4?.97:STAGES[s].at+.06;
+  if(RM){P=Pt=target;drawStorm(0,true);return}var r=storm.getBoundingClientRect();goTo(window.scrollY+r.top+target*(r.height-window.innerHeight))})});
+function fmtT(t){t=Math.round(t);return (t<0?'−'+Math.abs(t):t)+'°C'}
+var roW=$('#roWind'),roT=$('#roTemp'),roP=$('#roPrec'),roL=$('#roLoad'),bW=$('#brWind'),bT=$('#brTemp'),bP=$('#brPrec'),bL=$('#brLoad');
+
+function drawStorm(dt,still){
+  var s=sample(P);time+=dt;
+  // ui
+  var si=0;for(var i=0;i<STAGES.length;i++)if(P>=STAGES[i].at-.02)si=i;setStageUI(si);
+  roW.textContent=Math.round(s.w)+' km/h';roT.textContent=fmtT(s.t);roP.textContent=Math.round(s.pr)+' mm/h';roL.textContent=Math.round(s.l)+' kg/m²';
+  bW.style.setProperty('--v',(s.w/90).toFixed(3));bT.style.setProperty('--v',((18-s.t)/48).toFixed(3));bP.style.setProperty('--v',(s.pr/40).toFixed(3));bL.style.setProperty('--v',(s.l/170).toFixed(3));
+  // stage word drifts across within its stage
+  var a=STAGES[si].at,b=si<4?STAGES[si+1].at:1.02,lp=clamp((P-a)/(b-a),0,1);word_x=RM?lp:lerp(word_x,lp,ease(.12,dt||0));
+  word.style.transform='translate3d('+(lerp(.62,-.55,word_x)*window.innerWidth).toFixed(1)+'px,0,0)';
+  // grade
+  if(!still){if(s.rn>.55&&time>nextFlash){flash=1;bolt=makeBolt();nextFlash=time+rnd(2.4,5.5)}flash*=Math.exp(-dt*6.5)}
+  if(RM)flash=0;
+  heroImg.style.filter='brightness('+(s.b+flash*.9).toFixed(3)+') saturate('+s.s.toFixed(3)+') contrast('+s.c.toFixed(3)+') hue-rotate('+s.h.toFixed(1)+'deg)';
+  tint.style.background='rgba('+s.tint.map(function(v,j){return j<3?Math.round(v):v.toFixed(3)}).join(',')+')';
+  flashEl.style.opacity=(flash*.6).toFixed(3);
+  // camera shake from wind + stamp landing
+  var sk=shakeS.step(dt||0);var wj=RM?0:(s.w/90)*2.2;var jx=Math.sin(time*13.1)*wj+Math.sin(time*7.3)*wj*.6+sk*Math.sin(time*60),jy=Math.cos(time*11.7)*wj*.7+sk*Math.cos(time*53);
+  shake.style.transform='translate3d('+jx.toFixed(2)+'px,'+jy.toFixed(2)+'px,0)';
+  // canvas
+  ctx.clearRect(0,0,W,H);
+  var wind=s.w,boost=1+Math.min(Math.abs(vel)*.002,1.2);
+  // mist
+  var mist=s.rn*.16+s.sn*.14;if(mist>.005){var mg=ctx.createLinearGradient(0,0,0,H);mg.addColorStop(0,'rgba(150,165,185,'+(mist*.4)+')');mg.addColorStop(1,'rgba(170,185,205,'+mist+')');ctx.fillStyle=mg;ctx.fillRect(0,0,W,H)}
+  // bolt
+  if(bolt&&flash>.15){ctx.save();ctx.strokeStyle='rgba(235,242,255,'+flash+')';ctx.lineWidth=2;ctx.shadowColor='rgba(180,200,255,.9)';ctx.shadowBlur=18;ctx.beginPath();bolt.forEach(function(p,i){i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1])});ctx.stroke();ctx.restore()}
+  // rain
+  var nr=Math.floor(NR*s.rn);
+  if(nr>0){var vxR=wind*7;ctx.lineCap='round';
+    for(var pass=0;pass<2;pass++){ctx.beginPath();ctx.strokeStyle=pass?'rgba(205,215,230,.42)':'rgba(190,200,215,.2)';ctx.lineWidth=pass?1.3:.8;
+      for(i=pass;i<nr;i+=2){var d=rain[i];var vy=(1100+900*d.z)*boost,vx=vxR*d.z;
+        if(!still){d.x+=vx*dt;d.y+=vy*dt;if(d.y>H){d.y=rnd(-120,-10);d.x=rnd(-vx*.6-100,W+50)}if(d.x>W+60)d.x-=W+200}
+        var L=.018+.012*d.z;ctx.moveTo(d.x,d.y);ctx.lineTo(d.x-vx*L,d.y-vy*L)}
+      ctx.stroke()}}
+  // leaves / debris
+  var nl=Math.floor(NL*s.lv);
+  for(i=0;i<nl;i++){var lf=leaves[i];if(!still){lf.x+=(wind*9*lf.z+60)*dt*boost;lf.y+=(Math.sin(time*2+i)*90+40)*dt;lf.r+=lf.vr*dt;if(lf.x>W+40){lf.x=rnd(-120,-20);lf.y=rnd(0,H*.9)}if(lf.y>H)lf.y=rnd(0,H*.3)}
+    ctx.save();ctx.translate(lf.x,lf.y);ctx.rotate(lf.r);ctx.fillStyle='rgba('+(120+lf.z*60|0)+','+(70+lf.z*30|0)+',40,'+(.5+lf.z*.4)+')';ctx.beginPath();ctx.ellipse(0,0,6*lf.z+2,2.6*lf.z+1,0,0,6.283);ctx.fill();ctx.restore()}
+  // snow
+  var ns=Math.floor(NS*s.sn);
+  if(ns>0){ctx.fillStyle='rgba(240,244,250,.85)';ctx.beginPath();
+    for(i=0;i<ns;i++){var f=snow[i];if(!still){f.x+=(wind*3.2*f.z+Math.sin(time*1.4+f.ph)*26*f.z)*dt*boost;f.y+=(50+110*f.z)*dt*boost;if(f.y>H){f.y=rnd(-40,-5);f.x=rnd(-200,W)}if(f.x>W+20)f.x=rnd(-200,-10)}
+      var rr=.8+2.6*f.z;ctx.moveTo(f.x+rr,f.y);ctx.arc(f.x,f.y,rr,0,6.283)}
+    ctx.fill()}
+  // snow pack on the ground
+  var pack=s.l/165;if(pack>.01){ctx.beginPath();ctx.moveTo(0,H);for(var x=0;x<=W;x+=24){var yy=H-pack*H*.085-Math.sin(x*.013)*6*pack-Math.sin(x*.041+1)*4*pack;ctx.lineTo(x,yy)}ctx.lineTo(W,H);ctx.closePath();
+    var pg=ctx.createLinearGradient(0,H-pack*H*.12,0,H);pg.addColorStop(0,'rgba(232,238,246,'+(.75*pack)+')');pg.addColorStop(1,'rgba(200,212,228,'+(.9*pack)+')');ctx.fillStyle=pg;ctx.fill()}
+  // frost
+  if(s.fr>.01&&frost){ctx.globalAlpha=s.fr;ctx.drawImage(frost,0,0,W,H);ctx.globalAlpha=1}
+  // stamp
+  var show=P>.9;storm.classList.toggle('landed',show);if(show&&!landed){landed=true;stampS.t=1;setTimeout(function(){shakeS.v+=RM?0:90},260)}if(!show&&landed){landed=false;stampS.t=0}
+  var st=RM?stampS.t:stampS.step(dt);
+  stamp.style.opacity=clamp(st*1.4,0,1).toFixed(3);stamp.style.transform='rotate(-8deg) scale('+(2.4-1.4*clamp(st,0,1.2)).toFixed(3)+')';
+}
+
+/* ---------- materials ledger ---------- */
+// opening a row closes the one above it: hold the tapped row still while that happens, or it slides off the top of the screen
+var holdRow=null;['wheel','touchstart','keydown'].forEach(function(t){window.addEventListener(t,function(){holdRow=null},{passive:true})});
+function holdStill(b){var top=b.getBoundingClientRect().top,end=performance.now()+800;holdRow=b;requestAnimationFrame(function k(now){if(holdRow!==b)return;
+  var d=b.getBoundingClientRect().top-top;if(d<-.5){var y=window.scrollY+d;if(lenis)lenis.scrollTo(y,{immediate:true});else window.scrollTo(0,y)}
+  if(now<end)requestAnimationFrame(k);else holdRow=null})}
+$$('#ledger .row').forEach(function(row){var b=row.querySelector('.row__h');
+  // copy meters into the open body for phones
+  var mm=document.createElement('div');mm.className='meters-m';$$('.meter',b).forEach(function(m){mm.appendChild(m.cloneNode(true))});row.querySelector('.row__in').insertBefore(mm,row.querySelector('.row__in p'));
+  b.addEventListener('click',function(){var o=!row.classList.contains('open');if(o)holdStill(b);$$('#ledger .row').forEach(function(r){r.classList.remove('open');r.querySelector('.row__h').setAttribute('aria-expanded','false')});row.classList.toggle('open',o);b.setAttribute('aria-expanded',o)})});
+
+/* ---------- estimator ---------- */
+var HOME={bung:{sq:17,n:'Bungalow',wW:420,wH:92,st:1},two:{sq:13.5,n:'Two-storey',wW:340,wH:150,st:2},large:{sq:24,n:'Large',wW:470,wH:150,st:2}};
+var PITCH={low:{f:1.05,r:.33,n:'4/12',lab:1},med:{f:1.16,r:.58,n:'7/12',lab:1.06},steep:{f:1.36,r:.9,n:'10/12',lab:1.18}};
+var MAT={asph:{lo:520,hi:700,d:.08,n:'Architectural asphalt'},metal:{lo:1250,hi:1750,d:.17,n:'Standing-seam metal'},cedar:{lo:1150,hi:1650,d:.22,n:'Cedar shake'}};
+var eW=new Spring(420,120,18),eH=new Spring(92,120,18),eR=new Spring(.58,120,16),nLo=new Spring(11000,110,20),nHi=new Spring(15000,110,20),curMat='asph',estRaf=0,estLast=0;
+var svgNS='http://www.w3.org/2000/svg';
+function el(t,a){var e=document.createElementNS(svgNS,t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function calc(){var f=new FormData($('#est'));var h=HOME[f.get('home')],p=PITCH[f.get('pitch')],m=MAT[f.get('mat')],tear=f.get('tear');
+  var sq=h.sq*p.f;var tearAdd=tear==='2'?95*sq:tear==='0'?45*sq:0;
+  var lo=sq*m.lo*p.lab+tearAdd,hi=sq*m.hi*p.lab+(tear==='0'?95*sq:tearAdd);
+  nLo.t=round$(lo);nHi.t=round$(hi);
+  var dLo=Math.max(1,Math.round(sq*m.d*(p.lab>1.1?1.25:1))),dHi=dLo+(sq>24?2:1);
+  $('#woDays').textContent=dLo+'–'+dHi;
+  $('#woNote').textContent='≈ '+Math.round(sq)+' squares · '+m.n.toLowerCase()+' · includes tear-off, ice-and-water membrane, ventilation and cleanup.';
+  eW.t=h.wW;eH.t=h.wH;eR.t=p.r;curMat=f.get('mat');curStorey=h.st;kickEst()}
+var curStorey=1;
+// under $10k to the nearest $500, above to the nearest $1,000, so the number shown is the number meant
+function round$(v){var r=Math.round(v/500)*500;return r<10000?r:Math.round(v/1000)*1000}
+function fmtK(v){return '$'+(round$(v)/1000)+'k'}
+function drawElev(){var w=eW.x,h=eH.x,r=eR.x,cx=320,base=300,x0=cx-w/2,x1=cx+w/2,top=base-h,ov=26,rh=(w/2+ov)*r*.62;
+  $('#wall').setAttribute('x',x0);$('#wall').setAttribute('y',top);$('#wall').setAttribute('width',w);$('#wall').setAttribute('height',h);
+  var d='M'+(x0-ov)+' '+top+' L'+cx+' '+(top-rh)+' L'+(x1+ov)+' '+top+' Z';
+  $('#roof').setAttribute('d',d);$('#roofClipPath').setAttribute('d',d);$('#roofEdge').setAttribute('d','M'+(x0-ov)+' '+top+' L'+cx+' '+(top-rh)+' L'+(x1+ov)+' '+top);
+  var g=$('#pattern');g.textContent='';var i,y,x;
+  if(curMat==='metal'){for(x=x0-ov+14;x<x1+ov;x+=16)g.appendChild(el('line',{x1:x,y1:top-rh,x2:x,y2:top}))}
+  else{var step=curMat==='cedar'?9:12;var row=0;for(y=top-2;y>top-rh;y-=step,row++){g.appendChild(el('line',{x1:x0-ov,y1:y,x2:x1+ov,y2:y}));
+      var tab=curMat==='cedar'?13:30;for(x=x0-ov+(row%2?tab/2:0)+(curMat==='cedar'?(row*7)%11:0);x<x1+ov;x+=tab+(curMat==='cedar'?((x*13)%9):0))g.appendChild(el('line',{x1:x,y1:y,x2:x,y2:y+step*.8}))}}
+  var wn=$('#wins');wn.textContent='';var fl=curStorey,fh=h/fl;for(var s=0;s<fl;s++){for(var k=0;k<3;k++){var wx=x0+w*(.16+k*.27),wy=top+fh*s+fh*.28;wn.appendChild(el('rect',{x:wx,y:wy,width:w*.13,height:fh*.42,fill:'rgba(200,116,58,.18)',stroke:'rgba(236,232,225,.4)'}))}}
+  var dm=$('#dims');dm.textContent='';var dx=x0-ov-16;dm.appendChild(el('path',{d:'M'+dx+' '+top+' V'+(top-rh)+' M'+(dx-6)+' '+top+' h12 M'+(dx-6)+' '+(top-rh)+' h12',stroke:'#8A9099','stroke-dasharray':'3 3',fill:'none'}));
+  var t1=el('text',{x:x1,y:base+22,'text-anchor':'end',fill:'#C8743A'});var pn=r<.45?'4/12':r<.75?'7/12':'10/12';t1.textContent='PITCH '+pn;dm.appendChild(t1);
+  var t2=el('text',{x:x0,y:base+22});t2.textContent=(curMat==='metal'?'SEAMS @ 16"':curMat==='cedar'?'SHAKE · 10" EXPOSURE':'SHINGLE · 5 5/8" EXPOSURE');dm.appendChild(t2)}
+function kickEst(){if(estRaf)return;estLast=performance.now();estRaf=requestAnimationFrame(function step(now){var dt=Math.min((now-estLast)/1000,.1);estLast=now;[eW,eH,eR,nLo,nHi].forEach(function(s){s.step(dt)});drawElev();
+  $('#woNum').innerHTML=fmtK(nLo.x)+' <span>–</span> '+fmtK(nHi.x);
+  if([eW,eH,eR,nLo,nHi].every(function(s){return s.rest()})){estRaf=0;$('#woNum').innerHTML=fmtK(nLo.t)+' <span>–</span> '+fmtK(nHi.t);return}estRaf=requestAnimationFrame(step)})}
+$('#est').addEventListener('change',calc);calc();
+$('#woGo').addEventListener('click',function(){var f=new FormData($('#est'));openQuote({job:f.get('mat')==='metal'?'metal':'replace',house:f.get('home'),step:2})});
+var HOODS=[['Westboro',5,270],['The Glebe',2,185],['Rockcliffe Park',5,45],['Old Ottawa South',4,175],['Alta Vista',7,150],['Nepean',12,235],['Kanata',24,262],['Stittsville',28,250],['Barrhaven',19,212],['Manotick',24,188],['Orléans',14,78],['Greely',23,165]];
+
+/* ---------- inspection pins ---------- */
+var FIND=[
+  {t:'Chimney flashing lifting',sev:['hi','Fix this season'],p:'The step flashing has pulled away on the uphill side. That\'s where spring melt gets in. A half-day repair now, not a ceiling later.',c:'Est. $450 – $750',img:'assets/inspection-flashing.jpg',cap:'Photo · inspection-flashing.jpg',alt:'Chimney flashing lifting away from the shingles'},
+  {t:'Valley in good shape',sev:['ok','No action'],p:'Open metal valley, clear of debris, membrane intact underneath. We note it so you know it was checked, not skipped.',c:'No cost',img:'assets/inspection-valley.jpg',cap:'Photo · inspection-valley.jpg',alt:'Clean metal roof valley between two shingle slopes, no debris or damage'},
+  {t:'Skylight seal drying out',sev:['md','Watch'],p:'The gasket is cracking on the lower edge. Not leaking yet. Reseal when the roof is done, or within two summers.',c:'Est. $250 – $400',img:'assets/inspection-skylight.jpg',cap:'Photo · inspection-skylight.jpg',alt:'Cracked rubber seal along the lower edge of a skylight'},
+  {t:'Granule loss, north slope',sev:['md','Plan within 3 yrs'],p:'Shingles on the shaded side are wearing faster, usually from a warm attic. We\'d look at ventilation before any re-roof.',c:'Part of re-roof quote',img:'assets/inspection-granules.jpg',cap:'Photo · inspection-granules.jpg',alt:'Worn shingles with dark patches where the granules are gone'}
+];
+var pins=$$('#planSvg .pin'),swap=$('#repSwap');
+function findPic(im,s){im.sizes='(max-width:600px) 66vw, (max-width:1000px) 93vw, 42vw';im.srcset=[640,960,1400].map(function(w){return s.replace('assets/','assets/m/').replace('.jpg','-'+w+'.jpg')+' '+w+'w'}).join(', ');im.src=s}
+function showFind(i){pins.forEach(function(p,j){p.classList.toggle('on',j===i);p.setAttribute('aria-pressed',j===i)});var f=FIND[i];swap.classList.add('out');
+  setTimeout(function(){$('#repN').textContent='Finding '+(i+1)+' of 4';$('#repT').textContent=f.t;$('#repP').textContent=f.p;$('#repC').textContent=f.c;var sv=$('#repSev');sv.className='sev '+f.sev[0];sv.textContent=f.sev[1];
+    var ph=$('#repPh');$$('img',ph).forEach(function(o){o.remove()});$('#repCap').textContent=f.cap;var im=new Image();im.alt=f.alt;im.onerror=function(){im.remove()};findPic(im,f.img);ph.appendChild(im);
+    swap.classList.remove('out')},RM?0:280)}
+pins.forEach(function(p,i){p.addEventListener('click',function(){showFind(i)});p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();showFind(i)}})});
+(function(){var ph=$('#repPh'),im=new Image();im.alt=FIND[0].alt;im.loading='lazy';im.onload=function(){FIND.slice(1).forEach(function(f){findPic(new Image(),f.img)})};im.onerror=function(){im.remove()};findPic(im,FIND[0].img);ph.appendChild(im)})();
+
+/* ---------- reel ---------- */
+var reelWrap=$('#reelWrap'),reelTrack=$('#reelTrack'),reelX=0,reelMax=0;
+function sizeReel(){if(DESK.matches&&!RM){reelMax=Math.max(0,reelTrack.scrollWidth-window.innerWidth+parseFloat(getComputedStyle(reelTrack).paddingLeft));reelWrap.style.height=(window.innerHeight+reelMax)+'px'}else{reelMax=0;reelWrap.style.height='';reelTrack.style.transform=''}}
+
+(function(){var st=$('.reel__stick'),on=false,x=0,y=0,hz=false; // sideways drag or swipe moves the pinned reel
+  st.addEventListener('dragstart',function(e){e.preventDefault()});
+  st.addEventListener('pointerdown',function(e){if(e.button>0||!reelMax)return;on=true;hz=false;x=e.clientX;y=window.scrollY});
+  window.addEventListener('pointermove',function(e){if(!on)return;var d=x-e.clientX;if(!hz&&Math.abs(d)<6)return;hz=true;st.classList.add('drag');
+    var top=reelWrap.getBoundingClientRect().top+window.scrollY,to=clamp(y+d*1.4,top,top+reelMax);if(lenis)lenis.scrollTo(to,{immediate:true});else window.scrollTo(0,to)});
+  ['pointerup','pointercancel'].forEach(function(t){window.addEventListener(t,function(){on=false;st.classList.remove('drag')})})})();
+
+/* ---------- reviews ---------- */
+var slides=$$('#slides .slide'),si=0;
+slides.forEach(function(s){var q=s.querySelector('blockquote');q.innerHTML=q.textContent.split(' ').map(function(w,i){return '<span class="w"><span style="transition-delay:'+(i*.03).toFixed(2)+'s">'+w+'</span></span>'}).join(' ')});
+function go(d){slides[si].classList.remove('on');si=(si+d+slides.length)%slides.length;slides[si].classList.add('on');$('#revI').textContent='0'+(si+1)}
+$('#revPrev').addEventListener('click',function(){go(-1)});$('#revNext').addEventListener('click',function(){go(1)});
+
+/* ---------- faq ---------- */
+$$('#faq .qa button').forEach(function(b){b.addEventListener('click',function(){var q=b.parentNode,o=!q.classList.contains('open');q.classList.toggle('open',o);b.setAttribute('aria-expanded',o)})});
+
+/* =========================================================
+   QUOTE TICKET (hero)
+   ========================================================= */
+var qc=$('#quote'),qf=$('#qcForm'),qPanes=$$('.qc__pane',qf),qStep=1,qDone=false,qBack=$('#qcBack'),qGoT=$('#qcGoT');
+var QL={job:{replace:'Full replacement',repair:'Repair',leak:'Leak right now',inspect:'Inspection',metal:'Metal roof'},house:{bung:'Bungalow',two:'Two-storey',large:'Larger house'},leak:{now:'Leaking now',rain:'Leaks after big rain',no:'Not leaking'}};
+function qv(n){var r=qf.querySelector('input[name="'+n+'"]:checked');return r?r.value:''}
+function qset(n,v){$$('input[name="'+n+'"]',qf).forEach(function(r){r.checked=r.value===v})}
+function qmsg(n,t){var m=$('.qc__pane[data-step="'+n+'"] [data-msg]',qf);if(m)m.textContent=t||''}
+var qTimer=0;
+function qFocus(){var ae=document.activeElement;if(ae&&ae.matches('.qc__pane.on input'))return; // never pull focus from a field in use
+  var p=$('.qc__pane.on',qf);if(!p)return;var t=qDone?$('#qdT'):(p.querySelector('input:checked')||p.querySelector('input'));if(t)t.focus({preventScroll:true})}
+function showStep(n,focus){qStep=n;
+  qPanes.forEach(function(p){var s=+p.dataset.step;p.classList.toggle('on',s===n);p.classList.toggle('was',s<n);p.setAttribute('aria-hidden',s===n?'false':'true')});
+  $('#qcN').textContent=n>3?'Sent':'0'+n+' / 03';qc.style.setProperty('--qp',(Math.min(n,3)/3).toFixed(4));
+  qBack.classList.toggle('off',n===1||n>3);qGoT.textContent=n===3?'Send my request':'Continue';qc.classList.toggle('is-done',n>3);
+  clearTimeout(qTimer);if(focus)qTimer=setTimeout(qFocus,RM?0:60)}
+// "Leak right now" in step 1 pre-answers step 2; changing the job takes that answer back out
+var leakAuto=false,leakPrev='';
+function jobPicked(v){if(v==='leak'){if(!leakAuto){leakPrev=qv('leak');leakAuto=true;qset('leak','now')}}else if(leakAuto){leakAuto=false;qset('leak',leakPrev)}}
+qf.addEventListener('change',function(e){var t=e.target;if(t.name==='job')jobPicked(t.value);if(t.name==='leak')leakAuto=false;if(t.type==='radio')qmsg(qStep,'')});
+var QF={
+  name:{el:$('#qfName'),chk:function(v){return v.trim()?'':'Who should we ask for?'}},
+  phone:{el:$('#qfPhone'),chk:function(v){var d=v.replace(/\D/g,'');if(!d)return 'So we can call you back.';if(d.length!==10&&!(d.length===11&&d[0]==='1'))return 'Ten digits, please.';return ''}},
+  where:{el:$('#qfWhere'),chk:function(v){return v.trim().length>1?'':'So we send the right crew.'}},
+  email:{el:$('#qfEmail'),chk:function(v){v=v.trim();return !v||/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)?'':'Check it, or leave it blank.'}}
+};
+function qCheck(k,show){var f=QF[k],m=f.chk(f.el.value),w=f.el.parentNode;if(show||w.classList.contains('bad')){w.classList.toggle('bad',!!m);w.querySelector('small').textContent=m;f.el.setAttribute('aria-invalid',m?'true':'false')}return !m}
+Object.keys(QF).forEach(function(k){var f=QF[k];f.el.addEventListener('blur',function(){if(f.el.value.trim())qCheck(k,true)});f.el.addEventListener('input',function(){qCheck(k,false)})});
+function cap(s){s=s.trim().split(/\s+/)[0]||'';return s.charAt(0).toUpperCase()+s.slice(1)}
+function fmtPhone(v){var d=v.replace(/\D/g,'');if(d.length===11&&d[0]==='1')d=d.slice(1);return d.length===10?'('+d.slice(0,3)+') '+d.slice(3,6)+'-'+d.slice(6):v.trim()}
+function fmtWhere(v){v=v.trim();var c=v.replace(/\s/g,'').toUpperCase();return /^[A-Z]\d[A-Z](\d[A-Z]\d)?$/.test(c)?(c.length===6?c.slice(0,3)+' '+c.slice(3):c):v}
+function telText(el,t){el.textContent='';t.split(/(\(\d{3}\) \d{3}-\d{4})/).forEach(function(p,i){if(!p)return;if(i%2){var n=document.createElement('span');n.className='nb';n.textContent=p;el.appendChild(n)}else el.appendChild(document.createTextNode(p))})}
+function qFinish(){var name=cap(QF.name.el.value),job=qv('job'),leak=qv('leak'),urgent=job==='leak'||leak==='now';
+  var d=new Date(),h=d.getHours(),mi=d.getMinutes();$('#qdTime').textContent=((h%12)||12)+':'+(mi<10?'0':'')+mi+(h<12?' am':' pm');
+  $('#qdT').textContent=urgent?'Got it, '+name+'. Stay dry.':'Got it, '+name+'.';
+  $('#qdUrg').hidden=!urgent;
+  var next=urgent?['We call you back within 30 minutes, day or night.','Set a bucket down. If it\'s safe to go up, we tarp it tonight.']
+    :['Will\'s office calls you today from (613) 555-0177.','Free roof check this week, photo report 48 h after.','Got photos of the roof? Keep them handy.'];
+  var ul=$('#qdNext');ul.textContent='';next.forEach(function(t){var li=document.createElement('li'),sp=document.createElement('span');telText(sp,t);li.appendChild(sp);ul.appendChild(li)});
+  telText($('#qdRecap'),[QL.job[job],QL.house[qv('house')],job==='leak'&&leak==='now'?'':QL.leak[leak],fmtWhere(QF.where.el.value),fmtPhone(QF.phone.el.value)].filter(Boolean).join(' · '));
+  qDone=true;storm.classList.add('q-done');showStep(4,true);mbarQ.textContent='Your request ✓'}
+function qReopen(){qDone=false;storm.classList.remove('q-done');mbarQ.textContent='Get a quote →'}
+$('#qdEdit').addEventListener('click',function(){qReopen();showStep(1,true)});
+var q3At=-1e4;
+qf.addEventListener('submit',function(e){e.preventDefault();if(qDone)return;
+  if(qStep===3&&performance.now()-q3At<600)return; /* a quick double-click on Continue must never send a form the visitor has not seen yet */
+  if(qStep===1){if(!qv('job')){qmsg(1,'Pick the closest one. We sort out the details on the phone.');return}showStep(2,true)}
+  else if(qStep===2){if(!qv('house')){qmsg(2,'Tap the closest house size.');return}if(!qv('leak')){qmsg(2,'And is it leaking? A rough answer is fine.');return}q3At=performance.now();showStep(3,true)}
+  else if(qStep===3){var bad=null;['name','phone','where','email'].forEach(function(k){if(!qCheck(k,true)&&!bad)bad=QF[k].el});if(bad){bad.focus({preventScroll:true});return}qFinish()}});
+qBack.addEventListener('click',function(){if(qStep>1&&qStep<4)showStep(qStep-1,true)});
+function openQuote(o){o=o||{};
+  if(o.step){if(qDone)qReopen();if(o.job){qset('job',o.job);jobPicked(o.job)}if(o.house)qset('house',o.house);[1,2].forEach(function(n){qmsg(n,'')});showStep(o.step,false)}
+  var r=qc.getBoundingClientRect(),vis=r.width>0&&r.top>=0&&r.bottom<=window.innerHeight;
+  if(!vis)aimAt(function(){return 0});
+  clearTimeout(qTimer);qTimer=setTimeout(function(){qFocus();qc.classList.remove('qc-call');void qc.offsetWidth;qc.classList.add('qc-call')},vis?40:(lenis?1500:RM?40:900))}
+var mbar=$('#mbar'),mbarQ=$('#mbarQ'),qcVis=true;
+new IntersectionObserver(function(es){qcVis=es[0].isIntersecting},{threshold:.15}).observe(qc);
+// mobile: the headline sits above the ticket, whatever its height
+if(window.ResizeObserver)new ResizeObserver(function(){stage.style.setProperty('--qch',qc.offsetHeight+'px')}).observe(qc);
+showStep(1,false);
+
+/* =========================================================
+   EVERY LAYER (exploded roof section)
+   ========================================================= */
+var lay=$('#layers'),laySvg=$('#laySvg'),layOn=false,layP=0,layHov=-1,layPick=-1,layRef=0,layHold=0,layAct=-1,layMode='shingle';
+var LAYERS=[
+  {n:'Sheathing',p:'Solid boards under everything. We walk the whole deck and replace every sheet that\'s gone soft, because that\'s where nails stop holding and ice dams find their way in.'},
+  {n:'Ice & water shield',p:'A self-sealing membrane along the eaves and in the valleys. When an ice dam backs meltwater up the roof in February, this is what keeps it out of your ceiling.'},
+  {n:'Synthetic underlayment',p:'A tough, breathable sheet over the rest of the deck. If a January gust off the river lifts a shingle, this is the roof that\'s still there.'},
+  {n:'Drip edge',p:'Metal flashing at the edges. It sends water into the eavestrough instead of behind it, so the fascia and the deck edge don\'t rot through years of freeze-thaw.'},
+  {n:'Shingles',nm:'Steel panels',p:'Architectural shingles, six nails each, hand-sealed when it\'s too cold for the sun to do it. Laid to stay down through the gusts that come with an Ottawa ice storm.',pm:'Standing-seam steel with hidden fasteners. Snow slides off before it can load the roof, and there are no exposed screws for ice to work loose.'},
+  {n:'Ridge vent',p:'Lets warm, wet attic air out at the peak. A cold attic is what stops ice dams before they start, so this matters as much as anything on top.'}
+];
+var LO=[70,470],CP=Math.cos(Math.PI/6),SP=Math.sin(Math.PI/6);
+function p3(X,D,Z){return [LO[0]+X*.9+D*.62,LO[1]+X*.32-D*.3-Z]}
+function pr(x,s,z){return p3(x,s*CP,s*SP+(z||0))}
+function pts(a){return a.map(function(p){return p[0].toFixed(1)+','+p[1].toFixed(1)}).join(' ')}
+function add(g,t,a){var e=document.createElementNS(svgNS,t);for(var k in a)if(a[k]!=null)e.setAttribute(k,a[k]);g.appendChild(e);return e}
+function ln(g,a,b,st,w,da){return add(g,'line',{x1:a[0].toFixed(1),y1:a[1].toFixed(1),x2:b[0].toFixed(1),y2:b[1].toFixed(1),stroke:st,'stroke-width':w||1,'stroke-dasharray':da,'stroke-linecap':'round'})}
+function slab(g,x0,x1,y0,y1,z,t,c,top){
+  add(g,'polygon',{points:pts([pr(x0,y0,z+t),pr(x1,y0,z+t),pr(x1,y0,z),pr(x0,y0,z)]),fill:c[1]});
+  add(g,'polygon',{points:pts([pr(x1,y0,z+t),pr(x1,y1,z+t),pr(x1,y1,z),pr(x1,y0,z)]),fill:c[2]});
+  return add(g,'polygon',{points:pts([pr(x0,y0,z+t),pr(x1,y0,z+t),pr(x1,y1,z+t),pr(x0,y1,z+t)]),fill:c[0],'class':top===false?null:'top',stroke:'rgba(236,232,225,.2)','stroke-width':1,'stroke-linejoin':'round'})}
+function marker(g,p,i,label,lx){var m=add(g,'g',{'class':'mk',transform:'translate('+p[0].toFixed(1)+','+p[1].toFixed(1)+')'});add(m,'circle',{r:11});var t=add(m,'text',{});t.textContent=i+1;
+  var l=add(g,'text',{'class':'lbl',x:(p[0]+(lx||18)).toFixed(1),y:(p[1]+3.5).toFixed(1),'text-anchor':lx<0?'end':'start'});l.textContent=label;return l}
+var layG=[],laySp=[],finLbl=null;
+(function buildLayers(){
+  var bg=add(laySvg,'g',{'aria-hidden':'true'});
+  // the frame: rafters waiting for the deck
+  [12,122,232,342,428].forEach(function(x){ln(bg,pr(x,0,-3),pr(x,300,-3),'rgba(236,232,225,.2)',1,'4 5');
+    add(bg,'polygon',{points:pts([pr(x-5,0,-3),pr(x+5,0,-3),pr(x+5,0,-26),pr(x-5,0,-26)]),fill:'none',stroke:'rgba(236,232,225,.24)','stroke-width':1})});
+  var A=p3(440,0,0),R=p3(440,300*CP,300*SP),B=p3(440,300*CP,0);
+  add(bg,'polygon',{points:pts([A,R,B]),fill:'rgba(236,232,225,.025)',stroke:'rgba(236,232,225,.26)','stroke-width':1,'stroke-dasharray':'4 5'});
+  var pt=add(bg,'text',{'class':'lbl',x:(B[0]+12).toFixed(1),y:((R[1]+B[1])/2).toFixed(1)});pt.textContent='7/12 PITCH';
+  var ft=add(bg,'text',{'class':'lbl',x:(B[0]+12).toFixed(1),y:(B[1]+4).toFixed(1)});ft.textContent='RAFTERS @ 16"';
+  function G(i){var g=add(laySvg,'g',{'class':'lg','data-i':i});layG.push(g);laySp.push(new Spring(0,150,15));return g}
+  var g,i,x,y;
+  // 0 sheathing
+  g=G(0);slab(g,0,440,0,300,0,9,['#5A4C3C','#3C3228','#4A3E31']);
+  ln(g,pr(220,0,9),pr(220,300,9),'rgba(20,15,10,.6)',1.2);ln(g,pr(0,150,9),pr(440,150,9),'rgba(20,15,10,.6)',1.2);
+  for(i=0;i<26;i++){x=(i*97)%430+5;y=(i*61)%290+5;ln(g,pr(x,y,9),pr(x+9,y+(i%3)*2,9),'rgba(236,210,170,.12)',1)}
+  marker(g,pr(18,160,9),0,'SHEATHING',-18);
+  // 1 ice & water shield (eave band)
+  g=G(1);slab(g,40,440,0,106,9,3,['#1D2126','#111316','#171A1E']);
+  ln(g,pr(40,53,12),pr(440,53,12),'rgba(236,232,225,.1)',1);
+  marker(g,pr(62,52,12),1,'ICE & WATER · EAVES',-18);
+  // 2 synthetic underlayment
+  g=G(2);slab(g,100,440,94,300,10,2.5,['#596370','#3A424C','#47505A']);
+  for(y=118;y<300;y+=34)ln(g,pr(100,y,12.5),pr(440,y,12.5),'rgba(236,232,225,.26)',1,'7 5');
+  marker(g,pr(124,250,12.5),2,'UNDERLAYMENT',-18);
+  // 3 drip edge (with a down-turned flange)
+  g=G(3);
+  add(g,'polygon',{points:pts([pr(0,-6,11.5),pr(440,-6,11.5),pr(440,-6,-8),pr(0,-6,-8)]),fill:'#8A5028'});
+  slab(g,0,440,-6,16,9.5,2,['#B96F3B','#8A5028','#9C5B2E']);
+  ln(g,pr(0,-6,11.5),pr(440,-6,11.5),'rgba(255,225,195,.55)',1);
+  marker(g,pr(20,-6,-20),3,'DRIP EDGE',-18);
+  // 4 finish: shingle + metal variants
+  g=G(4);var sh=add(g,'g',{'class':'roofin','data-m':'shingle'}),mt=add(g,'g',{'class':'roofin','data-m':'metal',opacity:0});
+  slab(sh,180,440,-3,300,12,5,['#2A2E34','#17191D','#212429']);
+  for(y=12,i=0;y<300;y+=15,i++){ln(sh,pr(180,y,17),pr(440,y,17),'rgba(236,232,225,.15)',1);for(x=180+(i%2?17:34);x<440;x+=34)ln(sh,pr(x,y-15,17),pr(x,y-4,17),'rgba(0,0,0,.55)',1)}
+  slab(mt,180,440,-3,300,12,4,['#272C33','#16191D','#1F2328']);
+  for(x=196;x<440;x+=30){ln(mt,pr(x+2,-3,16),pr(x+2,300,16),'rgba(0,0,0,.55)',2);ln(mt,pr(x,-3,19),pr(x,300,19),'rgba(236,232,225,.42)',1.4);ln(mt,pr(x,-3,16),pr(x,-3,19),'rgba(236,232,225,.42)',1.4)}
+  finLbl=marker(g,pr(214,150,17),4,'ARCHITECTURAL SHINGLE');
+  // 5 ridge vent
+  g=G(5);slab(g,180,440,280,306,17,12,['#1B1E23','#121417','#17191D']);
+  for(x=188;x<440;x+=9)ln(g,pr(x,280,20),pr(x,280,26),'rgba(236,232,225,.3)',1);
+  marker(g,pr(214,293,29),5,'RIDGE VENT');
+  layG.forEach(function(g,i){g.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'&&layE(i,layP)>.5&&!(Math.abs(vel)>60))layHover(i)});g.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')layHov=-1});
+    g.addEventListener('click',function(){layHov=-1;layPick=i;layRef=layProgress();layHold=0;layActivate(i);if(RM)drawLayers(0)})});
+})();
+var layList=$$('#layList li'),layWhyP=$('#layP'),layK=$('#layK');
+function layText(i){var L=LAYERS[i],m=layMode==='metal'&&L.nm;return {n:m?L.nm:L.n,p:m?L.pm:L.p}}
+function layActivate(i,force){if(i===layAct&&!force)return;layAct=i;
+  layG.forEach(function(g,j){g.classList.toggle('on',j===i)});layList.forEach(function(li,j){li.classList.toggle('on',j===i)});
+  var T=layText(i);layWhyP.classList.add('out');clearTimeout(layActivate.t);
+  layActivate.t=setTimeout(function(){layK.innerHTML='<b>L-0'+(i+1)+'</b> · '+T.n.replace('&','&amp;');layWhyP.textContent=T.p;layWhyP.classList.remove('out')},RM?0:180)}
+function layE(i,p){return clamp((p-.05-i*.14)/.12,0,1)}
+function layAt(i){return .05+i*.14+.12}
+function layProgress(){if(RM)return 1;var r=lay.getBoundingClientRect();return clamp(-r.top/(r.height-window.innerHeight),0,1)}
+function layHover(i){layHov=i;layRef=layProgress();layActivate(i)}
+function layGo(i){var r=lay.getBoundingClientRect();layHov=-1;layPick=i;layRef=layAt(i);layHold=performance.now()+2200;layActivate(i);goTo(window.scrollY+r.top+layAt(i)*(r.height-window.innerHeight))}
+function drawLayers(dt){var p=layP,act=0;
+  // a hovered or tapped layer stays picked until the visitor scrolls on
+  if((layHov>=0||layPick>=0)&&performance.now()>layHold&&Math.abs(layProgress()-layRef)>.03)layHov=layPick=-1;
+  var foc=layHov>=0?layHov:layPick;
+  for(var i=0;i<6;i++){var e=layE(i,p),s=laySp[i],drop=(1-sm(e))*(170+i*16);
+    var lift=foc>=0&&i>foc?26:0;s.t=drop+lift;var y=s.step(dt);
+    layG[i].setAttribute('transform','translate(0,'+(-y).toFixed(2)+')');layG[i].style.opacity=clamp(e*2.4,0,1).toFixed(3);layG[i].style.pointerEvents=e>.5?'':'none';
+    layList[i].classList.toggle('down',e>.55);if(e>.35)act=i}
+  layActivate(foc>=0?foc:act)}
+layList.forEach(function(li,i){var b=li.querySelector('button');
+  b.addEventListener('click',function(){if(RM){layHov=-1;layPick=i;layActivate(i);drawLayers(0)}else layGo(i)});
+  b.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'&&layE(i,layP)>.5)layHover(i)});
+  b.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')layHov=-1});
+  b.addEventListener('focus',function(){if(b.matches(':focus-visible')&&layE(i,layP)>.5)layHover(i)});b.addEventListener('blur',function(){layHov=-1})});
+var layTog=$('#layTog'),layTogB=$$('button',layTog);
+function layPill(){var b=$('[aria-checked="true"]',layTog);layTog.style.setProperty('--tx',b.offsetLeft+'px');layTog.style.setProperty('--tw',b.offsetWidth+'px')}
+function setMode(m,focus){if(m===layMode)return;layMode=m;
+  layTogB.forEach(function(b){var on=b.dataset.m===m;b.setAttribute('aria-checked',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus()});layPill();
+  $$('.roofin',laySvg).forEach(function(g){g.setAttribute('opacity',g.dataset.m===m?1:0)});
+  finLbl.textContent=m==='metal'?'STANDING-SEAM STEEL':'ARCHITECTURAL SHINGLE';$('#layMode').textContent=m==='metal'?'Metal':'Shingle';$('#layFinT').textContent=m==='metal'?'Steel panels':'Shingles';
+  if(!RM&&layE(4,layP)>.9)laySp[4].x=Math.min(laySp[4].x+46,60);
+  // show the finish that was just picked; bring it down first if the scene hasn't got there yet
+  layHov=-1;layPick=4;layRef=layProgress();layHold=0;if(!RM&&layE(4,layProgress())<.95)layGo(4);layActivate(4,true);if(RM)drawLayers(0)}
+layTogB.forEach(function(b){b.addEventListener('click',function(){setMode(b.dataset.m)});
+  b.addEventListener('keydown',function(e){if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].indexOf(e.key)<0)return;e.preventDefault();setMode(layMode==='shingle'?'metal':'shingle',true)})});
+new IntersectionObserver(function(es){layOn=es[0].isIntersecting},{rootMargin:'100px'}).observe(lay);
+layPill();document.fonts&&document.fonts.ready.then(layPill);
+if(RM){layP=1;drawLayers(0)}else{layP=layProgress();drawLayers(0)}
+
+/* =========================================================
+   BEFORE / AFTER
+   ========================================================= */
+var ba=$('#ba'),baH=$('#baH'),baS=new Spring(50,220,24),baRaf=0,baLast=0,baDrag=false,baUsed=false;
+var baTB=$('.ba__tag.b',ba),baTA=$('.ba__tag.a',ba);
+function baDraw(){var v=clamp(baS.x,0,100),px=v/100*ba.clientWidth;ba.style.setProperty('--pos',v.toFixed(2)+'%');
+  // a label leaves with its photo, so "Before" never sits on the after shot
+  baTB.classList.toggle('gone',px<baTB.offsetLeft+baTB.offsetWidth);baTA.classList.toggle('gone',px>baTA.offsetLeft)}
+function baKick(){if(baRaf)return;baLast=performance.now();baRaf=requestAnimationFrame(function st(now){var dt=Math.min((now-baLast)/1000,.1);baLast=now;baS.step(dt);baDraw();if(baS.rest()){baS.x=baS.t;baDraw();baRaf=0;return}baRaf=requestAnimationFrame(st)})}
+function baSet(v){v=clamp(v,0,100);baS.t=v;var r=Math.round(v);baH.setAttribute('aria-valuenow',r);baH.setAttribute('aria-valuetext',r+'% before');baKick()}
+function baMove(e){var r=ba.getBoundingClientRect();baSet((e.clientX-r.left)/r.width*100)}
+ba.addEventListener('pointerdown',function(e){if(e.button>0)return;baDrag=baUsed=true;ba.classList.add('drag');try{ba.setPointerCapture(e.pointerId)}catch(_){}baMove(e)});
+ba.addEventListener('pointermove',function(e){if(baDrag)baMove(e)});
+['pointerup','pointercancel','lostpointercapture'].forEach(function(t){ba.addEventListener(t,function(){baDrag=false;ba.classList.remove('drag')})});
+baH.addEventListener('keydown',function(e){var v=baS.t,k=e.key;if(k==='ArrowLeft'||k==='ArrowDown')v-=5;else if(k==='ArrowRight'||k==='ArrowUp')v+=5;else if(k==='PageDown')v-=20;else if(k==='PageUp')v+=20;else if(k==='Home')v=0;else if(k==='End')v=100;else return;e.preventDefault();baUsed=true;baSet(v)});
+if(!RM)new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();setTimeout(function(){if(!baUsed){baSet(64);setTimeout(function(){if(!baUsed)baSet(50)},700)}},900)}},{threshold:.6}).observe(ba);
+
+/* =========================================================
+   OTTAWA JOB MAP + AREA CHECKER
+   ========================================================= */
+var MAPH={'Westboro':[352,252,-10,4,'end'],'The Glebe':[416,280,-10,4,'end'],'Rockcliffe Park':[480,214,0,22,'middle'],'Old Ottawa South':[424,306,-10,4,'end'],'Alta Vista':[470,318,10,4,'start'],'Nepean':[300,330,-10,4,'end'],'Kanata':[118,292,0,20,'middle'],'Stittsville':[84,364,0,20,'middle'],'Barrhaven':[292,452,-10,4,'end'],'Manotick':[380,556,10,4,'start'],'Orléans':[612,214,10,4,'start'],'Greely':[500,536,10,4,'start']};
+var JOBS=[['Full replacement','Kanata','Oct','2026',134,282],['Metal roof','Kanata','May','2026',100,284],['Full replacement','Stittsville','Aug','2026',98,352],['Flashing repair','Nepean','May','2026',312,320],['Full replacement','Barrhaven','Jun','2026',304,440],['Metal roof','Barrhaven','Nov','2026',280,466],['Leak repair','Westboro','Nov','2026',364,244],['Inspection','The Glebe','Apr','2026',426,288],['Skylight reseal','Old Ottawa South','Oct','2026',436,314],['Ice dam repair','Alta Vista','Mar','2026',480,330],['Cedar shake','Rockcliffe Park','Aug','2026',496,214],['Full replacement','Orléans','Jul','2026',632,234],['Storm repair','Orléans','Jun','2026',598,232],['Metal roof','Manotick','Sep','2026',373,541],['Metal roof','Greely','Sep','2026',492,520]];
+var MON={Jan:'January',Feb:'February',Mar:'March',Apr:'April',May:'May',Jun:'June',Jul:'July',Aug:'August',Sep:'September',Oct:'October',Nov:'November',Dec:'December'};
+var mapSvg=$('#mapSvg'),mapEl=$('.map'),tip=$('#mapTip'),hoodEls={},jobEls=[],al=$('#alist');
+Object.keys(MAPH).forEach(function(n){var h=MAPH[n],g=add($('#hoods'),'g',{'class':'hood'});add(g,'circle',{cx:h[0],cy:h[1],r:3.2});var t=add(g,'text',{x:h[0]+h[2],y:h[1]+h[3],'text-anchor':h[4]});t.textContent=n.toUpperCase();hoodEls[n]=g});
+JOBS.forEach(function(j,i){var g=add($('#jobs'),'g',{'class':'job',tabindex:0,role:'img','aria-label':'Example job: '+j[0]+', '+j[1]+', '+MON[j[2]]+' '+j[3]});
+  add(g,'circle',{cx:j[4],cy:j[5],r:14,fill:'transparent'});add(g,'circle',{'class':'f',cx:j[4],cy:j[5],r:10});add(g,'circle',{'class':'c',cx:j[4],cy:j[5],r:5});jobEls.push(g);
+  function show(){showTip(i)}function hide(){if(tipI===i)hideTip()}
+  g.addEventListener('pointerenter',show);g.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')hide()});g.addEventListener('focus',show);g.addEventListener('blur',hide);
+  g.addEventListener('click',function(e){e.stopPropagation();show()})});
+var tipI=-1;
+var mapScroll=$('#mapScroll');
+function showTip(i){var j=JOBS[i],sw=mapSvg.clientWidth,shh=mapSvg.clientHeight,x=j[4]/800*sw,y=j[5]/620*shh,x0=mapScroll.scrollLeft,x1=Math.min(sw,x0+mapScroll.clientWidth);tipI=i;
+  tip.innerHTML='<span class="mono">Job · '+j[2]+' '+j[3]+'</span><b>'+j[0]+'</b><span>'+j[1]+'</span>';
+  var w=tip.offsetWidth||180;tip.style.left=clamp(x,x0+w/2+8,x1-w/2-8)+'px';tip.style.top=y+'px';tip.classList.toggle('below',y<tip.offsetHeight+22);tip.classList.add('on');
+  jobEls.forEach(function(g,k){g.classList.toggle('on',k===i)});hoodHi(j[1])}
+function hideTip(){tipI=-1;tip.classList.remove('on');jobEls.forEach(function(g){g.classList.remove('on')});hoodHi(null)}
+document.addEventListener('click',function(e){if(tipI>=0&&!e.target.closest('.job'))hideTip()});
+mapScroll.addEventListener('scroll',function(){if(tipI>=0)showTip(tipI)},{passive:true});
+var hoodSticky=null;
+function hoodHi(n){n=n||hoodSticky;Object.keys(hoodEls).forEach(function(k){hoodEls[k].classList.toggle('on',k===n)});$$('li',al).forEach(function(li){li.classList.toggle('on',li.dataset.h===n)})}
+HOODS.forEach(function(h){var li=document.createElement('li');li.dataset.h=h[0];li.innerHTML='<span>'+h[0]+'</span><span>'+h[1]+' km</span>';al.appendChild(li);
+  li.addEventListener('pointerenter',function(){hoodHi(h[0])});li.addEventListener('pointerleave',function(){hoodHi(null)})});
+function nrm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/['’‘]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim()}
+function esc(s){return s.replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+var ALIAS={'glebe':'The Glebe','rockcliffe':'Rockcliffe Park','old ottawa south':'Old Ottawa South','oos':'Old Ottawa South','orleans':'Orléans','kanata north':'Kanata','kanata south':'Kanata','bells corners':'Nepean','centrepointe':'Nepean','westboro village':'Westboro','riverside south':'Manotick','findlay creek':'Greely'};
+var INSIDE=['centretown','downtown','downtown ottawa','ottawa','sandy hill','new edinburgh','vanier','hintonburg','little italy','byward market','lowertown','old ottawa east','civic','carlington','overbrook','beacon hill','blackburn hamlet','hunt club','south keys','gloucester','cumberland','riverview','manor park','lindenlea','britannia','bayshore','crystal bay','carp','richmond','osgoode','navan','north gower','kars','metcalfe','vars','emerald woods','leitrim','merivale','qualicum','katimavik','morgans grant','fallowfield','half moon bay','limebank'];
+var FAR=['carleton place','arnprior','kemptville','rockland','almonte','constance bay','perth','smiths falls','embrun','russell','casselman','hawkesbury','brockville','cornwall','kingston','pembroke','renfrew','winchester'];
+var QCx=['gatineau','hull','aylmer','chelsea','wakefield','buckingham','cantley','val des monts','masson','quebec'];
+function title(s){return s.length<4?s.toUpperCase():s.toLowerCase().replace(/(^|[\s-])\S/g,function(c){return c.toUpperCase()})}
+var TAIL=/[\s,]+(ottawa|ontario|on|ont|canada)[\s.]*$/i;
+function known(s){return INSIDE.indexOf(s)>=0||FAR.indexOf(s)>=0||QCx.indexOf(s)>=0||ALIAS.hasOwnProperty(s)||HOODS.some(function(h){var n=nrm(h[0]);return n===s||n.replace(/^the /,'')===s||(s.length>=4&&n.indexOf(s)===0)})}
+function areaAnswer(raw){var s=nrm(raw),c=raw.replace(/\s/g,'').toUpperCase(),hood=null;hoodSticky=null;
+  for(var tr=raw.trim(),q=0;q<3&&!known(nrm(tr))&&TAIL.test(tr);q++){tr=tr.replace(TAIL,'');if(known(nrm(tr))){raw=tr;s=nrm(tr)}}
+  if(!s)return 'Type a neighbourhood like <b>Kanata</b>, or the first three characters of your postal code.';
+  if(/^[A-Z]\d[A-Z]/.test(c)){var f=c.slice(0,3),d=f[1],L=f[2];
+    if(f[0]==='K'){if(f==='K0A')return '<b>Probably.</b> K0A covers the rural edges of Ottawa and most of it is inside our 35 km. Call (613) 555-0177 to confirm.';
+      if(d==='1'||d==='2'||(d==='4'&&'ABCMP'.indexOf(L)>=0))return '<b>Yes.</b> '+f+' is inside our area. Free roof check within the week.';
+      return '<b>Just outside.</b> '+f+' is past our usual area. Call (613) 555-0177 and we\'ll tell you straight.'}
+    if(f[0]==='J')return '<b>Not on the Quebec side.</b> Roofing there needs an RBQ licence, which we don\'t hold. Look for a roofer licensed in Quebec.';
+    return 'That postal code isn\'t in the Ottawa area. We stay within 35 km of Parliament Hill.'}
+  HOODS.forEach(function(h){if(nrm(h[0])===s||nrm(h[0]).replace(/^the /,'')===s)hood=h[0]});
+  if(!hood&&ALIAS.hasOwnProperty(s))hood=ALIAS[s];
+  if(!hood)HOODS.forEach(function(h){if(!hood&&s.length>=4&&nrm(h[0]).indexOf(s)===0)hood=h[0]});
+  if(hood){var H=HOODS.filter(function(h){return h[0]===hood})[0],J=JOBS.filter(function(j){return j[1]===hood})[0];hoodSticky=hood;hoodHi(hood);
+    var named=nrm(hood)===s||nrm(hood).replace(/^the /,'')===s||nrm(hood).indexOf(s)===0?hood:title(raw.trim())+' ('+hood+')';
+    return '<b>Yes.</b> We\'re on roofs around '+esc(named)+' most weeks, about '+H[1]+' km from Parliament Hill.'+(J?' Latest example: '+J[0].toLowerCase()+', '+MON[J[2]]+'.':'')}
+  if(INSIDE.indexOf(s)>=0)return '<b>Yes.</b> '+esc(title(raw.trim()))+' is inside our area. Free roof check within the week.';
+  if(FAR.indexOf(s)>=0)return '<b>Just outside.</b> '+esc(title(raw.trim()))+' is past our usual 35 km. Call (613) 555-0177; for full replacements we often still go.';
+  if(QCx.indexOf(s)>=0)return '<b>Not on the Quebec side.</b> Roofing there needs an RBQ licence, which we don\'t hold. Look for a roofer licensed in Quebec.';
+  return 'We don\'t know that one yet. Try your postal code, or call (613) 555-0177.'}
+function mapCenter(){if(mapScroll.scrollWidth>mapScroll.clientWidth)mapScroll.scrollLeft=(mapScroll.scrollWidth-mapScroll.clientWidth)*.42}mapCenter();
+$('#chk').addEventListener('submit',function(e){e.preventDefault();$('#chkOut').innerHTML=areaAnswer($('#chkIn').value).replace(/\(613\) 555-0177/g,'<span class="nb">$&</span>');hoodHi(null)});
+
+/* =========================================================
+   SECTION HAND-OFFS (background eases between sections)
+   ========================================================= */
+var BGS=$$('[data-bg]').map(function(s){var h=s.dataset.bg;return {el:s,c:[parseInt(h.substr(1,2),16),parseInt(h.substr(3,2),16),parseInt(h.substr(5,2),16)]}}),lastBg='';
+function bgTick(vh){var i=0;for(var k=0;k<BGS.length;k++)if(BGS[k].el.getBoundingClientRect().top<vh*.5)i=k;
+  var a=BGS[i].c,c=a;if(i+1<BGS.length){var t=sm(clamp((vh*.95-BGS[i+1].el.getBoundingClientRect().top)/(vh*.45),0,1)),b=BGS[i+1].c;c=[lerp(a[0],b[0],t),lerp(a[1],b[1],t),lerp(a[2],b[2],t)]}
+  var s='rgb('+Math.round(c[0])+','+Math.round(c[1])+','+Math.round(c[2])+')';if(s!==lastBg){document.body.style.backgroundColor=s;lastBg=s}}
+
+/* ---------- loop ---------- */
+var hdr=$('#hdr'),lastY=0,last=performance.now(),stormOn=true;
+new IntersectionObserver(function(es){stormOn=es[0].isIntersecting},{rootMargin:'50px'}).observe(storm);
+function frame(now){var dt=Math.min((now-last)/1000,.1);last=now;if(lenis)lenis.raf(now);
+  var y=window.scrollY,vh=window.innerHeight;vel=lerp(vel,(y-lastScroll)/Math.max(dt,.001),ease(.1,dt));lastScroll=y;
+  var sr=storm.getBoundingClientRect();hdr.classList.toggle('solid',sr.bottom<Math.max(vh,document.getElementById('stage').offsetHeight)-16); // solid as soon as the headline and card start sliding under it
+  if(y>lastY+4&&sr.bottom<0)hdr.classList.add('hide');else if(y<lastY-4)hdr.classList.remove('hide');lastY=y;
+  mbar.classList.toggle('on',!qcVis);
+  bgTick(vh);reveal();aimTick(dt);
+  if(layOn&&!RM){layP=lerp(layP,layProgress(),ease(.1,dt));drawLayers(dt)}
+  if(stormOn&&!RM){Pt=stormProgress();P=lerp(P,Pt,ease(.09,dt));drawStorm(dt,false)}
+  if(reelMax>0){var rr=reelWrap.getBoundingClientRect();var rp=clamp(-rr.top/(rr.height-vh),0,1);reelX=lerp(reelX,rp*reelMax,ease(.09,dt));reelTrack.style.transform='translate3d('+(-reelX).toFixed(1)+'px,0,0)';$('#reelProg').parentNode.style.setProperty('--p',(reelX/reelMax).toFixed(4))}
+  requestAnimationFrame(frame)}
+var lastW=window.innerWidth;
+function onResize(){if(window.innerWidth!==lastW){lastW=window.innerWidth;mapCenter()}resize();sizeReel();layPill();if(tipI>=0)showTip(tipI);if(RM){P=Pt;drawStorm(0,true)}}
+window.addEventListener('resize',function(){clearTimeout(onResize.t);onResize.t=setTimeout(onResize,150)});
+resize();sizeReel();
+if(RM){P=Pt=0;drawStorm(0,true)}
+document.fonts&&document.fonts.ready.then(sizeReel);window.addEventListener('load',sizeReel);
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

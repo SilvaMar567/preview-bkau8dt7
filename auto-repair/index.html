@@ -1,0 +1,1763 @@
+<!DOCTYPE html>
+<html lang="en-CA" style="background:#121110">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Torque House · Honest auto repair in Ottawa (Concept site)</title>
+<meta name="description" content="Concept site: Torque House is a fictional Ottawa auto repair shop. Photos of every problem, prices by text, nothing fixed without your OK. Brakes, tires, diagnostics and winter tire storage.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Torque House · Honest repairs. Straight answers. (Concept site)">
+<meta property="og:description" content="A one-page concept website by Ottawa Web SEO for Ottawa auto repair shops. Tap the car, read the inspection, approve only what you want.">
+<meta property="og:url" content="https://silvamar567.github.io/preview-bkau8dt7/auto-repair/">
+<meta property="og:image" content="https://silvamar567.github.io/preview-bkau8dt7/auto-repair/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Torque House, a concept auto repair website by Ottawa Web SEO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#121110">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=Inter:wght@400&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=Inter:wght@400&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=Inter:wght@400&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="preload" as="script" href="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js">
+<link rel="preload" as="script" href="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js">
+<link rel="preload" as="script" href="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js">
+<link rel="preload" as="image" href="assets/hero.jpg" imagesrcset="assets/m/hero-1280.jpg 1280w, assets/m/hero-1800.jpg 1800w, assets/hero.jpg 2560w" imagesizes="(max-width:600px) 111vw, (max-width:1000px) 90vw, 137vw">
+<style>
+:root{
+  --dk:#121110; --dk2:#1A1816; --dk3:#23201D; --pp:#EDE9E1; --pp2:#E4DFD4; --pink:#1B1917; --mu:#8C857A; --mu2:#6E685F;
+  --red:#D94B3B; --grn:#6FA36B; --amb:#E0A83A;
+  --hd:rgba(237,233,225,.12); --hd2:rgba(237,233,225,.22); --hp:rgba(27,25,23,.14); --hp2:rgba(27,25,23,.28);
+  --f-d:'Barlow Condensed','Arial Narrow',system-ui,sans-serif; --f-t:'Barlow',system-ui,sans-serif; --f-m:'JetBrains Mono',ui-monospace,monospace;
+  --s1:8px; --s2:16px; --s3:24px; --s4:40px; --s5:64px; --s6:104px; --s7:160px;
+  --gut:clamp(18px,4vw,56px); --ease:cubic-bezier(.2,.8,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--dk);color:var(--pp);font:400 17px/1.55 var(--f-t);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--amb);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mono{font:500 11px/1.4 var(--f-m);letter-spacing:.12em;text-transform:uppercase;color:var(--mu)}
+.wrap{padding:0 var(--gut);max-width:1560px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-d);text-transform:uppercase;margin:0;font-weight:700}
+h2{font-size:clamp(44px,6.2vw,104px);line-height:.88;letter-spacing:-.01em}
+h3{font-size:clamp(22px,2vw,30px);line-height:1;letter-spacing:.005em}
+p{margin:0}
+
+/* concept bar */
+.cbar{height:34px;background:#0D0C0B;color:#EDE6DA;font:400 12px/1 'Inter',sans-serif;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--gut);position:relative;z-index:6}
+.cbar-l{display:flex;align-items:center;gap:10px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cdot{width:6px;height:6px;border-radius:50%;background:#C9A25B;flex:none}
+.clab{font:500 10.5px/1 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#C9A25B}
+.cbar a{text-decoration:none;white-space:nowrap;border-bottom:1px solid rgba(237,230,218,.3);padding-bottom:1px}
+.cbar a:hover{border-color:#EDE6DA}
+.cs{display:none}
+.cbar-l .cl,.cbar-l .cs{min-width:0;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:1000px){.cl{display:none}.cs{display:inline}}
+@media (max-width:420px){.clab{display:none}}
+
+/* preloader */
+#pre{position:fixed;inset:0;background:var(--dk);z-index:100;display:grid;place-items:center;pointer-events:none;transition:transform .5s cubic-bezier(.7,0,.2,1)}
+#pre.out{transform:translateY(-100%)}
+#pre .pr{width:min(360px,80vw)}
+#pre .sq{display:flex;gap:6px;margin:16px 0 12px}
+#pre .sq i{flex:1;height:10px;background:var(--dk3);transition:background .2s}
+#pre .ro{font:700 44px/1 var(--f-d);text-transform:uppercase;letter-spacing:.01em}
+
+/* header */
+.hd{display:flex;justify-content:space-between;align-items:center;padding:18px var(--gut);border-bottom:1px solid var(--hd);gap:20px;position:relative;z-index:4;background:var(--dk)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font:700 26px/1 var(--f-d);text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
+.logo svg{width:34px;height:34px;flex:none}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a.l{font:600 15px/1 var(--f-d);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:rgba(237,233,225,.75);position:relative;padding:6px 0;transition:color .3s}
+.nav a.l:hover{color:var(--pp)}
+.nav a.l::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav a.l:hover::after{transform:scaleX(1)}
+.open{display:flex;align-items:center;gap:8px;font:500 11px/1 var(--f-m);letter-spacing:.1em;text-transform:uppercase;color:var(--mu);white-space:nowrap}
+.open i{width:8px;height:8px;border-radius:50%;background:var(--grn)}
+.btn{--c:var(--red);display:inline-flex;align-items:center;gap:12px;padding:16px 22px;background:var(--c);color:#fff;text-decoration:none;font:700 17px/1 var(--f-d);letter-spacing:.08em;text-transform:uppercase;border:0;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;border-radius:3px;transition:transform .15s,box-shadow .25s;box-shadow:0 2px 0 rgba(0,0,0,.35)}
+.btn::after{content:"";position:absolute;inset:0;background:var(--pink);transform:translateX(-101%);transition:transform .45s var(--ease);z-index:-1}
+.btn:hover::after{transform:none}
+.btn:active{transform:translateY(2px);box-shadow:0 0 0 rgba(0,0,0,.35)}
+.btn .ar{transition:transform .35s var(--ease)}
+.btn:hover .ar{transform:translateX(4px)}
+.btn.line{background:transparent;color:var(--pp);box-shadow:inset 0 0 0 1px var(--hd2)}
+.btn.line::after{background:var(--pp)}
+.btn.line:hover{color:var(--pink)}
+@media (hover:none){.btn:hover::after{transform:translateX(-101%)}.btn.line:hover{color:var(--pp)}}
+@media (max-width:1000px){.nav a.l{display:none}}
+@media (max-width:620px){.open{display:none}.nav .btn{padding:12px 14px;font-size:15px;white-space:nowrap}}
+@media (max-width:380px){.nav .btn .ar{display:none}}
+
+/* hero */
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.35fr);min-height:max(680px,calc(100vh - 34px - 75px))}
+.h-l{position:relative;z-index:2;padding:clamp(30px,5vw,72px) 0 var(--s4) var(--gut);display:flex;flex-direction:column;justify-content:space-between}
+h1{font-size:clamp(66px,9.4vw,168px);line-height:.82;letter-spacing:-.015em;margin:var(--s3) 0 var(--s4);width:max-content;max-width:calc(100vw - 2*var(--gut))}
+h1 .ln{display:block;overflow:hidden;padding-top:.04em}
+h1 .ln>span{display:inline-block}
+h1 .r{color:var(--red)}
+.h-sub{max-width:400px;font-size:clamp(17px,1.3vw,19px);color:rgba(237,233,225,.8);margin-bottom:var(--s4)}
+.h-cta{display:flex;gap:12px;flex-wrap:wrap}
+.h-meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:var(--s5)}
+.h-meta div{border-top:2px solid var(--pp);padding-top:10px;min-width:120px}
+.h-meta b{display:block;font:700 26px/1 var(--f-d);text-transform:uppercase}
+.h-r{position:relative;overflow:hidden;background:#0c0b0a}
+.h-r img{position:absolute;inset:0;width:100%;height:110%;object-fit:cover;object-position:58% 50%;will-change:transform}
+.h-r::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--dk) 0%,rgba(18,17,16,0) 28%),linear-gradient(0deg,rgba(18,17,16,.6),transparent 40%);pointer-events:none}
+.ticket{position:absolute;z-index:3;right:clamp(16px,3vw,48px);bottom:clamp(20px,4vw,56px);width:min(330px,80vw);background:var(--pp);color:var(--pink);padding:18px 20px 16px;transform:rotate(-2.2deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.7),0 4px 10px rgba(0,0,0,.3)}
+.ticket::before{content:"";position:absolute;left:0;right:0;top:-7px;height:8px;background:radial-gradient(circle at 6px 0,transparent 5px,var(--pp) 5.5px) 0 0/12px 8px repeat-x}
+.ticket .tt{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--pink);padding-bottom:8px;margin-bottom:6px}
+.ticket .tt b{font:700 24px/1 var(--f-d);text-transform:uppercase}
+.ticket .mono{color:var(--mu2)}
+.trow{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed var(--hp2);font:500 12px/1.3 var(--f-m);letter-spacing:.04em}
+.trow span:first-child{color:var(--mu2);text-transform:uppercase;letter-spacing:.1em;font-size:10.5px}
+.ticket .sig{margin-top:12px;display:flex;justify-content:space-between;align-items:flex-end}
+.ticket .sig svg{width:110px;height:34px}
+.stamp{font:700 15px/1 var(--f-d);letter-spacing:.12em;text-transform:uppercase;color:var(--grn);border:2px solid var(--grn);padding:5px 8px;transform:rotate(-8deg);border-radius:3px}
+@media (max-width:900px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .h-l{padding:var(--s4) var(--gut) var(--s3)}
+  h1{font-size:clamp(60px,19vw,110px);width:auto}
+  .h-r{height:min(110vw,560px)}
+  .h-r::after{background:linear-gradient(180deg,var(--dk) 0%,rgba(18,17,16,0) 22%)}
+  .h-meta{margin-top:var(--s4);gap:18px}
+  .h-meta div{min-width:0;flex:1}
+  .ticket{left:var(--gut);right:auto;bottom:22px;width:min(300px,78vw)}
+}
+
+/* paper sheet */
+.sheet{position:relative;background:var(--pp);color:var(--pink);margin:0 auto;max-width:calc(1560px - 2*var(--gut));box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.sheet::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='p'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .55  0 0 0 0 .5  0 0 0 0 .42  0 0 0 .18 0'/></filter><rect width='100%' height='100%' filter='url(%23p)'/></svg>")}
+.sheet .mono{color:var(--mu2)}
+.sheet-wrap{padding:0 var(--gut)}
+.perf{position:absolute;left:0;right:0;height:10px;background:radial-gradient(circle at 7px 5px,var(--dk) 3.5px,transparent 4px) 0 0/14px 10px repeat-x}
+.perf.t{top:0}.perf.b{bottom:0}
+.form-head{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,1fr));border-bottom:2px solid var(--pink)}
+.form-head>div{padding:22px 18px 14px;border-left:1px solid var(--hp2)}
+.form-head>div:first-child{border-left:0;padding-left:clamp(20px,3vw,44px)}
+.form-head b{display:block;font:600 18px/1.2 var(--f-t);margin-top:4px}
+.form-head h2{font-size:clamp(34px,3.6vw,58px)}
+@media (max-width:900px){
+  .form-head{grid-template-columns:1fr 1fr}
+  .form-head>div:first-child{grid-column:1/-1;padding-left:20px}
+  .form-head>div:nth-child(2),.form-head>div:nth-child(4){border-left:0;padding-left:20px}
+  .form-head>div{border-top:1px solid var(--hp2);padding:14px 14px 10px}
+  .form-head>div:first-child{border-top:0}
+}
+
+/* inspection */
+#inspect{padding:var(--s6) 0 var(--s6)}
+#inspect,#book{overflow:hidden}
+.ins{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.carbox{padding:clamp(20px,3vw,44px);border-right:1px solid var(--hp2);position:relative;display:flex;flex-direction:column}
+.carbox .car{margin:auto 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:var(--s3)}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 11px;border:1px solid var(--hp2);background:transparent;font:500 11px/1 var(--f-m);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;border-radius:2px;transition:background .25s,color .25s,border-color .25s;color:var(--pink)}
+.chip i,.dot{width:9px;height:9px;flex:none;display:inline-block}
+.chip:hover{border-color:var(--pink)}
+.chip[aria-pressed="true"]{background:var(--pink);color:var(--pp);border-color:var(--pink)}
+.u{background:var(--red)}.s{background:var(--amb)}.g{background:var(--grn)}
+.car{position:relative;width:100%;aspect-ratio:1000/430}
+.car svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.car .ol{fill:none;stroke:var(--pink);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.car .thin{fill:none;stroke:var(--pink);stroke-width:1.2;stroke-linecap:round}
+.car .xr{fill:none;stroke:var(--mu2);stroke-width:1.2;stroke-dasharray:4 4}
+.car .xr.on{stroke:var(--pink);stroke-dasharray:none;stroke-width:1.8}
+.hs{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:0;background:transparent;cursor:pointer;padding:0;z-index:2}
+.hs::before{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px var(--pp);transition:transform .35s var(--ease)}
+.hs::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--c);opacity:.0;transform:scale(.6);animation:ring 2.2s infinite}
+.hs[data-v="u"]{--c:var(--red)}.hs[data-v="s"]{--c:var(--amb)}.hs[data-v="g"]{--c:var(--grn)}
+.hs:hover::before,.hs[aria-pressed="true"]::before{transform:scale(1.35)}
+.hs[aria-pressed="true"]::after{animation:none;opacity:1;transform:scale(1)}
+.hs .lbl{position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%) translateY(4px);white-space:nowrap;background:var(--pink);color:var(--pp);font:500 10px/1 var(--f-m);letter-spacing:.1em;text-transform:uppercase;padding:6px 8px;opacity:0;transition:opacity .25s,transform .25s;pointer-events:none}
+.hs:hover .lbl,.hs:focus-visible .lbl,.hs[aria-pressed="true"] .lbl{opacity:1;transform:translateX(-50%)}
+@keyframes ring{0%{opacity:.8;transform:scale(.6)}100%{opacity:0;transform:scale(1.5)}}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:var(--s3)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.card{padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;gap:18px;position:relative;min-height:100%}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.verdict{display:inline-flex;align-items:center;gap:8px;padding:7px 11px;font:700 15px/1 var(--f-d);letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--c,var(--red));border-radius:2px}
+.card h3{font-size:clamp(34px,3.2vw,52px);line-height:.9}
+.cph{position:relative;aspect-ratio:16/10;overflow:hidden;background:linear-gradient(150deg,#3a352f,#1d1b18 70%)}
+.cph::before{content:"";position:absolute;inset:0;opacity:.4;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.cph::after{content:attr(data-cap);position:absolute;left:12px;bottom:10px;font:500 10px/1 var(--f-m);letter-spacing:.12em;text-transform:uppercase;color:rgba(237,233,225,.6)}
+.cph:has(img)::after{content:none} /* the filename caption is only for a photo that failed to load */
+.cph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.cph .meas{position:absolute;z-index:2;right:10px;top:10px;background:var(--pp);color:var(--pink);font:500 11px/1.3 var(--f-m);letter-spacing:.04em;padding:7px 9px;border-left:3px solid var(--c,var(--red))}
+.cph .circ{position:absolute;z-index:2;left:45%;top:49%;width:15%;height:48%;border:2px solid var(--c,var(--red));border-radius:50%;transform:translate(-50%,-50%) rotate(-8deg)}
+.note{font-size:17px;line-height:1.5;min-height:4.5em}
+.note b{font-weight:600}
+.pline{display:flex;justify-content:space-between;align-items:center;gap:14px;border-top:2px solid var(--pink);padding-top:14px;flex-wrap:wrap}
+.pline .pr2{font:700 40px/1 var(--f-d);font-variant-numeric:tabular-nums}
+.ap{display:flex;gap:8px}
+.ap button{padding:12px 16px;font:700 15px/1 var(--f-d);letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--pink);background:transparent;color:var(--pink);cursor:pointer;border-radius:2px;transition:background .2s,color .2s,transform .12s}
+.ap .yes{min-width:104px}
+.ap button:active{transform:translateY(1px)}
+.ap button[aria-pressed="true"].yes{background:var(--grn);border-color:var(--grn);color:#fff}
+.ap button[aria-pressed="true"].no{background:var(--pink);color:var(--pp)}
+.ap button:disabled{opacity:.4;cursor:default}
+.totbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s3);align-items:center;border-top:2px solid var(--pink);padding:18px clamp(20px,3vw,44px) 26px;background:var(--pp2)}
+.lines{display:flex;flex-wrap:wrap;gap:6px 16px;font:500 12px/1.4 var(--f-m);letter-spacing:.04em}
+.lines span{display:inline-flex;align-items:center;gap:7px}
+.lines span.ok{text-decoration:none;font-weight:500}
+.lines span.off{color:var(--mu2);text-decoration:line-through}
+.tot{text-align:right}
+.tot b{display:block;font:700 clamp(40px,4.4vw,64px)/.9 var(--f-d);font-variant-numeric:tabular-nums}
+.ex{display:inline-flex;align-items:center;padding:4px 8px;border:1px solid currentColor;border-radius:2px;font:500 9.5px/1 var(--f-m);letter-spacing:.14em;text-transform:uppercase;opacity:.7;white-space:nowrap}
+@media (max-width:900px){
+  .ins{grid-template-columns:minmax(0,1fr)}
+  .carbox{border-right:0;border-bottom:1px solid var(--hp2);padding:20px 6px}.note{min-height:7.5em}.carbox .chips,.carbox .legend{padding:0 8px}
+  .hs{width:24px;height:24px;margin:-12px 0 0 -12px}.hs .lbl{display:none}.hs::before{inset:6px}
+  .totbar{grid-template-columns:minmax(0,1fr)}
+  .tot{text-align:left}
+  .chips{gap:5px}.chip{padding:7px 8px;font-size:10px}
+}
+
+/* promise */
+#promise{padding:var(--s6) 0}
+.pro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(30px,6vw,110px);align-items:start}
+.pro h2 em{font-style:normal;color:var(--red)}
+.steps{list-style:none;margin:var(--s5) 0 0;padding:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:80px minmax(0,1fr);gap:16px;padding:22px 0;border-top:1px solid var(--hd)}
+.steps li:last-child{border-bottom:1px solid var(--hd)}
+.steps .n{font:700 46px/.8 var(--f-d);color:var(--dk3);-webkit-text-stroke:1px var(--mu);transition:color .5s,-webkit-text-stroke-color .5s}
+.steps li.on .n{color:var(--red);-webkit-text-stroke-color:var(--red)}
+.steps h3{margin-bottom:6px}
+.steps p{color:rgba(237,233,225,.72)}
+.phone{position:sticky;top:30px;width:min(380px,100%);margin-left:auto;background:#0b0a09;border:1px solid var(--hd2);border-radius:38px;padding:14px;box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+.screen{background:var(--dk2);border-radius:28px;padding:18px 14px 20px;min-height:560px;display:flex;flex-direction:column}
+.sc-h{display:flex;flex-direction:column;align-items:center;gap:6px;padding-bottom:14px;border-bottom:1px solid var(--hd);margin-bottom:14px}
+.sc-h i{width:40px;height:40px;border-radius:50%;background:var(--red);display:grid;place-items:center;font:700 16px/1 var(--f-d);color:#fff;font-style:normal}
+.sc-h b{font:600 14px/1 var(--f-t)}
+.msgs{position:relative;display:flex;flex-direction:column;gap:10px;flex:1}
+.msg{max-width:84%;padding:10px 13px;border-radius:18px;font-size:14.5px;line-height:1.4;background:var(--dk3);align-self:flex-start;border-bottom-left-radius:5px;opacity:0;transform:translateY(10px) scale(.98);transition:opacity .45s,transform .55s var(--ease)}
+.msg.me{background:var(--grn);color:#0d140c;align-self:flex-end;border-bottom-left-radius:18px;border-bottom-right-radius:5px}
+.msg.in{opacity:1;transform:none}
+.msg .att{display:block;margin:8px 0 4px;height:86px;border-radius:10px;background:#24201c url(assets/m/inspect-brakes-640.jpg) 50% 42%/cover;position:relative;overflow:hidden}
+.msg .att::before{content:"";position:absolute;left:38%;top:20%;width:36px;height:52px;border:2px solid var(--red);border-radius:50%}
+.typing{position:absolute;left:0;top:0;display:none;gap:4px;padding:12px 14px;background:var(--dk3);border-radius:18px}
+.typing.on{display:flex}
+.typing i{width:6px;height:6px;border-radius:50%;background:var(--mu);animation:tp 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{0%,60%,100%{transform:none;opacity:.4}30%{transform:translateY(-4px);opacity:1}}
+@media (max-width:900px){.pro{grid-template-columns:minmax(0,1fr)}.phone{position:relative;top:0;margin:0 auto}.screen{min-height:520px}.steps li{grid-template-columns:56px minmax(0,1fr)}.steps .n{font-size:38px}}
+
+/* price board */
+#prices{padding:var(--s6) 0}
+.board-wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:var(--s5);align-items:start}
+.board{background:#0c0b0a;border:10px solid #2b2621;box-shadow:inset 0 0 0 1px #000,0 30px 60px -30px rgba(0,0,0,.9);padding:26px clamp(16px,3vw,36px);
+  background-image:repeating-linear-gradient(180deg,transparent 0,transparent 13px,rgba(255,255,255,.035) 13px,rgba(255,255,255,.035) 14px)}
+.board h3{font-size:16px;letter-spacing:.2em;color:var(--amb);margin:18px 0 6px}
+.board h3:first-child{margin-top:0}
+.bi{display:flex;align-items:baseline;gap:10px;padding:9px 0;font:600 clamp(19px,1.7vw,25px)/1.1 var(--f-d);text-transform:uppercase;letter-spacing:.04em;color:#F3F0E8}
+.bi .dots{flex:1;border-bottom:2px dotted rgba(243,240,232,.25);transform:translateY(-5px);min-width:20px}
+.bi .pr{font-family:var(--f-m);font-weight:500;font-size:clamp(15px,1.3vw,19px);letter-spacing:0;font-variant-numeric:tabular-nums}
+.bi small{display:block;font:400 12px/1.3 var(--f-t);text-transform:none;letter-spacing:0;color:var(--mu);margin-top:3px}
+.bi>span:first-child{max-width:70%}
+.bfoot{display:flex;justify-content:space-between;gap:12px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(243,240,232,.12);flex-wrap:wrap;color:var(--mu)}
+.why p{color:rgba(237,233,225,.75);margin-top:var(--s3);max-width:420px}
+.why ul{list-style:none;padding:0;margin:var(--s4) 0 0}
+.why li{padding:14px 0;border-top:1px solid var(--hd);display:flex;gap:14px;align-items:baseline}
+.why li b{font:700 20px/1 var(--f-d);color:var(--red);min-width:30px}
+@media (max-width:900px){.board-wrap{grid-template-columns:minmax(0,1fr)}.board{border-width:6px}}
+
+/* winter */
+#winter{background:var(--amb);color:#1d1503;padding:var(--s6) 0;overflow:hidden}
+#winter .mono{color:#5c4410}
+.win{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(30px,5vw,90px);align-items:center}
+#winter h2{font-size:clamp(50px,7vw,120px)}
+.win p{max-width:440px;margin-top:var(--s3);font-size:18px}
+.chart{position:relative}
+.chart svg{width:100%;height:auto;overflow:visible;display:block}
+.chart text{font-family:'JetBrains Mono',monospace;font-size:11px;fill:#5c4410}
+.chart .mt{cursor:default}
+@media (max-width:620px){.chart text{font-size:18px!important}}
+.win-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:var(--s4)}
+#winter .btn{--c:#1d1503}
+#winter .btn::after{background:var(--red)}
+.wfacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:var(--s5);border-top:2px solid #1d1503}
+.wfacts div{padding:16px 16px 0 0}
+.wfacts div+div{padding-left:16px;border-left:1px solid rgba(29,21,3,.25)}
+.wfacts b{display:block;font:700 30px/1 var(--f-d);text-transform:uppercase}
+@media (max-width:900px){.win{grid-template-columns:minmax(0,1fr)}.wfacts{grid-template-columns:minmax(0,1fr)}.wfacts div+div{border-left:0;padding-left:0;border-top:1px solid rgba(29,21,3,.25)}}
+
+/* from the bay */
+.jobs{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s3);align-items:start}
+.job{background:var(--pp);color:var(--pink);padding:14px 14px 18px;position:relative;box-shadow:0 30px 50px -25px rgba(0,0,0,.8)}
+.job::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:24px;margin-left:-45px;background:rgba(224,168,58,.55);transform:rotate(-3deg)}
+.job .cph{aspect-ratio:4/3}
+.job h3{font-size:26px;margin:14px 0 6px}
+.job p{font-size:15px;color:#4a453e}
+.job .mono{color:var(--mu2);display:flex;justify-content:space-between;margin-top:12px;padding-top:10px;border-top:1px dashed var(--hp2)}
+.j1{grid-column:1/6;transform:rotate(-1.5deg)}
+.j2{grid-column:6/10;margin-top:var(--s6);transform:rotate(1.2deg)}
+.j3{grid-column:10/13;margin-top:var(--s4);transform:rotate(-.6deg)}
+@media (max-width:900px){.jobs{grid-template-columns:minmax(0,1fr);gap:var(--s5)}.j1,.j2,.j3{grid-column:auto;margin-top:0}.j2{width:88%;margin-left:auto}.j3{width:88%}}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s3);align-items:start}
+.slip{background:var(--pp);color:var(--pink);padding:26px 24px 22px;position:relative;box-shadow:0 24px 40px -22px rgba(0,0,0,.8)}
+.slip::before{content:"";position:absolute;top:10px;left:18px;width:22px;height:5px;border:1.5px solid #8f897f;border-bottom:0}
+.slip q{display:block;font:500 clamp(18px,1.5vw,22px)/1.4 var(--f-t);quotes:"\201C" "\201D";margin:12px 0 18px}
+.slip .who{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px dashed var(--hp2);padding-top:12px;font:500 11px/1.4 var(--f-m);letter-spacing:.1em;text-transform:uppercase;color:var(--mu2)}
+.slip .who b{color:var(--pink);font-weight:500}
+.st{display:inline-flex;gap:2px}
+.st i{width:10px;height:10px;background:var(--red);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.v1{grid-column:1/6;transform:rotate(-1deg)}
+.v2{grid-column:6/10;transform:rotate(1.5deg);margin-top:var(--s5)}
+.v3{grid-column:9/13;transform:rotate(-.5deg);margin-top:calc(-1*var(--s3))}
+@media (max-width:900px){.revs{grid-template-columns:minmax(0,1fr)}.v1,.v2,.v3{grid-column:auto;margin-top:0}}
+
+/* booking */
+#book{padding:var(--s6) 0}
+.bkg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.bkf{padding:clamp(20px,3vw,44px);border-right:1px solid var(--hp2)}
+.fl{margin-bottom:26px}
+.fl>.mono{display:block;margin-bottom:12px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts label{padding:11px 14px;border:1px solid var(--hp2);cursor:pointer;font:600 16px/1 var(--f-d);letter-spacing:.06em;text-transform:uppercase;border-radius:2px;transition:background .2s,color .2s,border-color .2s}
+.opts label:hover{border-color:var(--pink)}
+.opts input:checked+label{background:var(--pink);color:var(--pp);border-color:var(--pink)}
+.opts input:focus-visible+label{outline:2px solid var(--red);outline-offset:2px}
+.opts input:disabled+label{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.opts label small{display:block;font:500 10px/1 var(--f-m);letter-spacing:.08em;margin-top:5px;opacity:.7}
+.inp{width:100%;border:0;border-bottom:1.5px solid var(--hp2);background:transparent;padding:12px 0;font-size:17px;color:var(--pink);border-radius:0}
+.inp:focus{outline:none;border-color:var(--red)}
+.inp::placeholder{color:#9a9388}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.conf{padding:clamp(20px,3vw,44px);display:flex;flex-direction:column;gap:14px;background:var(--pp2);position:relative;overflow:hidden}
+.conf .big{font:700 clamp(36px,3.6vw,56px)/.9 var(--f-d);text-transform:uppercase}
+.crow{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--hp2);font:500 13px/1.3 var(--f-m)}
+.crow span:last-child{text-align:right;min-width:0;overflow-wrap:anywhere}
+.crow span:first-child{flex:none;color:var(--mu2);text-transform:uppercase;letter-spacing:.1em;font-size:11px}
+.bstamp{text-transform:uppercase;position:absolute;right:20px;top:14px;font:700 23px/1 var(--f-d);letter-spacing:.12em;color:var(--red);border:3px solid var(--red);padding:6px 10px;border-radius:4px;transform:rotate(-5deg) scale(2.2);opacity:0;pointer-events:none}
+.bstamp.on{animation:stamp .5s cubic-bezier(.3,1.6,.5,1) forwards}
+@keyframes stamp{to{opacity:.9;transform:rotate(-5deg) scale(1)}}
+.bkf .inp[aria-invalid="true"]{border-color:var(--red)}
+.conf .big{overflow-wrap:anywhere}
+.sent{display:none;font-size:15px}
+.sent.on{display:block}
+.sent b{display:block;font:700 22px/1.1 var(--f-d);text-transform:uppercase;margin-bottom:4px}
+@media (max-width:900px){.conf .big{margin-top:16px}.bkg{grid-template-columns:minmax(0,1fr)}.bkf{border-right:0;border-bottom:1px solid var(--hp2)}.two{grid-template-columns:minmax(0,1fr)}}
+
+/* faq */
+.faqg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:var(--s5)}
+.faq details{border-top:1px solid var(--hd2)}
+.faq details:last-child{border-bottom:1px solid var(--hd2)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:22px 0;font:600 clamp(22px,2vw,28px)/1.1 var(--f-d);text-transform:uppercase;letter-spacing:.02em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:26px;height:26px;border:1px solid var(--hd2);position:relative;border-radius:2px;transition:background .3s}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:7px;right:7px;top:50%;height:2px;margin-top:-1px;background:var(--pp);transition:transform .35s var(--ease)}
+.faq summary i::after{transform:rotate(90deg)}
+.faq details[open] summary i{background:var(--red);border-color:var(--red)}
+.faq details[open] summary i::after{transform:rotate(0)}
+.faq .a p{padding:0 0 24px;max-width:640px;color:rgba(237,233,225,.75)}
+@media (max-width:900px){.faqg{grid-template-columns:minmax(0,1fr);gap:var(--s4)}}
+
+/* close + area */
+.close{padding:var(--s6) 0 var(--s5);border-top:1px solid var(--hd)}
+.close-g{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:var(--s5);align-items:end}
+.close h2{font-size:clamp(56px,9vw,160px)}
+.close h2 span{color:var(--red)}
+.area{columns:2;column-gap:var(--s4);margin-top:var(--s3)}
+.area div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--hd);font:600 19px/1.2 var(--f-d);text-transform:uppercase;letter-spacing:.04em;break-inside:avoid}
+.area div span{font:500 11px/1.6 var(--f-m);letter-spacing:.06em;color:var(--mu)}
+footer{background:#0b0a09;padding:var(--s4) 0 calc(var(--s4) + env(safe-area-inset-bottom));font-size:15px;color:rgba(237,233,225,.7)}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:var(--s3)}
+.ft a{text-decoration:none;border-bottom:1px solid var(--hd2)}
+.ft a:hover{color:var(--pp)}
+.fine{margin-top:var(--s4);padding-top:var(--s3);border-top:1px solid var(--hd);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:500 11px/1.6 var(--f-m);letter-spacing:.06em;color:var(--mu)}
+@media (max-width:900px){.close-g{grid-template-columns:minmax(0,1fr)}.ft{grid-template-columns:1fr 1fr}}
+
+.sec{padding:var(--s6) 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s4);margin-bottom:var(--s5);flex-wrap:wrap}
+.sh .mono{display:block;margin-bottom:16px}
+.sh p{max-width:420px;color:rgba(237,233,225,.75)}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;padding:10px 10px calc(10px + env(safe-area-inset-bottom));gap:8px;background:rgba(18,17,16,.94);border-top:1px solid var(--hd);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transform:translateY(110%);transition:transform .5s var(--ease)}
+.mbar.on{transform:none}
+.mbar a{flex:1;text-align:center;padding:15px 8px;text-decoration:none;font:700 17px/1 var(--f-d);letter-spacing:.08em;text-transform:uppercase;border-radius:3px;box-shadow:inset 0 0 0 1px var(--hd2)}
+.mbar a.p{background:var(--red);box-shadow:none;color:#fff}
+
+
+/* ===== round 2 ===== */
+body{transition:none}
+/* rating line beside every quote button */
+.rl{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0 0;font:500 11px/1.3 var(--f-m);letter-spacing:.06em;color:var(--mu)}
+.rl b{font:700 15px/1 var(--f-d);letter-spacing:.04em;color:var(--pp)}
+.rl .st i{width:9px;height:9px}
+.rl .ex{opacity:.6}
+.qc .rl,.sheet .rl,.dx .rl{color:var(--mu2)}.qc .rl b,.sheet .rl b,.dx .rl b{color:var(--pink)}
+#winter .rl{color:#5c4410}#winter .rl b{color:#1d1503}#winter .rl .st i{background:#1d1503}
+
+/* hero quick quote: a blank repair order */
+.qc{position:absolute;z-index:3;right:clamp(16px,3vw,48px);top:clamp(22px,4.6vh,46px);width:min(404px,calc(100% - 32px));margin:0;background:var(--pp);color:var(--pink);padding:18px 22px 16px;box-shadow:0 34px 70px -24px rgba(0,0,0,.8),0 4px 10px rgba(0,0,0,.3)}
+.qc::before{content:"";position:absolute;left:0;right:0;top:-7px;height:8px;background:radial-gradient(circle at 6px 0,transparent 5px,var(--pp) 5.5px) 0 0/12px 8px repeat-x}
+.qc .mono{color:var(--mu2)}
+.qc :focus-visible{outline-color:var(--red)}
+.qc-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:10px}
+.qc-top b{font:700 24px/1 var(--f-d);text-transform:uppercase;letter-spacing:.01em}
+.qc-prog{height:2px;background:var(--hp);position:relative;margin-bottom:16px;overflow:hidden}
+.qc-prog i{position:absolute;inset:0;background:var(--red);transform-origin:left;transform:scaleX(.334);transition:transform .8s var(--ease)}
+.qsw{position:relative}
+.qs{border:0;padding:0;margin:0;min-width:0}
+.qs[hidden],.qty[hidden],.qc-nav[hidden],#qRl[hidden],.qnote[hidden]{display:none}
+.qq{font:700 clamp(26px,2.1vw,31px)/.95 var(--f-d);text-transform:uppercase;padding:0;margin:0 0 14px;letter-spacing:.005em;float:left;width:100%}
+.qq+*{clear:both}
+.qsub{display:block;margin:0 0 8px}
+.qo{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.qo.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.qo+.qsub{margin-top:16px}
+.qo input{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
+.qo label{display:flex;align-items:center;gap:9px;min-height:44px;padding:10px 11px;border:1px solid var(--hp2);border-radius:2px;cursor:pointer;font:600 15px/1.05 var(--f-d);letter-spacing:.05em;text-transform:uppercase;transition:background .25s,color .25s,border-color .25s,transform .12s}
+.qo label::before{content:"";width:9px;height:9px;flex:none;border:1.5px solid currentColor;border-radius:50%;opacity:.55;transition:background .25s,border-color .25s,opacity .25s}
+.qo label:hover{border-color:var(--pink)}
+.qo label:active{transform:translateY(1px)}
+.qo input:checked+label{background:var(--pink);color:var(--pp);border-color:var(--pink)}
+.qo input:checked+label::before{background:var(--red);border-color:var(--red);opacity:1}
+.qo input:focus-visible+label{outline:2px solid var(--red);outline-offset:2px}
+.qnote{font-size:14px;line-height:1.4;color:#4a453e;margin-top:12px;min-height:0}
+.qf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 16px}
+.qfl label{display:block}
+.qfl .inp{padding:9px 0 7px;font-size:16px}
+.qfl .inp[aria-invalid="true"]{border-color:var(--red)}
+.qmsg{display:block;font:500 11px/1.35 var(--f-m);letter-spacing:.02em;color:#A33A2D;min-height:15px;margin-top:4px}
+.qerr{font:500 11.5px/1.4 var(--f-m);color:#A33A2D;margin-top:10px;min-height:0}
+.qerr:empty{display:none}
+.qc-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px}
+.qback{background:none;border:0;padding:12px 2px;font:600 14px/1 var(--f-d);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:var(--mu2);transition:color .2s}
+.qback:hover{color:var(--pink)}
+.qback[aria-hidden="true"]{visibility:hidden}
+.qc .btn{padding:15px 20px}
+.qanim{animation:qin .55s var(--ease) both}
+.qanim.back{animation-name:qinb}
+@keyframes qin{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+@keyframes qinb{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
+/* thank-you */
+.qty{position:relative}
+.qty:focus{outline:none}
+.qty h3{font-size:clamp(36px,3vw,46px);line-height:.9;margin:4px 0 10px;padding-right:96px;overflow-wrap:anywhere}
+.qty p{font-size:14.5px;line-height:1.42;color:#3d3933}
+.qty .stamp{position:absolute;right:0;top:0;color:var(--red);border-color:var(--red);font-size:17px;opacity:0}
+.qty .stamp.on{animation:stamp2 .5s cubic-bezier(.3,1.6,.5,1) forwards}
+@keyframes stamp2{from{opacity:0;transform:rotate(-8deg) scale(2.2)}to{opacity:.9;transform:rotate(-8deg) scale(1)}}
+.slots{display:flex;gap:6px;margin:8px 0 12px;flex-wrap:wrap}
+.slots span{flex:1;min-width:130px;border:1px solid var(--hp2);padding:9px 10px;font:600 15px/1.1 var(--f-d);text-transform:uppercase;letter-spacing:.05em}
+.slots small{display:block;font:500 10px/1 var(--f-m);letter-spacing:.1em;color:var(--mu2);margin-bottom:5px}
+.qrec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:14px}.qrec .trow{padding:6px 0;flex-direction:column;gap:3px;justify-content:flex-start;min-width:0}.qrec .trow span:last-child{overflow-wrap:anywhere}.qrec .trow:nth-child(5){grid-column:1/-1}
+.qdone{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center}
+.qedit{background:none;border:0;border-bottom:1.5px solid var(--hp2);margin-top:12px;padding:0 0 2px;font:600 14px/1.2 var(--f-d);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;color:var(--pink)}
+.qedit:hover{color:var(--red)}
+.qmore{display:inline-block;margin-top:12px;font:600 14px/1.2 var(--f-d);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-bottom:1.5px solid var(--red);padding-bottom:2px}
+.qmore:hover{color:var(--red)}
+.demo{margin-top:14px;padding-top:10px;border-top:1px dashed var(--hp2);font:400 12px/1.45 'Inter',sans-serif;color:var(--mu2)}
+.demo a{color:var(--pink);text-decoration:none;border-bottom:1px solid var(--hp2);white-space:nowrap}
+.demo a:hover{border-color:var(--pink)}
+.h-l .rl{margin-top:16px}
+@media (max-width:900px){
+  .h-r{height:auto;padding:min(64vw,330px) var(--gut) 34px}
+  .h-r img{height:min(86vw,460px)}
+  .h-r::after{bottom:auto;height:min(86vw,460px);background:linear-gradient(180deg,var(--dk) 0%,rgba(18,17,16,0) 22%,rgba(18,17,16,0) 55%,var(--dk) 100%)}
+  .qc{position:relative;right:auto;top:auto;width:100%}
+}
+@media (max-width:420px){.qc{padding:16px 16px 14px}.qf{grid-template-columns:minmax(0,1fr)}.qo label{font-size:14px;padding:9px 9px;gap:7px}.qty{padding-top:40px}.qty h3{padding-right:0;margin-top:0}}
+
+/* credentials strip */
+.creds{border-bottom:1px solid var(--hd);background:var(--dk)}
+.creds .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) auto;align-items:stretch}
+.cred{padding:20px 18px 18px;border-left:1px solid var(--hd);display:flex;flex-direction:column;gap:6px}
+.cred:first-child{border-left:0;padding-left:0}
+.cred b{font:700 clamp(18px,1.55vw,23px)/1 var(--f-d);text-transform:uppercase;letter-spacing:.03em}
+.cred b i{font-style:normal;color:var(--red)}
+.creds .ex{align-self:center;margin-left:18px;color:var(--mu)}
+@media (max-width:1000px){.creds .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.cred{border-left:0;border-top:1px solid var(--hd);padding:16px 12px 14px 0}.cred:nth-child(-n+2){border-top:0}.creds .ex{margin:12px 0 16px;justify-self:start}}
+
+/* what's that noise */
+#noise{padding:var(--s6) 0}
+.nz-g{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(28px,4vw,72px);align-items:end;margin-top:var(--s4)}
+.sym{list-style:none;margin:0;padding:0;border-top:1px solid var(--hd2)}
+.sym button{width:100%;display:grid;grid-template-columns:44px minmax(0,1fr) 14px;align-items:center;gap:10px;padding:17px 4px;background:none;border:0;border-bottom:1px solid var(--hd);cursor:pointer;text-align:left;color:rgba(237,233,225,.62);transition:color .3s,padding .45s var(--ease)}
+.sym .si{font:500 11px/1 var(--f-m);letter-spacing:.1em}
+.sym .sn{font:600 clamp(21px,1.75vw,27px)/1.05 var(--f-d);text-transform:uppercase;letter-spacing:.02em}
+.sym .sd{width:10px;height:10px;border-radius:50%;background:var(--c);opacity:0;transform:scale(.4);transition:opacity .3s,transform .45s var(--ease)}
+.sym button:hover{color:var(--pp)}
+.sym button[aria-checked="true"]{color:var(--pp);padding-left:14px;box-shadow:inset 3px 0 0 var(--c)}
+.sym button[aria-checked="true"] .sd{opacity:1;transform:none}
+.sym button:focus-visible{outline-offset:-2px}
+.nz-stage{position:relative}
+.nzcar{position:relative;width:100%;aspect-ratio:1000/430}
+.nzcar svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.nzcar .ol{fill:none;stroke:rgba(237,233,225,.88);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.nzcar .thin{fill:none;stroke:rgba(237,233,225,.55);stroke-width:1.1;stroke-linecap:round}
+.nzcar .xr{fill:none;stroke:rgba(237,233,225,.24);stroke-width:1.2;stroke-dasharray:4 4;transition:stroke .5s}
+.nzcar .xr.on{stroke:var(--zc,var(--red));stroke-dasharray:none;stroke-width:2}
+.nzcar .hl{transition:opacity .6s}
+.nzring{fill:none;stroke:var(--zc,var(--red));stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:nzr 2.6s cubic-bezier(.2,.6,.3,1) infinite;opacity:0}
+.nzring:nth-of-type(2){animation-delay:.85s}.nzring:nth-of-type(3){animation-delay:1.7s}
+@keyframes nzr{0%{opacity:.75;transform:scale(.35)}100%{opacity:0;transform:scale(1.7)}}
+.nzlab{position:absolute;left:0;top:0;transform:translate(-50%,-100%);pointer-events:none;white-space:nowrap;background:var(--pp);color:var(--pink);font:500 10.5px/1 var(--f-m);letter-spacing:.12em;text-transform:uppercase;padding:7px 9px;border-left:3px solid var(--zc,var(--red))}
+.scope{margin-top:var(--s3);border:1px solid var(--hd2);background:#0d0e0d;position:relative}
+.scope canvas{display:block;width:100%;height:92px}
+.scope-h{display:flex;justify-content:space-between;gap:12px;padding:9px 12px;border-bottom:1px solid var(--hd)}
+.scope-h .mono{font-size:10px}
+.scope .flat{position:absolute;left:12px;right:12px;bottom:12px;font:500 11px/1.3 var(--f-m);letter-spacing:.06em;color:var(--mu);opacity:0;transition:opacity .4s;text-align:center}
+.scope .flat.on{opacity:1}
+.dx{margin-top:var(--s5);position:relative;background:var(--pp);color:var(--pink);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,.95fr) auto;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.dx>div{padding:26px clamp(18px,2vw,30px) 24px;border-left:1px solid var(--hp2);display:flex;flex-direction:column;gap:10px}
+.dx>div:first-of-type{border-left:0}
+.dx .mono{color:var(--mu2)}
+.dx h3{font-size:clamp(28px,2.4vw,38px);line-height:.92}
+.dx p{font-size:16px;line-height:1.45;color:#3d3933}
+.safe{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:7px 11px;font:700 15px/1 var(--f-d);letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--zc,var(--red));border-radius:2px}
+.safe.am{color:#2a1d02}
+.dx .bp{white-space:nowrap;font:700 clamp(30px,2.5vw,40px)/.9 var(--f-d);font-variant-numeric:tabular-nums;letter-spacing:-.005em}
+.dx .act{justify-content:center;align-items:flex-start}
+.dx .act .rl{margin-top:2px}
+@media (max-width:1100px){.dx{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.dx>div:nth-of-type(3){border-left:0}.dx>div:nth-of-type(n+3){border-top:1px solid var(--hp2)}}
+@media (max-width:900px){.nz-g{grid-template-columns:minmax(0,1fr);gap:22px}.nz-stage{order:-1}.scope{margin-top:14px}.sym{display:grid;grid-template-columns:1fr 1fr;gap:6px;border:0}.sym button{grid-template-columns:22px minmax(0,1fr);gap:6px;padding:11px 10px;height:100%;border:1px solid var(--hd2);border-radius:2px}.sym .sd{display:none}.sym .sn{font-size:16px;line-height:1.05}.sym button[aria-checked="true"]{padding-left:10px;border-color:var(--c);box-shadow:inset 3px 0 0 var(--c);background:rgba(237,233,225,.04)}.dx{margin-top:var(--s4)}}
+@media (max-width:620px){.dx{grid-template-columns:minmax(0,1fr)}.dx>div{border-left:0;border-top:1px solid var(--hp2)}.dx>div:first-of-type{border-top:0}.nzlab{font-size:9.5px;padding:6px 7px}}
+
+/* before / after */
+.ba-g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,90px);align-items:center;margin-top:var(--s6)}
+.ba-g h3{font-size:clamp(40px,4.4vw,72px);line-height:.88;margin:14px 0 18px}
+.ba-g p{color:rgba(237,233,225,.75);max-width:420px}
+.ba-meas{display:grid;grid-template-columns:1fr 1fr;margin-top:var(--s4);border-top:2px solid var(--pp)}
+.ba-meas div{padding:14px 14px 0 0}
+.ba-meas div+div{padding-left:16px;border-left:1px solid var(--hd2)}
+.ba-meas b{display:block;font:700 30px/1 var(--f-d);text-transform:uppercase;margin-top:6px}
+.ba-frame{background:var(--pp);padding:12px 12px 14px;box-shadow:0 30px 60px -28px rgba(0,0,0,.85);position:relative;transform:rotate(.6deg)}
+.ba-frame::before{content:"";position:absolute;top:-12px;left:50%;width:110px;height:24px;margin-left:-55px;background:rgba(224,168,58,.55);transform:rotate(-2deg);z-index:2}
+.ba{position:relative;aspect-ratio:16/10;overflow:hidden;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:#1d1b18}
+.ba:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+.ba .cph{position:absolute;inset:0;aspect-ratio:auto}
+.ba .ba-a::after{left:auto;right:12px}
+.ba-bw{position:absolute;inset:0;clip-path:inset(0 50% 0 0);z-index:2}
+.ba-h{position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:var(--pp);z-index:3;pointer-events:none}
+.ba-h i{position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--pp);box-shadow:0 6px 18px rgba(0,0,0,.4);display:grid;place-items:center;transition:transform .25s var(--ease)}
+.ba:active .ba-h i,.ba.drag .ba-h i{transform:scale(.92)}
+.ba-h svg{width:22px;height:22px}
+.ba-l{position:absolute;top:12px;z-index:4;background:var(--pink);color:var(--pp);font:500 10.5px/1 var(--f-m);letter-spacing:.12em;text-transform:uppercase;padding:7px 9px;pointer-events:none}
+.ba-l{transition:opacity .25s}.ba-l.off{opacity:0}
+.ba-l.b{left:12px;border-left:3px solid var(--red)}.ba-l.a{right:12px;border-left:3px solid var(--grn)}
+.ba-cap{display:flex;justify-content:space-between;gap:12px;margin-top:12px;color:var(--pink)}
+.ba-cap .mono{color:var(--mu2)}
+.ba-cap b{font:700 20px/1 var(--f-d);text-transform:uppercase;letter-spacing:.02em}
+@media (max-width:900px){.ba-g{grid-template-columns:minmax(0,1fr)}.ba-frame{transform:none}}
+
+/* job map */
+#map{padding:var(--s6) 0}
+#map .form-head{grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr))}
+.mapg{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.mapbox{position:relative;padding:clamp(16px,2.4vw,36px);border-right:1px solid var(--hp2)}
+.mapc{position:relative;width:100%;aspect-ratio:1000/480}
+.mapc svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.mapc .nb{font:600 15px/1 var(--f-d);text-transform:uppercase;letter-spacing:.06em;fill:var(--pink);transition:fill .3s;paint-order:stroke;stroke:var(--pp);stroke-width:4px;stroke-linejoin:round}
+.mapc .nb.hit{fill:var(--red)}
+.mapc .nbp{fill:var(--pink)}
+.mapc .lbl2{font:500 10px/1 var(--f-m);letter-spacing:.14em;text-transform:uppercase;fill:var(--mu2)}
+.mapc .hitring{fill:none;stroke:var(--red);stroke-width:2;opacity:0;transition:opacity .4s}
+.mapc .hitring.on{opacity:1}
+.jd{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border:0;padding:0;background:transparent;cursor:pointer;z-index:2;border-radius:50%}
+.jd::before{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2.5px var(--pp),0 0 0 3.5px rgba(27,25,23,.25);transition:transform .35s var(--ease)}
+.jd:hover::before,.jd:focus-visible::before,.jd.on::before{transform:scale(1.45)}
+.jd:focus-visible{outline:2px solid var(--red);outline-offset:0}
+.jd[data-c="b"]{--c:var(--red)}.jd[data-c="t"]{--c:var(--amb)}.jd[data-c="m"]{--c:var(--pink)}
+.shop{position:absolute;transform:translate(-7px,-50%);pointer-events:none;z-index:1;display:flex;align-items:center;gap:6px}
+.shop b{display:block;background:var(--red);color:#fff;font:700 13px/1 var(--f-d);letter-spacing:.1em;text-transform:uppercase;padding:6px 8px;white-space:nowrap}
+.shop::before{content:"";width:14px;height:14px;background:var(--red);box-shadow:0 0 0 3px var(--pp);flex:none}
+.mtip{position:absolute;z-index:5;pointer-events:none;background:var(--pink);color:var(--pp);padding:10px 12px;min-width:170px;transform:translate(-50%,calc(-100% - 18px));opacity:0;transition:opacity .2s;box-shadow:0 14px 30px -12px rgba(0,0,0,.6)}
+.mtip.on{opacity:1}
+.mtip b{display:block;font:700 18px/1 var(--f-d);text-transform:uppercase;letter-spacing:.03em;margin-bottom:6px}
+.mtip span{font:500 10.5px/1.3 var(--f-m);letter-spacing:.1em;text-transform:uppercase;color:#bdb6aa}
+.mtip::after{content:"";position:absolute;left:50%;bottom:-6px;margin-left:-6px;border:6px solid transparent;border-bottom:0;border-top-color:var(--pink)}
+.mside{padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;gap:18px;background:var(--pp2)}
+.mside h3{font-size:clamp(30px,2.6vw,42px);line-height:.92}
+.achk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end}
+.achk .btn{padding:13px 16px}
+.ares{min-height:72px;font-size:16px;line-height:1.45;display:flex;gap:10px;align-items:flex-start}
+.ares i{width:10px;height:10px;border-radius:50%;flex:none;margin-top:7px;background:var(--c,transparent)}
+.ares b{font-weight:600}
+.mleg{display:flex;flex-direction:column;gap:9px;margin-top:auto;padding-top:16px;border-top:1px dashed var(--hp2)}
+.mleg span{display:inline-flex;align-items:center;gap:9px}
+.mleg i{width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 2px var(--pp2),0 0 0 3px rgba(27,25,23,.25)}
+@media (max-width:900px){#map .form-head{grid-template-columns:1fr 1fr}#map .form-head>div:nth-child(4){grid-column:1/-1}.mapg{grid-template-columns:minmax(0,1fr)}.mapbox{border-right:0;border-bottom:1px solid var(--hp2);padding:14px 4px}.mapc .nb{font-size:27px}.mapc .nb:not([data-nb="2"]):not([data-nb="3"]){transform:translateY(-14px)}.mapc .lbl2{font-size:17px}.jd{width:24px;height:24px;margin:-12px 0 0 -12px}.jd::before{inset:7px}.shop b{font-size:11px;padding:4px 6px}}
+
+/* owner + crew */
+#owner{padding:var(--s6) 0}
+.own{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,110px);align-items:center}
+.port{background:var(--pp);padding:14px 14px 16px;position:relative;box-shadow:0 30px 60px -28px rgba(0,0,0,.85);transform:rotate(-1.2deg);max-width:470px}
+.port::before{content:"";position:absolute;top:-12px;left:50%;width:96px;height:24px;margin-left:-48px;background:rgba(224,168,58,.55);transform:rotate(3deg);z-index:2}
+.port .cph{aspect-ratio:4/5}
+.port .cap{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:12px;color:var(--pink)}
+.port .cap b{font:700 22px/1 var(--f-d);text-transform:uppercase}
+.port .cap .mono{color:var(--mu2)}
+.own blockquote{margin:0}
+.own blockquote p{font:500 clamp(21px,1.9vw,28px)/1.38 var(--f-t);color:var(--pp);max-width:640px}
+.own blockquote p+p{margin-top:16px}
+.own .sign{display:flex;align-items:center;gap:16px;margin-top:var(--s4)}
+.own .sign svg{width:140px;height:44px}
+.crew{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:center;margin-top:var(--s5);padding-top:var(--s3);border-top:1px solid var(--hd)}
+.crew .cph{aspect-ratio:4/3}
+.crew p{color:rgba(237,233,225,.75);font-size:16px}
+.crew p b{color:var(--pp);font-weight:600}
+@media (max-width:900px){.own{grid-template-columns:minmax(0,1fr)}.port{max-width:360px;margin:0 auto}.crew{grid-template-columns:110px minmax(0,1fr);gap:14px}}
+
+.hrs div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--hd);font:600 19px/1.2 var(--f-d);text-transform:uppercase;letter-spacing:.04em}
+.hrs div span:last-child{font:500 12px/1.6 var(--f-m);letter-spacing:.06em;color:var(--mu);text-transform:none}
+.close .rl{margin-top:16px}
+@media (max-width:767px){.mbar{display:flex}body{padding-bottom:78px}}
+@media (min-width:768px){.mbar{display:none!important}body{padding-bottom:0}}
+@media (prefers-reduced-motion:reduce){.nzring{animation:none;opacity:.45}.nzring:nth-of-type(2){opacity:.25;transform:scale(1.3)}.nzring:nth-of-type(3){display:none}.qanim{animation:none}.qty .stamp.on{animation:none;opacity:.9;transform:rotate(-8deg)}.qc-prog i{transition:none}}
+
+.anim [data-rv]{opacity:0;transform:translateY(26px)}
+.anim-h h1 .ln>span{transform:translateY(105%)}
+@media (prefers-reduced-motion:reduce){.hs::after,.typing i{animation:none!important}.msg{opacity:1;transform:none}}
+
+/* ---------- phone + tablet menu ---------- */
+.phm-btn{display:none;align-items:center;justify-content:center;min-height:44px;min-width:44px;margin:0;padding:0;background:none;border:0;color:inherit;cursor:pointer;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.phm{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:112px var(--gut) calc(26px + env(safe-area-inset-bottom));overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;visibility:hidden;pointer-events:none;transition:visibility 0s .5s}
+.phm.phm-on{visibility:visible;pointer-events:auto;transition-delay:0s}
+/* only the background animates open, never the menu itself: a clipped menu ignores taps until it finishes */
+.phm::before{content:"";position:fixed;inset:0;z-index:-1}
+.phm>*{opacity:0;transition:opacity .14s linear}
+.phm.phm-on>*{opacity:1;transition:opacity .28s linear .2s}
+.phm__x,.phm__k{position:fixed;z-index:1}.phm__x{display:inline-flex}.phm__k{margin:0;left:var(--gut);height:44px;display:flex;align-items:center}
+.phm nav{display:flex;flex-direction:column}
+.phm nav a{display:flex;align-items:center;text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
+.phm nav a>*{transform:translateY(16px);transition:transform 0s .5s}
+.phm.phm-on nav a>*{transform:none;transition:transform .6s cubic-bezier(.16,1,.3,1) calc(.14s + var(--i)*.035s)}
+.phm__f{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px}
+.phm__f a.phm__t{color:inherit;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.tc{display:none}
+@media (max-width:1000px){.phm-btn{display:inline-flex}}
+@media (max-height:520px){.phm{padding-top:104px;gap:12px}.phm nav{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}}
+@media (prefers-reduced-motion:reduce){.phm,.phm *,.phm::before,.phm::after{transition:none!important}}
+/* a paper work order drops over the page */
+.phm-btn{font:700 17px/1 var(--f-d);letter-spacing:.08em;text-transform:uppercase}
+.phm{color:var(--pink)}
+.phm::before{background:var(--pp);transform:translateY(-102%);transition:transform .5s cubic-bezier(.6,0,.2,1)}
+.phm.phm-on::before{transform:none}
+.phm__k{font:500 11px/1 var(--f-m);letter-spacing:.12em;text-transform:uppercase;color:var(--mu2)}
+.phm nav{border-top:2px solid var(--pink)}
+.phm nav a{gap:18px;padding:.2em 0;border-bottom:1px solid var(--hp2);font:700 40px/1 var(--f-d);text-transform:uppercase;font-size:min(clamp(54px,9.5vw,88px),max(26px,calc((100vh - 270px)/9.00)));font-size:min(clamp(54px,9.5vw,88px),max(26px,calc((100svh - 270px)/9.00)))}
+.phm nav b{font-weight:700}
+.phm nav i{flex:none;width:22px;height:22px;border:2px solid var(--pink);border-radius:2px;background:linear-gradient(var(--red),var(--red)) center/0 0 no-repeat;transition:background-size .25s}
+.phm nav a:hover i,.phm nav a:active i,.phm nav a[aria-current] i{background-size:12px 12px}
+.phm.phm-on nav a>i{transition:transform .6s cubic-bezier(.16,1,.3,1) calc(.14s + var(--i)*.035s),background-size .25s}
+.phm nav a:active{color:var(--red)}
+.phm__t{font:700 22px/1 var(--f-d);letter-spacing:.02em}
+@media (max-width:620px){.nav .btn{display:none}}
+@media (max-width:1000px){.hd{position:sticky;top:0;z-index:45;padding-top:9px;padding-bottom:9px;transition:transform .45s var(--ease)}.hd.hide{transform:translateY(-101%)}}
+</style>
+</head>
+<body>
+<div id="pre" aria-hidden="true"><div class="pr"><span class="mono">Torque House · Repair order</span><div class="sq" id="preSq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="ro">Opening RO #24-0193</div></div></div>
+
+<div class="cbar" role="note">
+  <div class="cbar-l"><i class="cdot"></i><span class="clab">Concept</span><span class="cl">A one-page website designed by Ottawa Web SEO for Ottawa auto repair shops. Torque House is not a real company.</span><span class="cs">Concept site by Ottawa Web SEO</span></div>
+  <a href="/preview-bkau8dt7/#top"><span class="cl">Want this for your business? →</span><span class="cs">Want this? →</span></a>
+</div>
+
+<header class="hd">
+  <a class="logo" href="#top" aria-label="Torque House, back to top">
+    <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15.5" fill="none" stroke="#EDE9E1" stroke-width="1.5"/><path d="M17 17 L26 9" stroke="#D94B3B" stroke-width="2.5" stroke-linecap="round"/><path d="M6 22a12 12 0 0 1 22 0" fill="none" stroke="#EDE9E1" stroke-width="1.5" stroke-dasharray="2 3"/><circle cx="17" cy="17" r="2.5" fill="#EDE9E1"/></svg>
+    Torque House
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a class="l" href="#inspect">Inspection</a>
+    <a class="l" href="#noise">Noises</a>
+    <a class="l" href="#prices">Prices</a>
+    <a class="l" href="#map">Area</a>
+    <span class="open"><i></i>Mon–Fri 7:30–6 · Sat 8–2</span>
+    <a class="btn" href="#quote" data-q>Get a quote <span class="ar">→</span></a>
+  <button type="button" class="phm-btn" id="pmBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="phm">Menu</button></nav>
+</header>
+
+<div class="phm" id="phm" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent inert>
+  <p class="phm__k">Torque House · Work order</p>
+  <button type="button" class="phm-btn phm__x" id="pmX">Close</button>
+  <nav aria-label="Menu">
+    <a href="#inspect" style="--i:0"><i aria-hidden="true"></i><b>Inspection</b></a>
+    <a href="#noise" style="--i:1"><i aria-hidden="true"></i><b>Noises</b></a>
+    <a href="#prices" style="--i:2"><i aria-hidden="true"></i><b>Prices</b></a>
+    <a href="#reviews" style="--i:3"><i aria-hidden="true"></i><b>Reviews</b></a>
+    <a href="#faq" style="--i:4"><i aria-hidden="true"></i><b>Questions</b></a>
+    <a href="#map" style="--i:5"><i aria-hidden="true"></i><b>Area</b></a>
+  </nav>
+  <div class="phm__f"><a class="phm__t" href="tel:+16135550163">(613) 555-0163</a><a class="btn" href="#quote" data-q>Get a quote <span class="ar">→</span></a></div>
+</div>
+
+<main id="top">
+<section class="hero" data-tone="#121110" aria-labelledby="h1">
+  <div class="h-l">
+    <div>
+      <span class="mono" data-rv>Independent garage · Ottawa</span>
+      <h1 id="h1"><span class="ln"><span>Honest</span></span><span class="ln"><span>repairs.</span></span><span class="ln"><span class="r">Straight</span></span><span class="ln"><span class="r">answers.</span></span></h1>
+      <p class="h-sub" data-rv>We photograph every problem, text you the price, and fix only what you approve. No upsell list waiting at the counter.</p>
+      <div data-rv><div class="h-cta"><a class="btn" href="#quote" data-q>Get a quote <span class="ar">→</span></a><a class="btn line" href="#inspect">See a sample inspection</a></div><div class="rl"><span class="st" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>4.8</b><span>· 212 Google reviews</span><span class="ex">Example</span></div></div>
+    </div>
+    <div class="h-meta" data-rv>
+      <div><span class="mono">Call</span><b><a href="tel:+16135550163" style="text-decoration:none">(613) 555-0163</a></b></div>
+      <div><span class="mono">Inspection</span><b>Photos, by text</b></div>
+    </div>
+  </div>
+  <div class="h-r">
+    <img id="heroImg" src="assets/hero.jpg" srcset="assets/m/hero-1280.jpg 1280w, assets/m/hero-1800.jpg 1800w, assets/hero.jpg 2560w" sizes="(max-width:600px) 111vw, (max-width:1000px) 90vw, 137vw" alt="A silver sedan raised on a two-post lift in a tidy Ottawa garage with warm pendant lights and a lit tool wall" fetchpriority="high">
+    <form class="qc" id="quote" novalidate aria-labelledby="qcH">
+      <div class="qc-top"><b id="qcH">Get a quote</b><span class="mono" id="qcStep">01 / 03</span></div>
+      <div class="qc-prog" aria-hidden="true"><i id="qcBar"></i></div>
+      <div class="qsw" id="qsw">
+        <fieldset class="qs" data-s="1">
+          <legend class="qq">What's going on?</legend>
+          <div class="qo" id="qJob">
+            <input type="radio" name="job" id="qj1" value="Brakes"><label for="qj1">Brakes</label>
+            <input type="radio" name="job" id="qj2" value="Check engine light"><label for="qj2">Check engine light</label>
+            <input type="radio" name="job" id="qj3" value="Strange noise"><label for="qj3">Strange noise</label>
+            <input type="radio" name="job" id="qj4" value="Oil &amp; maintenance"><label for="qj4">Oil &amp; maintenance</label>
+            <input type="radio" name="job" id="qj5" value="Tires &amp; storage"><label for="qj5">Tires &amp; storage</label>
+            <input type="radio" name="job" id="qj6" value="Pre-purchase inspection"><label for="qj6">Pre-purchase check</label>
+          </div>
+        </fieldset>
+        <fieldset class="qs" data-s="2" hidden>
+          <legend class="qq">Tell us about the car.</legend>
+          <span class="qsub mono" id="qVehL">Vehicle</span>
+          <div class="qo c3" role="radiogroup" aria-labelledby="qVehL">
+            <input type="radio" name="veh" id="qv1" value="Car"><label for="qv1">Car</label>
+            <input type="radio" name="veh" id="qv2" value="SUV / van"><label for="qv2">SUV / van</label>
+            <input type="radio" name="veh" id="qv3" value="Truck"><label for="qv3">Truck</label>
+          </div>
+          <span class="qsub mono" id="qDrvL">Can it be driven?</span>
+          <div class="qo" role="radiogroup" aria-labelledby="qDrvL">
+            <input type="radio" name="drv" id="qd1" value="Yes"><label for="qd1">Yes</label>
+            <input type="radio" name="drv" id="qd2" value="Not safely"><label for="qd2">Not safely</label>
+          </div>
+          <p class="qnote" id="qTow" hidden>Leave it where it is. We'll sort out a tow when we call.</p>
+        </fieldset>
+        <fieldset class="qs" data-s="3" hidden>
+          <legend class="qq">Where do we text it?</legend>
+          <div class="qf">
+            <div class="qfl"><label class="mono" for="qName">First name</label><input class="inp" id="qName" name="name" autocomplete="given-name" aria-describedby="qNameM"><span class="qmsg" id="qNameM"></span></div>
+            <div class="qfl"><label class="mono" for="qTel">Mobile</label><input class="inp" id="qTel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(613) 555-01__" aria-describedby="qTelM"><span class="qmsg" id="qTelM"></span></div>
+            <div class="qfl"><label class="mono" for="qArea">Postal code or area</label><input class="inp" id="qArea" name="area" autocomplete="postal-code" placeholder="K1S or Glebe" aria-describedby="qAreaM"><span class="qmsg" id="qAreaM"></span></div>
+            <div class="qfl"><label class="mono" for="qMail">Email <span style="opacity:.6">· optional</span></label><input class="inp" id="qMail" name="email" type="email" inputmode="email" autocomplete="email" aria-describedby="qMailM"><span class="qmsg" id="qMailM"></span></div>
+          </div>
+        </fieldset>
+        <div class="qty" id="qty" tabindex="-1" hidden>
+          <span class="stamp" id="qStamp">Received</span>
+                    <h3 id="qtyH">Got it.</h3>
+          <p id="qtyP"></p>
+          <span class="mono" style="display:flex;gap:8px;align-items:center;margin-top:12px">Next open drop-offs <span class="ex">Example</span></span>
+          <div class="slots" id="qSlots"></div>
+          <div class="qrec" id="qRec"></div>
+          <div class="qdone"><a class="qmore" id="qBook" href="#book">Rather pick the day yourself? Book a bay →</a><button type="button" class="qedit" id="qEdit">Change my answers</button></div>
+          <p class="demo">This is a demo site by Ottawa Web SEO. Want one like it for your business? <a href="/preview-bkau8dt7/#top">See how →</a></p>
+        </div>
+      </div>
+      <p class="qerr" id="qErr" role="alert"></p>
+      <div class="qc-nav" id="qNav"><button type="button" class="qback" id="qBack" aria-hidden="true" tabindex="-1">← Back</button><button type="submit" class="btn" id="qNext">Continue <span class="ar">→</span></button></div>
+      <div id="qRl"><div class="rl"><span class="st" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>4.8</b><span>· 212 Google reviews</span><span class="ex">Example</span></div></div>
+    </form>
+  </div>
+</section>
+
+<aside class="creds" aria-label="Credentials and warranty">
+  <div class="wrap">
+    <div class="cred"><span class="mono">Technicians</span><b>310S <i>licensed</i></b></div>
+    <div class="cred"><span class="mono">Parts + labour</span><b>12 mo / 20,000 km</b></div>
+    <div class="cred"><span class="mono">Insurance</span><b>$2M garage liability</b></div>
+    <div class="cred"><span class="mono">Safety</span><b>WSIB cleared</b></div>
+    <div class="cred"><span class="mono">Before any work</span><b>Written estimate</b></div>
+    <span class="ex">Example</span>
+  </div>
+</aside>
+
+<section id="inspect" data-tone="#121110" aria-labelledby="ins-h">
+  <div class="sheet-wrap"><div class="sheet" id="sheet1">
+    <div class="form-head">
+      <div><span class="mono">01 · Digital inspection report</span><h2 id="ins-h">Tap the car.</h2></div>
+      <div><span class="mono">RO</span><b>#24-0193</b></div>
+      <div><span class="mono">Vehicle</span><b>2017 sedan</b></div>
+      <div><span class="mono">Odometer</span><b>142,380 km</b></div>
+      <div><span class="mono">Tech</span><b>Sam, 14 yrs</b></div>
+    </div>
+    <div class="ins">
+      <div class="carbox">
+        <div class="chips" id="chips" role="group" aria-label="Inspection points"></div>
+        <div class="car" id="car">
+          <svg viewBox="0 0 1000 430" aria-hidden="true" id="carSvg">
+            <ellipse cx="500" cy="392" rx="470" ry="12" fill="rgba(27,25,23,.08)"/>
+            <line class="thin" x1="20" y1="386" x2="980" y2="386"/>
+            <!-- x-ray internals -->
+            <g id="xr">
+              <rect class="xr" data-k="battery" x="814" y="226" width="48" height="32" rx="3"/>
+              <path class="xr" data-k="battery" d="M824 226v-6M852 226v-6"/>
+              <circle class="xr" data-k="oil" cx="768" cy="236" r="11"/>
+              <path class="xr" data-k="oil" d="M730 300h110v14q-55 10-110 0z"/>
+              <circle class="xr" data-k="belts" cx="712" cy="268" r="15"/><circle class="xr" data-k="belts" cx="752" cy="292" r="9"/><circle class="xr" data-k="belts" cx="700" cy="304" r="8"/>
+              <path class="xr" data-k="belts" d="M697 256 L745 284 M760 296 L706 311 M692 300 L698 254"/>
+              <path class="xr" data-k="suspension" d="M232 196 l14 8 -14 8 14 8 -14 8 14 8 -14 8 14 8"/>
+              <path class="xr" data-k="suspension" d="M778 214 l14 8 -14 8 14 8 -14 8 14 8"/>
+              <circle class="xr" data-k="brakes" cx="780" cy="330" r="32"/>
+              <path class="xr" data-k="brakes" d="M742 312 a42 42 0 0 1 24 -22"/>
+              <path class="xr" data-k="lights" d="M960 268 l26 -8 M962 280 l28 0 M960 292 l26 8"/>
+            </g>
+            <!-- body -->
+            <path class="ol dr" d="M60 340 L52 288 Q52 258 72 248 L150 230 Q260 216 300 212 L372 152 Q384 142 400 141 L560 138 Q578 138 590 148 L668 212 Q800 222 880 238 Q925 246 938 266 L946 298 Q948 330 932 340 L847 340 A68 68 0 1 0 713 340 L297 340 A68 68 0 1 0 163 340 Z"/>
+            <path class="thin dr" d="M318 208 L382 156 Q390 149 402 149 L470 148 L470 208 Z"/>
+            <path class="thin dr" d="M484 208 L484 148 L556 146 Q570 146 580 156 L636 208 Z"/>
+            <path class="thin dr" d="M300 218 L668 222"/>
+            <path class="thin dr" d="M310 214 L316 326 M478 214 L478 330 M660 222 L652 318"/>
+            <path class="thin dr" d="M297 322 L713 322"/>
+            <path class="thin dr" d="M404 238 h30 M572 238 h30"/>
+            <path class="thin dr" d="M640 206 l18 -14 q6 -3 8 4 l-4 14"/>
+            <path class="thin dr" d="M888 244 Q920 250 934 266 L904 270 Q890 262 888 244 Z"/>
+            <path class="thin dr" d="M56 262 L80 256 L82 276 L58 280 Z"/>
+            <path class="thin dr" d="M940 316 h-36 M70 318 h40"/>
+            <!-- wheels -->
+            <g class="whl" data-cx="230">
+              <circle class="ol dr" cx="230" cy="330" r="56"/><circle class="thin dr" cx="230" cy="330" r="38"/><circle class="thin dr" cx="230" cy="330" r="8"/>
+              <path class="thin dr spk" d="M230 292v30M230 338v30M192 330h30M238 330h30M203 303l21 21M236 336l21 21M257 303l-21 21M224 336l-21 21"/>
+            </g>
+            <g class="whl" data-cx="780">
+              <circle class="ol dr" cx="780" cy="330" r="56"/><circle class="thin dr" cx="780" cy="330" r="38"/><circle class="thin dr" cx="780" cy="330" r="8"/>
+              <path class="thin dr spk" d="M780 292v30M780 338v30M742 330h30M788 330h30M753 303l21 21M786 336l21 21M807 303l-21 21M774 336l-21 21"/>
+            </g>
+          </svg>
+        </div>
+        <div class="legend mono"><span><i class="dot u"></i>Urgent</span><span><i class="dot s"></i>Soon</span><span><i class="dot g"></i>Good</span><span class="ex">Example report</span></div>
+      </div>
+      <div class="card" id="card" aria-live="polite">
+        <div class="swap" id="cardIn">
+          <div class="card-top"><span class="mono" id="cIdx">01 / 07</span><span class="verdict" id="cV">Urgent</span></div>
+          <h3 id="cName" style="margin:14px 0 16px">Brakes</h3>
+          <div class="cph" id="cPh" data-cap="PHOTO · inspect-brakes.jpg"><img id="cImg" alt="" loading="lazy"><span class="circ"></span><span class="meas" id="cMeas">Pads 2 mm · min 3 mm</span></div>
+          <p class="note" id="cNote" style="margin-top:16px"></p>
+        </div>
+        <div class="pline"><span class="pr2" id="cPr">$389</span><div class="ap"><button type="button" class="yes" id="bYes" aria-pressed="false">Approve</button><button type="button" class="no" id="bNo" aria-pressed="false">Not now</button></div></div>
+      </div>
+    </div>
+    <div class="totbar">
+      <div><span class="mono" style="display:block;margin-bottom:8px">Your text reply, so far</span><div class="lines" id="lines"></div></div>
+      <div class="tot"><span class="mono">Approved total</span><b id="tot">$0</b></div>
+    </div>
+  </div></div>
+</section>
+
+<section id="noise" data-tone="#0F1110" aria-labelledby="nz-h">
+  <div class="wrap">
+    <div class="sh"><div><span class="mono">02 · What's that noise?</span><h2 id="nz-h" style="margin-top:16px">Describe it.<br>We'll point.</h2></div><p>Pick the sound your car is making. We'll show you where it's probably coming from, how worried to be, and roughly what it costs to fix.</p></div>
+    <div class="nz-g">
+      <div>
+        <span class="mono" id="symL" style="display:block;margin-bottom:14px">The sound</span>
+        <ul class="sym" id="sym" role="radiogroup" aria-labelledby="symL"></ul>
+      </div>
+      <div class="nz-stage">
+        <div class="nzcar" id="nzcar"><div class="nzlab" id="nzlab" aria-hidden="true">Front brakes</div></div>
+        <div class="scope" aria-hidden="true">
+          <div class="scope-h"><span class="mono">Sound trace · illustration, not a recording</span><span class="mono" id="scopeT">Grinding · under braking</span></div>
+          <canvas id="scope"></canvas>
+          <span class="flat" id="scopeFlat">No sound with this one. You feel it in the steering wheel.</span>
+        </div>
+      </div>
+    </div>
+    <div class="dx" id="dx" aria-live="polite">
+      <span class="perf t" aria-hidden="true"></span>
+      <div class="swap"><span class="mono">Likely cause · <span id="dxWhere">Front brakes</span></span><h3 id="dxH">Worn brake pads</h3><p id="dxP"></p></div>
+      <div class="swap"><span class="mono">Safe to drive?</span><span class="safe" id="dxS">Not far</span><p id="dxSafe"></p></div>
+      <div class="swap"><span class="mono">Ballpark</span><span class="bp" id="dxPr">$389–$650</span><span class="mono" id="dxPn">Parts + labour, plus HST</span><span class="ex" style="align-self:flex-start">Example prices</span></div>
+      <div class="act"><a class="btn" href="#quote" id="dxQ" data-q="Strange noise">Quote this <span class="ar">→</span></a><div class="rl"><span class="st" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>4.8</b><span>· 212 Google reviews</span><span class="ex">Example</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="promise" data-tone="#121110" aria-labelledby="pr-h">
+  <div class="wrap pro">
+    <div>
+      <span class="mono">03 · The promise</span>
+      <h2 id="pr-h" style="margin-top:16px">No surprise<br><em>bills.</em> Ever.</h2>
+      <ol class="steps" id="steps">
+        <li><span class="n">01</span><div><h3>We look</h3><p>Every car gets the same inspection, with a photo of anything we flag.</p></div></li>
+        <li><span class="n">02</span><div><h3>We text you</h3><p>The photos, a plain-English note and a price per item. Urgent, soon, or fine.</p></div></li>
+        <li><span class="n">03</span><div><h3>You decide</h3><p>Reply yes or no to each line. "Not now" is a perfectly good answer.</p></div></li>
+        <li><span class="n">04</span><div><h3>We fix only that</h3><p>If we find something else mid-job, you get another text. Work stops until you answer.</p></div></li>
+        <li><span class="n">05</span><div><h3>You pay what you approved</h3><p>The bill matches the texts. Old parts are in a bag on the passenger seat.</p></div></li>
+      </ol>
+    </div>
+    <div class="phone" aria-label="Example text conversation with the shop">
+      <div class="screen">
+        <div class="sc-h"><i>TH</i><b>Torque House</b><span class="mono">Text message · example</span></div>
+        <div class="msgs" id="msgs">
+          <div class="msg">Inspection done on your 2017 sedan: 2 urgent, 3 soon, 2 good. Full report with photos: th.example/r/0193</div>
+          <div class="msg">Front pads are down to 2 mm. Pads + rotors, front axle: $389. Reply YES to approve.<span class="att"></span></div>
+          <div class="msg me">YES. Leave the tires till fall.</div>
+          <div class="msg">Done. Ready at 4:30. Nothing else gets touched without a text.</div>
+          <div class="typing" id="typing"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="prices" data-tone="#141210" aria-labelledby="pb-h">
+  <div class="wrap board-wrap">
+    <div class="why">
+      <span class="mono">04 · Flat prices</span>
+      <h2 id="pb-h" style="margin-top:16px">On the wall, before you ask.</h2>
+      <p>The common jobs have one price, parts and labour included, for most cars. If yours is different (a V8, a seized bolt, European parts), we say so before we start.</p>
+      <ul>
+        <li><b>01</b>Diagnostic fee credited if we do the repair</li>
+        <li><b>02</b>Quality parts, 12-month / 20,000 km parts and labour warranty</li>
+        <li><b>03</b>Old parts returned, every time</li>
+      </ul>
+    </div>
+    <div class="board" aria-label="Price board">
+      <h3>Maintenance</h3>
+      <div class="bi"><span>Synthetic oil change<small>Up to 5 L, filter, 20-point check</small></span><i class="dots"></i><span class="pr">$89</span></div>
+      <div class="bi"><span>Battery test</span><i class="dots"></i><span class="pr">Free</span></div>
+      <div class="bi"><span>Cabin + engine air filters</span><i class="dots"></i><span class="pr">$69</span></div>
+      <h3>Brakes</h3>
+      <div class="bi"><span>Pads + rotors, one axle<small>Most cars and small SUVs</small></span><i class="dots"></i><span class="pr">$389</span></div>
+      <div class="bi"><span>Brake fluid flush</span><i class="dots"></i><span class="pr">$119</span></div>
+      <h3>Tires</h3>
+      <div class="bi"><span>Seasonal swap, on rims</span><i class="dots"></i><span class="pr">$69</span></div>
+      <div class="bi"><span>Tire storage, per season</span><i class="dots"></i><span class="pr">$99</span></div>
+      <h3>Inspections</h3>
+      <div class="bi"><span>Diagnostic, check engine light<small>Credited if we do the repair</small></span><i class="dots"></i><span class="pr">$129</span></div>
+      <div class="bi"><span>Pre-purchase inspection</span><i class="dots"></i><span class="pr">$179</span></div>
+      <div class="bfoot mono"><span class="ex">Example prices</span><span>Plus HST · most cars</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="winter" data-tone="#141210" aria-labelledby="wt-h">
+  <div class="wrap win">
+    <div>
+      <span class="mono">05 · Winter tires</span>
+      <h2 id="wt-h" style="margin-top:16px">On by mid-November.</h2>
+      <p>Below about 7°C, all-season rubber stiffens and stops gripping like it should. In Ottawa that's November to April: half the year. We swap, balance and torque them, then store your other set washed and bagged.</p>
+      <div class="win-cta"><a class="btn" href="#quote" data-q="Tires &amp; storage">Book a swap <span class="ar">→</span></a><span class="mono">Swap $69 · Storage $99 / season · example prices</span></div><div class="rl"><span class="st" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>4.8</b><span>· 212 Google reviews</span><span class="ex">Example</span></div>
+    </div>
+    <div class="chart" id="chart">
+      <svg viewBox="0 0 640 330" role="img" aria-label="Ottawa average monthly temperatures. November through April average below 7 degrees Celsius.">
+        <g id="chartG"></g>
+      </svg>
+      <div class="wfacts">
+        <div><b>Nov–Apr</b><span class="mono">Average below 7°C</span></div>
+        <div><b>−10°C</b><span class="mono">January average</span></div>
+        <div><b>Ask</b><span class="mono">Ontario insurers offer winter-tire discounts</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="bay" data-tone="#16130F" class="sec" aria-labelledby="by-h">
+  <div class="wrap">
+    <div class="sh"><div><span class="mono">06 · From the bay</span><h2 id="by-h">This month's tickets.</h2></div><p>Real-world jobs, the kind we see every week. Each one started with a photo and a text.</p></div>
+    <div class="jobs">
+      <article class="job j1" data-rv><div class="cph" data-cap="PHOTO · job-brakelines.jpg"><img src="assets/job-brakelines.jpg" srcset="assets/m/job-brakelines-640.jpg 640w, assets/m/job-brakelines-960.jpg 960w, assets/m/job-brakelines-1400.jpg 1400w, assets/job-brakelines.jpg 1800w" sizes="(max-width:600px) 61vw, (max-width:1000px) 80vw, 36vw" alt="Rusted brake lines under a pickup truck on the lift" loading="lazy" onerror="this.remove()"></div><h3>Pickup · Greely</h3><p>Salt had eaten the rear brake lines. Replaced both with coated steel and bled the system.</p><div class="mono"><span>Brakes</span><span>1 day</span></div></article>
+      <article class="job j2" data-rv><div class="cph" data-cap="PHOTO · job-ppi.jpg"><img src="assets/job-ppi.jpg" srcset="assets/m/job-ppi-640.jpg 640w, assets/m/job-ppi-960.jpg 960w, assets/m/job-ppi-1400.jpg 1400w, assets/job-ppi.jpg 1800w" sizes="(max-width:600px) 53vw, (max-width:1000px) 70vw, 28vw" alt="Technician's light pointed at a bent subframe during an inspection" loading="lazy" onerror="this.remove()"></div><h3>Minivan · Barrhaven</h3><p>Pre-purchase inspection found a bent subframe. The buyer walked away and bought a different van.</p><div class="mono"><span>Inspection</span><span>90 min</span></div></article>
+      <article class="job j3" data-rv><div class="cph" data-cap="PHOTO · job-timing.jpg"><img src="assets/job-timing.jpg" srcset="assets/m/job-timing-640.jpg 640w, assets/m/job-timing-960.jpg 960w, assets/m/job-timing-1400.jpg 1400w, assets/job-timing.jpg 1800w" sizes="(max-width:600px) 53vw, (max-width:1000px) 70vw, 20vw" alt="Timing belt kit laid out on a clean bench" loading="lazy" onerror="this.remove()"></div><h3>Hatchback · Westboro</h3><p>Timing belt and water pump at 160,000 km, before it could snap on the Queensway.</p><div class="mono"><span>Engine</span><span>1 day</span></div></article>
+    </div>
+    <div class="ba-g">
+      <div>
+        <span class="mono">Before / after · front left brake</span>
+        <h3>Same car, same afternoon.</h3>
+        <p>The grinding from the work order in the window. Pads were down to the backing plate and the rotor was scored. New pads and rotors, bedded in on a test drive, back by 4:30.</p>
+        <div class="ba-meas"><div><span class="mono">Before</span><b>Pads 2 mm</b></div><div><span class="mono">After</span><b>Pads 12 mm</b></div></div>
+      </div>
+      <div class="ba-frame">
+        <div class="ba prv" data-dir="left" id="ba" role="slider" tabindex="0" aria-label="Before and after photo of the front left brake. Use the arrow keys to compare." aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50 percent before">
+          <div class="cph ba-a" data-cap="PHOTO · after.jpg"><img src="assets/after.jpg" srcset="assets/m/after-640.jpg 640w, assets/m/after-960.jpg 960w, assets/m/after-1400.jpg 1400w, assets/after.jpg 1800w" sizes="(max-width:600px) 61vw, (max-width:1000px) 81vw, 51vw" alt="New brake pads and a clean rotor on the same front left wheel" loading="lazy" draggable="false" onerror="this.remove()"></div>
+          <div class="ba-bw" id="baB"><div class="cph ba-b" data-cap="PHOTO · inspect-brakes.jpg"><img src="assets/inspect-brakes.jpg" srcset="assets/m/inspect-brakes-640.jpg 640w, assets/m/inspect-brakes-960.jpg 960w, assets/m/inspect-brakes-1400.jpg 1400w, assets/inspect-brakes.jpg 1800w" sizes="(max-width:600px) 61vw, (max-width:1000px) 81vw, 51vw" alt="Worn front brake pad and scored rotor before the repair" loading="lazy" draggable="false" onerror="this.remove()"></div></div>
+          <div class="ba-h" id="baH"><i><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M8 6 3 11l5 5M14 6l5 5-5 5" fill="none" stroke="#1B1917" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i></div>
+          <span class="ba-l b">Before</span><span class="ba-l a">After</span>
+        </div>
+        <div class="ba-cap"><b>RO #24-0193</b><span class="mono">Drag to compare · <span class="ex">Example</span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" data-tone="#16130F" class="sec" aria-labelledby="rv-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><div><span class="mono">07 · Customers</span><h2 id="rv-h">Pinned to the wall.</h2></div><p><span class="st" aria-label="Rated 4.8 out of 5"><i></i><i></i><i></i><i></i><i></i></span> 4.8 average <span class="ex" style="margin-left:8px">Example rating</span></p></div>
+    <div class="revs">
+      <blockquote class="slip v1" data-rv><span class="ex">Example review</span><q>The dealer quoted me $1,400 for brakes. These guys sent photos showing the rears had another year in them. Paid $389.</q><div class="who"><span><b>Kevin M.</b> · Nepean</span><span class="st"><i></i><i></i><i></i><i></i><i></i></span></div></blockquote>
+      <blockquote class="slip v2" data-rv><span class="ex">Example review</span><q>I know nothing about cars and never felt stupid asking. The text with the photo made it obvious.</q><div class="who"><span><b>Sophie L.</b> · Old Ottawa South</span><span class="st"><i></i><i></i><i></i><i></i><i></i></span></div></blockquote>
+      <blockquote class="slip v3" data-rv><span class="ex">Example review</span><q>Winter tires on, summer set stored, done in 40 minutes while I had a coffee down the street.</q><div class="who"><span><b>Raj P.</b> · Orléans</span><span class="st"><i></i><i></i><i></i><i></i><i></i></span></div></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="book" data-tone="#121110" aria-labelledby="bk-h">
+  <div class="sheet-wrap"><div class="sheet" id="sheet2">
+    <div class="form-head" style="grid-template-columns:1fr">
+      <div><span class="mono">08 · Book a bay</span><h2 id="bk-h">Pick a job. Pick a day.</h2></div>
+    </div>
+    <form class="bkg" id="bkForm" novalidate>
+      <div class="bkf">
+        <fieldset class="fl" style="border:0;padding:0;margin:0 0 26px"><legend class="mono" style="padding:0;margin-bottom:12px">Service</legend>
+          <div class="opts" id="svc">
+            <input type="radio" name="svc" id="v1" value="Oil change" data-t="45 min" checked><label for="v1">Oil change<small>$89 · 45 min</small></label>
+            <input type="radio" name="svc" id="v2" value="Brakes" data-t="2–3 hrs"><label for="v2">Brakes<small>From $389 · 2–3 hrs</small></label>
+            <input type="radio" name="svc" id="v3" value="Winter tire swap + storage" data-t="40 min"><label for="v3">Tire swap + storage<small>$168 · 40 min</small></label>
+            <input type="radio" name="svc" id="v4" value="Diagnostic" data-t="1 hr"><label for="v4">Diagnostic<small>$129 · 1 hr</small></label>
+            <input type="radio" name="svc" id="v5" value="Pre-purchase inspection" data-t="90 min"><label for="v5">Pre-purchase<small>$179 · 90 min</small></label>
+          </div>
+        </fieldset>
+        <div class="fl two">
+          <div><label class="mono" for="yr">Year</label><input class="inp" id="yr" inputmode="numeric" placeholder="2017" maxlength="4"></div>
+          <div><label class="mono" for="mk">Make and model</label><input class="inp" id="mk" placeholder="e.g. compact sedan"></div>
+        </div>
+        <fieldset class="fl" style="border:0;padding:0;margin:0 0 26px"><legend class="mono" style="padding:0;margin-bottom:12px">Day</legend><div class="opts" id="dayOpts"></div></fieldset>
+        <fieldset class="fl" style="border:0;padding:0;margin:0 0 26px"><legend class="mono" style="padding:0;margin-bottom:12px">Drop-off</legend>
+          <div class="opts" id="timeOpts">
+            <input type="radio" name="tm" id="t1" value="7:30" checked><label for="t1">7:30</label>
+            <input type="radio" name="tm" id="t2" value="9:00"><label for="t2">9:00</label>
+            <input type="radio" name="tm" id="t3" value="11:30"><label for="t3">11:30</label>
+            <input type="radio" name="tm" id="t4" value="2:00"><label for="t4">2:00</label>
+          </div>
+        </fieldset>
+        <div class="fl two">
+          <div><label class="mono" for="nm">Name</label><input class="inp" id="nm" autocomplete="name" placeholder="First name" aria-describedby="nmM"><span class="qmsg" id="nmM"></span></div>
+          <div><label class="mono" for="tel">Mobile (for the photos)</label><input class="inp" id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(613) 555-01__" aria-describedby="telM"><span class="qmsg" id="telM"></span></div>
+        </div>
+        <button class="btn" type="submit">Book it <span class="ar">→</span></button><div class="rl"><span class="st" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>4.8</b><span>· 212 Google reviews</span><span class="ex">Example</span></div>
+      </div>
+      <div class="conf" aria-live="polite">
+        <span class="bstamp" id="bstamp">Booked</span>
+        <span class="mono">Your ticket</span>
+        <div class="big" id="cSvc">Oil change</div>
+        <div class="crow"><span>Car</span><span id="cCar">—</span></div>
+        <div class="crow"><span>Day</span><span id="cDay">—</span></div>
+        <div class="crow"><span>Drop-off</span><span id="cTm">7:30</span></div>
+        <div class="crow"><span>Time in bay</span><span id="cLen">45 min</span></div>
+        <div class="crow"><span>Updates</span><span>By text, with photos</span></div>
+        <div class="sent" id="sent"><b>Sent: we'll call within 1 business hour.</b><span class="mono">Concept site: nothing was actually sent.</span></div>
+      </div>
+    </form>
+  </div></div>
+</section>
+
+<section id="faq" data-tone="#121110" class="sec" aria-labelledby="fq-h">
+  <div class="wrap faqg">
+    <div><span class="mono">09 · Questions</span><h2 id="fq-h" style="margin-top:16px">Straight answers.</h2></div>
+    <div class="faq">
+      <details open><summary>Will you do work I didn't approve?<i></i></summary><div class="a"><p>No. If we find something mid-job, you get a photo and a price by text and the work stops until you reply. If you can't be reached, we finish only what you approved and put the car back together.</p></div></details>
+      <details><summary>Do I have to go to the dealer to keep my warranty?<i></i></summary><div class="a"><p>No. Regular maintenance at an independent shop doesn't void a new-car warranty in Canada, as long as it's done on schedule with proper parts. We stamp your book and keep records.</p></div></details>
+      <details><summary>Can I bring my own parts?<i></i></summary><div class="a"><p>Sometimes. We'll install them, but we can't warranty the part itself, only our labour. We'll tell you up front.</p></div></details>
+      <details><summary>When should winter tires go on?<i></i></summary><div class="a"><p>When daytime highs stay under 7°C, usually early to mid-November in Ottawa. Book in October; the first snow week is always packed.</p></div></details>
+      <details><summary>My check engine light is on. Is it safe to drive?<i></i></summary><div class="a"><p>If it's steady, usually yes, for a short while; book a diagnostic. If it's flashing, the engine is misfiring: pull over safely and call us before you drive further.</p></div></details>
+      <details><summary>Do you have a loaner or a shuttle?<i></i></summary><div class="a"><p>We drive you within 5 km on longer jobs, or there's a coffee shop two minutes away for short ones.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section id="map" data-tone="#121110" aria-labelledby="mp-h">
+  <div class="sheet-wrap"><div class="sheet" id="sheet3">
+    <div class="form-head">
+      <div><span class="mono">10 · Where we've been</span><h2 id="mp-h">Ottawa, pinned.</h2></div>
+      <div><span class="mono">Jobs plotted</span><b>16 this year</b></div>
+      <div><span class="mono">Furthest</span><b>Stittsville</b></div>
+      <div><span class="mono">Pins</span><b><span class="ex">Example jobs</span></b></div>
+    </div>
+    <div class="mapg">
+      <div class="mapbox">
+        <div class="mapc" id="mapc"><div class="mtip" id="mtip" aria-hidden="true"><b></b><span></span></div></div>
+      </div>
+      <div class="mside">
+        <span class="mono">Do you serve my area?</span>
+        <h3>Type your neighbourhood or postal code.</h3>
+        <form class="achk" id="areaF" novalidate>
+          <div><label class="mono" for="areaIn">Neighbourhood or first 3 of postal code</label><input class="inp" id="areaIn" placeholder="Kanata, or K2M" autocomplete="off" spellcheck="false"></div>
+          <button class="btn" type="submit">Check <span class="ar">→</span></button>
+        </form>
+        <p class="ares" id="areaRes" aria-live="polite"><i></i><span>Hover or tap a pin to see the job.</span></p>
+        <div class="mleg mono">
+          <span><i style="background:var(--red)"></i>Brakes and safety</span>
+          <span><i style="background:var(--amb)"></i>Tires and seasonal</span>
+          <span><i style="background:var(--pink)"></i>Maintenance and diagnostics</span>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section id="owner" data-tone="#1A1612" aria-labelledby="ow-h">
+  <div class="wrap own">
+    <figure class="port" style="margin:0">
+      <div class="cph prv" data-dir="up" data-cap="PHOTO · owner.jpg"><img src="assets/owner.jpg" srcset="assets/m/owner-640.jpg 640w, assets/m/owner-960.jpg 960w, assets/owner.jpg 1120w" sizes="(max-width:600px) 61vw, (max-width:1000px) 37vw, 31vw" alt="Luc, the owner of Torque House, leaning on a tool chest in the garage" loading="lazy" onerror="this.remove()"></div>
+      <figcaption class="cap"><b>Luc B., owner</b><span class="ex">Example</span></figcaption>
+    </figure>
+    <div>
+      <span class="mono">11 · Who answers the phone</span>
+      <h2 id="ow-h" style="margin:16px 0 var(--s4)">It's usually me.</h2>
+      <blockquote>
+        <p>I spent twelve years behind a dealership service desk, watching people sign repair lists they didn't understand. Here you see the photo before you see the price, and "not now" is a fine answer.</p>
+        <p>Ottawa salt and potholes give us plenty of honest work. We don't need to invent any.</p>
+      </blockquote>
+      <div class="sign"><svg viewBox="0 0 140 44" aria-hidden="true"><path d="M6 30c6-16 10-22 12-14s-2 16 4 10 8-18 12-12-2 14 6 8 10-14 16-8 2 10 10 6 12-10 18-6 6 6 14 2 16-8 26-10" fill="none" stroke="#EDE9E1" stroke-width="1.7" stroke-linecap="round"/></svg><span class="mono">Luc B. · Owner, Torque House</span></div>
+      <div class="crew">
+        <div class="cph prv" data-dir="right" data-cap="PHOTO · job-ppi.jpg"><img src="assets/job-ppi.jpg" srcset="assets/m/job-ppi-640.jpg 640w, assets/m/job-ppi-960.jpg 960w, assets/m/job-ppi-1400.jpg 1400w, assets/job-ppi.jpg 1800w" sizes="(max-width:600px) 53vw, (max-width:1000px) 70vw, 28vw" alt="A Torque House technician inspecting the underside of a car on the lift" loading="lazy" onerror="this.remove()"></div>
+        <p><b>The bay team:</b> Sam (14 years, 310S licensed), Priya (310S licensed) and Theo (apprentice). The same three people every visit, so whoever texts you has actually seen your car. <span class="ex">Example</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="close" data-tone="#121110" aria-labelledby="cl-h">
+  <div class="wrap close-g">
+    <div>
+      <span class="mono">12 · Come by</span>
+      <h2 id="cl-h" style="margin:16px 0 28px">Bring it in.<br><span>We'll text you.</span></h2>
+      <div class="h-cta"><a class="btn" href="#quote" data-q>Get a quote <span class="ar">→</span></a><a class="btn line" href="tel:+16135550163">(613) 555-0163</a></div>
+      <div class="rl"><span class="st" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>4.8</b><span>· 212 Google reviews</span><span class="ex">Example</span></div>
+    </div>
+    <div class="hrs">
+      <span class="mono">The shop</span>
+      <div style="margin-top:12px"><span>Mon–Fri</span><span>7:30 am – 6 pm</span></div>
+      <div><span>Saturday</span><span>8 am – 2 pm</span></div>
+      <div><span>Text us</span><span>(613) 555-0163</span></div>
+      <div><span>Alta Vista</span><span>Street address · Example</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><b style="font:700 24px/1 'Barlow Condensed';text-transform:uppercase;color:#EDE9E1;display:block;margin-bottom:8px">Torque House</b>Independent auto repair. Photos first, prices by text.</div>
+      <div><span class="mono">Call or text</span><br><a href="tel:+16135550163">(613) 555-0163</a></div>
+      <div><span class="mono">Email</span><br><a href="mailto:hello@torquehouse.example">hello@torquehouse.example</a></div>
+      <div><span class="mono">Hours</span><br>Mon–Fri 7:30–6<br>Sat 8–2</div>
+    </div>
+    <div class="fine"><span>Concept site designed by <a href="/preview-bkau8dt7/" style="color:inherit">Ottawa Web SEO</a>. Torque House is fictional.</span><span>Reviews, ratings, prices and the sample report are examples.</span></div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar" aria-label="Call or get a quote"><a href="tel:+16135550163">Call</a><a class="p" href="#quote" data-q>Get a quote</a></div>
+
+<script>
+(function(){
+'use strict';
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var HAS_G=false; // set once the motion libraries have arrived; nothing below waits for them
+var root=document.documentElement;
+var $=function(s,c){return (c||document).querySelector(s)};
+var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
+var lerp=function(a,b,t){return a+(b-a)*t};
+var money=function(n){return '$'+Math.round(n).toLocaleString('en-CA')};
+function swapIn(el){if(!RM&&el.animate)el.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:380,easing:'cubic-bezier(.2,.8,.2,1)'})}
+
+/* ============ DIGITAL INSPECTION ============ */
+var ITEMS=[
+  {k:'brakes',name:'Brakes',v:'u',x:780,y:330,price:389,meas:'Front pads 2 mm · min 3 mm',
+   note:'<b>Front pads are almost gone</b> and the rotors are scored. You\'ll hear grinding within a few weeks, and stopping distance is already longer. Rears are fine.'},
+  {k:'lights',name:'Lights',v:'u',x:950,y:280,price:35,meas:'Left low beam · out',
+   note:'<b>Left low beam is out.</b> It\'s a ticket in Ontario and you\'re hard to see in a snow squall. Bulb and aim check.'},
+  {k:'battery',name:'Battery',v:'s',x:838,y:242,price:219,meas:'410 CCA · rated 600',
+   note:'<b>It tested at 410 cold-cranking amps</b> against 600 rated. It\'ll start fine in October. At −25°C in January, probably not.'},
+  {k:'tires',name:'Tires',v:'s',x:172,y:362,price:310,meas:'Rear tread 4/32"',
+   note:'<b>Rear tires at 4/32".</b> Legal, and fine on dry summer roads. Not what you want on a January hill in Barrhaven. Replace before winter.'},
+  {k:'oil',name:'Oil',v:'s',x:768,y:236,price:89,meas:'1,200 km past due',
+   note:'<b>Oil is dark and 1,200 km past the sticker.</b> Level is fine, no leaks. Not an emergency, but do it this visit or next.'},
+  {k:'suspension',name:'Suspension',v:'g',x:238,y:220,price:0,meas:'Struts dry · bushings tight',
+   note:'<b>Nothing to do.</b> No leaks at the struts, bushings and ball joints are tight, alignment looks even on the tire wear.'},
+  {k:'belts',name:'Belts',v:'g',x:712,y:268,price:0,meas:'No cracks · tension OK',
+   note:'<b>Serpentine belt is in good shape.</b> No cracks or glazing. We\'ll look again at your next oil change.'}
+];
+// where the marker ring sits on each photo: centre x, y, width, height in percent
+var RING={brakes:[45,49,15,48],lights:[33,58,20,31],battery:[68,53,27,32],tires:[49.5,57,17,24],oil:[74,65,24,24],suspension:[50,51,22,36],belts:[73,52,12,42]};
+var VN={u:'Urgent',s:'Soon',g:'Good'}, VC={u:'var(--red)',s:'var(--amb)',g:'var(--grn)'};
+var state={cur:0,ap:{}};
+var car=$('#car'), chips=$('#chips');
+ITEMS.forEach(function(it,i){
+  var b=document.createElement('button'); b.type='button'; b.className='hs'; b.dataset.i=i; b.dataset.v=it.v;
+  b.style.left=(it.x/10)+'%'; b.style.top=(it.y/430*100)+'%';
+  b.setAttribute('aria-label',it.name+': '+VN[it.v]); b.setAttribute('aria-pressed','false');
+  b.innerHTML='<span class="lbl">'+it.name+'</span>';
+  b.addEventListener('click',function(){select(i)}); car.appendChild(b);
+  var c=document.createElement('button'); c.type='button'; c.className='chip'; c.dataset.i=i; c.setAttribute('aria-pressed','false');
+  c.innerHTML='<i class="'+it.v+'"></i>'+it.name; c.addEventListener('click',function(){select(i)}); chips.appendChild(c);
+});
+var cardIn=$('#cardIn'), first=true;
+function fill(i){
+  var it=ITEMS[i];
+  $('#cIdx').textContent=('0'+(i+1))+' / 0'+ITEMS.length;
+  var v=$('#cV'); v.textContent=VN[it.v]; v.style.setProperty('--c',VC[it.v]);
+  $('#card').style.setProperty('--c',VC[it.v]);
+  $('#cName').textContent=it.name;
+  var ph=$('#cPh'); ph.dataset.cap='PHOTO · inspect-'+it.k+'.jpg';
+  var old=$('#cImg'); var img=document.createElement('img'); img.id='cImg'; img.alt='Inspection photo: '+it.name.toLowerCase(); img.loading='lazy';
+  img.onerror=function(){this.remove()}; var isrc='assets/inspect-'+it.k+'.jpg'; img.sizes='(max-width:600px) 66vw, (max-width:1000px) 87vw, 45vw'; img.srcset=[640,960,1400].map(function(w){return isrc.replace('assets/','assets/m/').replace('.jpg','-'+w+'.jpg')+' '+w+'w'}).join(', '); img.src=isrc;
+  if(old)old.replaceWith(img); else ph.insertBefore(img,ph.firstChild);
+  $('#cMeas').textContent=it.meas;
+  var rg=RING[it.k], ci=$('.circ',ph).style; ci.left=rg[0]+'%';ci.top=rg[1]+'%';ci.width=rg[2]+'%';ci.height=rg[3]+'%';
+  $('#cNote').innerHTML=it.note;
+  $('#cPr').textContent=it.price?money(it.price):'$0';
+  var yes=$('#bYes'), no=$('#bNo'), a=state.ap[it.k];
+  yes.disabled=no.disabled=!it.price;
+  yes.textContent=!it.price?'Nothing to do':(a===true?'Approved':'Approve');
+  no.style.display=it.price?'':'none';
+  yes.setAttribute('aria-pressed',a===true); no.setAttribute('aria-pressed',a===false);
+}
+function select(i){
+  state.cur=i;
+  $$('.hs').forEach(function(h){h.setAttribute('aria-pressed',+h.dataset.i===i)});
+  $$('.chip').forEach(function(h){h.setAttribute('aria-pressed',+h.dataset.i===i)});
+  $$('#xr .xr').forEach(function(p){p.classList.toggle('on',p.dataset.k===ITEMS[i].k)});
+  // the card always shows the item the buttons act on, so fill it straight away
+  fill(i); if(!first)swapIn(cardIn); first=false;
+}
+$('#bYes').addEventListener('click',function(){var it=ITEMS[state.cur];if(!it.price)return;state.ap[it.k]=state.ap[it.k]===true?undefined:true;fill(state.cur);total()});
+$('#bNo').addEventListener('click',function(){var it=ITEMS[state.cur];if(!it.price)return;state.ap[it.k]=state.ap[it.k]===false?undefined:false;fill(state.cur);total()});
+var totShown=0,totRaf=null;
+function total(){
+  var t=0, html='';
+  ITEMS.forEach(function(it){
+    var a=state.ap[it.k]; if(a===true)t+=it.price;
+    if(!it.price)return;
+    html+='<span class="'+(a===true?'ok':(a===false?'off':''))+'"><i class="dot '+it.v+'"></i>'+it.name+' '+(a===true?'YES':(a===false?'NO':'—'))+'</span>';
+  });
+  $('#lines').innerHTML=html;
+  cancelAnimationFrame(totRaf); var from=totShown, st=performance.now(), d=RM?1:700;
+  (function step(n){var k=clamp((n-st)/d,0,1),e=1-Math.pow(1-k,3);totShown=lerp(from,t,e);$('#tot').textContent=money(totShown);if(k<1)totRaf=requestAnimationFrame(step)})(st);
+}
+select(0); total();
+// car responds to the pointer: a small tilt toward the cursor, with spring
+var tilt={x:0,y:0,tx:0,ty:0};
+if(!RM){
+  car.addEventListener('pointermove',function(e){var r=car.getBoundingClientRect();tilt.tx=((e.clientX-r.left)/r.width-.5);tilt.ty=((e.clientY-r.top)/r.height-.5)});
+  car.addEventListener('pointerleave',function(){tilt.tx=0;tilt.ty=0});
+}
+var carSvg=$('#carSvg');
+function tiltTick(){tilt.x=lerp(tilt.x,tilt.tx,.08);tilt.y=lerp(tilt.y,tilt.ty,.08);
+  carSvg.style.transform='perspective(1200px) rotateY('+(tilt.x*6).toFixed(2)+'deg) rotateX('+(-tilt.y*4).toFixed(2)+'deg)'}
+
+/* ============ WINTER CHART ============ */
+(function(){
+  var T=[-10.3,-8.1,-2.3,6.1,13.3,18.6,21.2,20.1,15.4,8.4,1.9,-6.0], M=['J','F','M','A','M','J','J','A','S','O','N','D'];
+  var x0=40,x1=620,y=function(t){return 160-t*5.2}, step=(x1-x0)/11, g='';
+  g+='<rect x="'+x0+'" y="'+y(7)+'" width="'+(x1-x0)+'" height="'+(y(-14)-y(7))+'" fill="rgba(29,21,3,.08)"/>';
+  [-10,0,10,20].forEach(function(t){g+='<line x1="'+x0+'" x2="'+x1+'" y1="'+y(t)+'" y2="'+y(t)+'" stroke="rgba(29,21,3,.15)"/><text x="'+(x0-8)+'" y="'+(y(t)+4)+'" text-anchor="end">'+(t<0?'−'+(-t):t)+'°</text>'});
+  g+='<line x1="'+x0+'" x2="'+x1+'" y1="'+y(7)+'" y2="'+y(7)+'" stroke="#D94B3B" stroke-width="2" stroke-dasharray="6 5"/><text x="'+((x0+x1)/2+20)+'" y="'+(y(7)+19)+'" text-anchor="middle" style="fill:#D94B3B">7°C — winter tires</text>';
+  var d='';T.forEach(function(t,i){d+=(i?'L':'M')+(x0+i*step).toFixed(1)+' '+y(t).toFixed(1)});
+  g+='<path id="tline" d="'+d+'" fill="none" stroke="#1d1503" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>';
+  T.forEach(function(t,i){var cx=x0+i*step,cold=t<7;
+    g+='<g class="mt"><circle cx="'+cx+'" cy="'+y(t)+'" r="'+(cold?7:5)+'" fill="'+(cold?'#1d1503':'#E0A83A')+'" stroke="#1d1503" stroke-width="2"/><text x="'+cx+'" y="300" text-anchor="middle" style="font-weight:'+(cold?700:400)+'">'+M[i]+'</text>'+(cold?'<text x="'+cx+'" y="'+(y(t)+(t<0?24:-14))+'" text-anchor="middle" style="font-size:10px">'+(t<0?'−':'')+Math.abs(t).toFixed(0)+'</text>':'')+'</g>'});
+  g+='<text x="'+x0+'" y="326" style="font-size:10px">Ottawa monthly average, °C (approx. climate normals)</text>';
+  $('#chartG').innerHTML=g;
+})();
+
+/* ============ BOOKING ============ */
+var DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+(function(){var out='',d=new Date(),n=0,i=1;
+  while(n<6){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i++);if(x.getDay()===0)continue;
+    var full=((x.getDate()*5+x.getMonth())%7)===0, lab=DN[x.getDay()]+' '+MN[x.getMonth()]+' '+x.getDate();
+    out+='<input type="radio" name="day" id="d'+n+'" value="'+lab+'"'+(full?' disabled':'')+'><label for="d'+n+'">'+DN[x.getDay()]+' '+x.getDate()+'<small>'+(full?'Full':MN[x.getMonth()])+'</small></label>';n++}
+  $('#dayOpts').innerHTML=out;
+  var f=$('#dayOpts input:not(:disabled)'); if(f)f.checked=true;
+})();
+var bf=$('#bkForm');
+function syncBk(){
+  var s=bf.querySelector('input[name=svc]:checked'), d=bf.querySelector('input[name=day]:checked'), t=bf.querySelector('input[name=tm]:checked');
+  // Saturday hours are 8 to 2, so the 7:30 and 2:00 drop-offs close
+  var sat=!!d&&d.value.indexOf('Sat')===0; $('#t1').disabled=$('#t4').disabled=sat;
+  if(t&&t.disabled){t=$('#t2');t.checked=true}
+  $('#cSvc').textContent=s.value; $('#cLen').textContent=s.dataset.t;
+  $('#cDay').textContent=d?d.value:'—'; $('#cTm').textContent=t?t.value:'—';
+  var car=(($('#yr').value||'')+' '+($('#mk').value||'')).trim(); $('#cCar').textContent=car||'—';
+}
+var booked=false, bBtn=bf.querySelector('button[type=submit]');
+function telMsg(v){var d=v.replace(/\D/g,'');if(d.length===11&&d[0]==='1')d=d.slice(1);return d.length===10?'':(d.length>10?'That looks a digit or two long. 10 digits, please.':(d.length?'That looks a digit or two short. 10 digits, please.':'We text the photos, so we need a mobile number.'))}
+function vNm(){return setMsg('nm',$('#nm').value.trim()?'':'Just a first name, so we know who we\'re texting.')}
+function vBt(){return setMsg('tel',telMsg($('#tel').value))}
+function bkEdit(e){
+  if(e.target.id==='yr')e.target.value=e.target.value.replace(/\D/g,'');
+  syncBk();
+  if(booked){booked=false;$('#bstamp').classList.remove('on');$('#sent').classList.remove('on');bBtn.innerHTML='Update booking <span class="ar">→</span>'}
+}
+bf.addEventListener('input',bkEdit); bf.addEventListener('change',function(e){if(e.target.type==='radio')bkEdit(e)});
+[['nm',vNm],['tel',vBt]].forEach(function(p){var el=$('#'+p[0]);el.addEventListener('input',function(){if(el.getAttribute('aria-invalid')==='true')p[1]()})});
+bf.addEventListener('submit',function(e){e.preventDefault();syncBk();
+  var a=vNm(),b=vBt(); if(!a||!b){$(a?'#tel':'#nm').focus();return}
+  booked=true;$('#bstamp').classList.add('on');$('#sent').classList.add('on');bBtn.innerHTML='Booked ✓'});
+syncBk();
+// coming back with the browser's Back button, the browser re-ticks old choices after this script has run: redraw to match
+window.addEventListener('pageshow',function(){syncBk();$('#qTow').hidden=qVal('drv')!=='Not safely'});
+
+/* ============ TEXT THREAD ============ */
+var thread=false;
+function playThread(){
+  if(thread)return; thread=true;
+  var ms=$$('#msgs .msg'), ty=$('#typing');
+  if(RM){ms.forEach(function(m){m.classList.add('in')});return}
+  var i=0;
+  (function next(){
+    if(i>=ms.length){ty.classList.remove('on');return}
+    var m=ms[i], mine=m.classList.contains('me');
+    if(!mine){ty.style.top=m.offsetTop+'px';ty.classList.add('on')} // sits over the space the message will fill, so nothing below moves
+    setTimeout(function(){ty.classList.remove('on');m.classList.add('in');i++;setTimeout(next,mine?700:900)},mine?500:1100);
+  })();
+}
+
+var lenis=null;
+/* ============ QUICK QUOTE (hero) ============ */
+var Q={step:1,done:false,at:0}, qf=$('#quote'), qsw=$('#qsw');
+var qSteps=$$('.qs',qf);
+function qVal(n){var r=qf.querySelector('input[name="'+n+'"]:checked');return r?r.value:''}
+function qShow(n,dir){
+  Q.step=n; Q.at=performance.now();
+  qSteps.forEach(function(fs){var on=+fs.dataset.s===n;fs.hidden=!on;fs.classList.remove('qanim','back');if(on&&!RM&&dir){void fs.offsetWidth;fs.classList.add('qanim');if(dir<0)fs.classList.add('back')}});
+  $('#qcStep').textContent='0'+n+' / 03';
+  $('#qcBar').style.transform='scaleX('+(n/3).toFixed(3)+')';
+  var b=$('#qBack'); b.setAttribute('aria-hidden',n===1?'true':'false'); b.tabIndex=n===1?-1:0;
+  $('#qNext').innerHTML=(n===3?'Send it':'Continue')+' <span class="ar">→</span>';
+  $('#qErr').textContent='';
+}
+function qFocusStep(){
+  if(Q.done){$('#qty').focus({preventScroll:true});return}
+  var fs=qSteps[Q.step-1], el=fs.querySelector('input:checked')||fs.querySelector('input:not([type=radio]),input');
+  if(el)el.focus({preventScroll:true});
+}
+function setMsg(id,msg){var i=$('#'+id),m=$('#'+id+'M');m.textContent=msg||'';i.setAttribute('aria-invalid',msg?'true':'false');return !msg}
+function vName(){return setMsg('qName',$('#qName').value.trim()?'':'Just a first name, so we know who we\'re texting.')}
+function vTel(){return setMsg('qTel',telMsg($('#qTel').value).replace('the photos','the quote'))}
+function vArea(){return setMsg('qArea',$('#qArea').value.trim().length>=2?'':'A postal code or a neighbourhood is plenty.')}
+function vMail(){var v=$('#qMail').value.trim();return setMsg('qMail',!v||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)?'':'That email looks off. Or leave it blank, it\'s optional.')}
+['qName','qTel','qArea','qMail'].forEach(function(id){var f={qName:vName,qTel:vTel,qArea:vArea,qMail:vMail}[id];var el=$('#'+id);
+  el.addEventListener('blur',function(){if(el.value)f()});el.addEventListener('input',function(){if(el.getAttribute('aria-invalid')==='true')f()})});
+qf.addEventListener('change',function(e){
+  if(e.target.name==='drv')$('#qTow').hidden=e.target.value!=='Not safely';
+  if(e.target.type==='radio')$('#qErr').textContent='';
+});
+$('#qBack').addEventListener('click',function(){if(Q.step>1){qShow(Q.step-1,-1);qFocusStep();qKeep()}});
+function qY(){return Math.max(0,qf.getBoundingClientRect().top+window.scrollY-(innerWidth<=900?18:140))}
+// the card changes height between steps: if its top has gone off screen, bring it back
+function qKeep(){if(qf.getBoundingClientRect().top>=0)return;var y=qY();if(lenis)lenis.scrollTo(y,{immediate:true});else window.scrollTo(0,y)}
+function qReopen(){
+  Q.done=false; $('#qty').hidden=true; $('#qStamp').classList.remove('on');
+  $('#qNav').hidden=false; $('#qRl').hidden=false; $('#qcH').textContent='Get a quote';
+  qShow(1,-1); barSync();
+}
+$('#qEdit').addEventListener('click',function(){qReopen();qFocusStep();qKeep()});
+// booking picks up what they already told us
+var qPre={};
+$('#qBook').addEventListener('click',function(){
+  var v={'Brakes':'v2','Oil & maintenance':'v1','Tires & storage':'v3','Pre-purchase inspection':'v5'}[qVal('job')]||'v4';
+  $('#'+v).checked=true; [['nm','qName'],['tel','qTel']].forEach(function(p){var el=$('#'+p[0]),nv=$('#'+p[1]).value.trim();
+    if(!el.value.trim()||el.value===qPre[p[0]]){el.value=qPre[p[0]]=nv;setMsg(p[0],'')}}); // refresh what we filled in, never what they typed
+  bkEdit({target:$('#'+v)});
+});
+function isFull(x){return ((x.getDate()*5+x.getMonth())%7)===0}
+function nextSlots(){var out=[],d=new Date(),i=1,times=['9:00','7:30'];
+  while(out.length<2&&i<20){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i++);if(x.getDay()===0||isFull(x))continue;
+    out.push({d:DN[x.getDay()]+' '+MN[x.getMonth()]+' '+x.getDate(),t:x.getDay()===6?'9:00':times[out.length],tm:i===2?'Tomorrow':(out.length?'Next':'Earliest')})}
+  return out}
+function esc(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML}
+function qFinish(){
+  var name=$('#qName').value.trim().split(/\s+/)[0], drv=qVal('drv'), job=qVal('job');
+  Q.done=true; Q.at=performance.now();
+  qSteps.forEach(function(fs){fs.hidden=true});
+  $('#qNav').hidden=true; $('#qErr').textContent='';
+  $('#qcStep').textContent='RO #24-0194'; $('#qcBar').style.transform='scaleX(1)';
+  $('#qcH').textContent='Repair order';
+  $('#qtyH').textContent='Got it, '+name+'.';
+  $('#qtyP').innerHTML='Sam will text you from (613) 555-0163 within the hour, usually sooner. '+(drv==='Not safely'?'Leave the car where it is; we\'ll sort out a tow on that call.':(job==='Strange noise'?'A 10-second video of the noise helps a lot.':'A photo of the dash or the problem helps if you have one.'));
+  $('#qSlots').innerHTML=nextSlots().map(function(s){return '<span><small>'+esc(s.tm)+'</small>'+esc(s.d)+' · '+s.t+'</span>'}).join('');
+  var rows=[['Job',job],['Vehicle',qVal('veh')+(drv==='Not safely'?' · needs a tow':' · drivable')],['Area',$('#qArea').value.trim()],['Mobile',$('#qTel').value.trim()]];
+  if($('#qMail').value.trim())rows.push(['Email',$('#qMail').value.trim()]);
+  $('#qRec').innerHTML=rows.map(function(r){return '<div class="trow"><span>'+r[0]+'</span><span>'+esc(r[1])+'</span></div>'}).join('');
+  $('#qRl').hidden=true; var ty=$('#qty'); ty.hidden=false; if(!RM){ty.classList.add('qanim')}
+  setTimeout(function(){$('#qStamp').classList.add('on')},RM?0:350);
+  ty.focus({preventScroll:true});
+  barSync(); qKeep();
+}
+// second half of a double-click on Continue: move on if we can, but don't scold about a step they haven't read
+// (a repeat press is one on the same spot right after the step changed; on phones a double tap counts as two single taps)
+var qDbl=false, qPt=null;
+qf.addEventListener('click',function(e){
+  if(!e.detail||e.target.tagName==='INPUT')return; // keyboard, or the click a label passes on to its radio
+  var rep=!!qPt&&performance.now()-Q.at<500&&Math.abs(e.clientX-qPt[0])<14&&Math.abs(e.clientY-qPt[1])<14;
+  qPt=[e.clientX,e.clientY]; if(!rep)return;
+  // never let the second tap press whatever the new step has put under the finger
+  if(!e.target.closest('#qNext')){e.preventDefault();e.stopPropagation();return}
+  qDbl=true;setTimeout(function(){qDbl=false},0)},true);
+qf.addEventListener('submit',function(e){
+  e.preventDefault(); if(Q.done)return;
+  /* a quick double-click on Continue must never send a form the visitor has not seen yet */ 
+  if(Q.step===3&&performance.now()-Q.at<600)return;
+  if(qDbl&&(Q.step===1?!qVal('job'):Q.step===2?!(qVal('veh')&&qVal('drv')):!$('#qName').value))return;
+  if(Q.step===1){if(!qVal('job')){$('#qErr').textContent='Pick the closest one. "Strange noise" is fine if you\'re not sure.';return}qShow(2,1);qFocusStep();qKeep();return}
+  if(Q.step===2){var miss=!qVal('veh')?'Which kind of vehicle is it?':(!qVal('drv')?'And can it be driven safely?':'');if(miss){$('#qErr').textContent=miss;return}qShow(3,1);qFocusStep();qKeep();return}
+  var ok=[vName(),vTel(),vArea(),vMail()];
+  if(ok.indexOf(false)>-1){var first=['qName','qTel','qArea','qMail'][ok.indexOf(false)];$('#'+first).focus();return}
+  qFinish();
+});
+function goQuote(pre){
+  if(pre){if(Q.done)qReopen();$('#qErr').textContent='';var r=qf.querySelector('input[name=job][value="'+pre.replace(/"/g,'')+'"]');if(r){r.checked=true}if(Q.step!==1)qShow(1,0)}
+  var y=qY();
+  if(lenis)lenis.scrollTo(y,{duration:1.2});else window.scrollTo({top:y,behavior:RM?'auto':'smooth'});
+  clearTimeout(qfT); qfT=setTimeout(qFocusStep,RM?30:1250);
+}
+var qfT=null; // never pull focus away from someone who has already started using the page
+['pointerdown','keydown'].forEach(function(t){document.addEventListener(t,function(){clearTimeout(qfT)},true)});
+$$('[data-q]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();goQuote(a.getAttribute('data-q'))})});
+
+/* sticky call + quote bar (phones) */
+var mbar=$('#mbar'), cardSeen=false;
+function barSync(){mbar.classList.toggle('on',!cardSeen&&!Q.done&&window.scrollY>80)}
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){cardSeen=es[es.length-1].isIntersecting;barSync()},{threshold:.12}).observe(qf)}
+window.addEventListener('scroll',barSync,{passive:true});
+
+/* ============ WHAT'S THAT NOISE? ============ */
+var NZ=[
+  {k:'grind',t:'Grinding when braking',tr:'Grinding · under braking',where:'Front brakes',x:780,y:330,xr:'brakes',sev:'r',q:'Brakes',
+   h:'Pads worn to the metal',p:'The pad material is gone and the steel backing plate is cutting into the rotor. Every stop makes it worse, and costs more.',
+   s:'Not far',sp:'Drive gently, straight to us, or call and we\'ll arrange a tow.',pr:'$389–$650',pn:'Pads + rotors, one axle'},
+  {k:'squeal',t:'Squeal on a cold start',tr:'Squeal · first minute',where:'Serpentine belt',x:712,y:268,xr:'belts',sev:'a',q:'Strange noise',
+   h:'A glazed or loose belt',p:'A stretched serpentine belt, or a tired tensioner. Loudest on frosty mornings, often gone once the engine warms up.',
+   s:'For now',sp:'Book in the next two weeks. If the belt snaps, you lose charging and power steering.',pr:'$140–$320',pn:'Belt, or belt + tensioner'},
+  {k:'clunk',t:'Clunk over bumps',tr:'Clunk · over bumps',where:'Front suspension',x:785,y:222,xr:'suspension',sev:'a',q:'Strange noise',
+   h:'A worn sway-bar link',p:'Usually a sway-bar end link or a strut mount. Ottawa potholes and road salt wear them out years early.',
+   s:'Yes, carefully',sp:'Book this month. If the steering feels loose or wanders, call us before you drive.',pr:'$180–$520',pn:'Links, or one strut mount'},
+  {k:'whine',t:'Whine that rises with speed',tr:'Whine · rises with speed',where:'Rear wheel bearing',x:230,y:330,xr:'hub',sev:'a',q:'Strange noise',
+   h:'A wheel bearing going',p:'It hums louder as you speed up, and often changes when you lean into a curve one way. Gets worse slowly, then quickly.',
+   s:'Short trips',sp:'Book this week. A bearing that fails completely can lock up a wheel.',pr:'$290–$480',pn:'Per wheel'},
+  {k:'rattle',t:'Rattle at idle',tr:'Rattle · at idle',where:'Exhaust heat shield',x:470,y:352,xr:'exhaust',sev:'g',q:'Strange noise',
+   h:'A loose heat shield',p:'A thin metal shield over the exhaust whose clamp has rusted through. It buzzes at idle and goes quiet when you rev.',
+   s:'Yes',sp:'Annoying, not dangerous. Fix it at your next oil change.',pr:'$60–$150',pn:'New clamp or shield'},
+  {k:'pull',t:'Pulling to one side',tr:'No sound · steering pull',where:'Alignment · front tires',x:792,y:378,xr:'brakes',sev:'a',q:'Brakes',
+   h:'Alignment, a tire or a caliper',p:'A pothole knocked the alignment out, a tire is low, or a brake caliper is sticking. We check all three in one visit.',
+   s:'Yes, carefully',sp:'Check your tire pressures today, then book. If it pulls hard when you brake, come in now.',pr:'$129–$420',pn:'Alignment from $129'}
+];
+var SEVC={r:'#D94B3B',a:'#E0A83A',g:'#6FA36B'};
+// build a dark twin of the inspection car line drawing
+var nzc=$('#nzcar'), srcSvg=$('#carSvg').cloneNode(true);
+srcSvg.removeAttribute('id');
+$$('[id]',srcSvg).forEach(function(n){n.removeAttribute('id')});
+$$('.dr',srcSvg).forEach(function(n){n.classList.remove('dr')});
+$$('.whl',srcSvg).forEach(function(n){n.classList.remove('whl')});
+$$('.xr',srcSvg).forEach(function(n){n.classList.remove('on')});
+var SVGNS='http://www.w3.org/2000/svg';
+function sv(tag,attrs){var e=document.createElementNS(SVGNS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);return e}
+var xrG=srcSvg.querySelector('g');
+xrG.appendChild(sv('path',{'class':'xr','data-k':'exhaust',d:'M700 336 Q694 352 664 352 L430 352 M430 345 h-96 v15 h96 z M334 352 L292 352 M168 352 L92 350'}));
+xrG.appendChild(sv('circle',{'class':'xr','data-k':'hub',cx:230,cy:330,r:20}));
+var ret=sv('g',{'class':'hl'});
+ret.appendChild(sv('circle',{'class':'nzring',r:46,cx:0,cy:0}));ret.appendChild(sv('circle',{'class':'nzring',r:46,cx:0,cy:0}));ret.appendChild(sv('circle',{'class':'nzring',r:46,cx:0,cy:0}));
+ret.appendChild(sv('circle',{r:62,cx:0,cy:0,fill:'none',stroke:'var(--zc)','stroke-width':1.4,'stroke-dasharray':'3 6'}));
+ret.appendChild(sv('circle',{r:5,cx:0,cy:0,fill:'var(--zc)'}));
+ret.appendChild(sv('path',{d:'M-74 0h-14M74 0h14M0 -74v-14M0 74v14',stroke:'var(--zc)','stroke-width':1.6,'stroke-linecap':'round'}));
+srcSvg.appendChild(ret);
+nzc.insertBefore(srcSvg,nzc.firstChild);
+var nzlab=$('#nzlab');
+var NS={cur:0,x:NZ[0].x,y:NZ[0].y,vx:0,vy:0,tx:NZ[0].x,ty:NZ[0].y,mix:1,from:0,vis:false,t:0};
+var sym=$('#sym');
+NZ.forEach(function(n,i){
+  var li=document.createElement('li'); li.setAttribute('role','none'); var b=document.createElement('button');
+  b.type='button'; b.setAttribute('role','radio'); b.setAttribute('aria-checked','false'); b.tabIndex=i?-1:0; b.dataset.i=i;
+  b.style.setProperty('--c',SEVC[n.sev]);
+  b.innerHTML='<span class="si">0'+(i+1)+'</span><span class="sn">'+n.t+'</span><span class="sd"></span>';
+  b.addEventListener('click',function(){nzSelect(i)});
+  b.addEventListener('keydown',function(e){var d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(e.key==='Home')d=-i;if(e.key==='End')d=NZ.length-1-i;if(d===undefined)return;e.preventDefault();var j=(i+d+NZ.length)%NZ.length;nzSelect(j);sym.querySelectorAll('button')[j].focus()});
+  li.appendChild(b); sym.appendChild(li);
+});
+function nzFill(i){var n=NZ[i];
+  $('#dxWhere').textContent=n.where;$('#dxH').textContent=n.h;$('#dxP').textContent=n.p;
+  var sb=$('#dxS');sb.textContent=n.s;sb.style.setProperty('--zc',SEVC[n.sev]);sb.classList.toggle('am',n.sev==='a');
+  $('#dxSafe').textContent=n.sp;$('#dxPr').textContent=n.pr;$('#dxPn').textContent=n.pn+' · plus HST';
+  var q=$('#dxQ');q.setAttribute('data-q',n.q);
+}
+function nzSelect(i,init){
+  var n=NZ[i]; NS.from=NS.cur; NS.cur=i; NS.mix=(init||RM)?1:0; NS.tx=n.x; NS.ty=n.y;
+  if(init||RM){NS.x=n.x;NS.y=n.y}
+  $$('button',sym).forEach(function(b,j){b.setAttribute('aria-checked',j===i?'true':'false');b.tabIndex=j===i?0:-1});
+  nzc.style.setProperty('--zc',SEVC[n.sev]);
+  $$('.xr',srcSvg).forEach(function(p){p.classList.toggle('on',p.dataset.k===n.xr)});
+  nzlab.textContent=n.where;
+  $('#scopeT').textContent=n.tr; $('#scopeFlat').classList.toggle('on',n.k==='pull');
+  var sw=$$('#dx .swap');
+  if(init||RM){nzFill(i);nzPlace();scopeDraw();return}
+  nzFill(i); sw.forEach(swapIn);
+}
+var nzW=0;
+function nzPlace(){
+  nzW=nzc.clientWidth;
+  ret.setAttribute('transform','translate('+NS.x.toFixed(1)+' '+NS.y.toFixed(1)+')');
+  var lx=NS.x/10, ly=(NS.y-(NS.y>300?96:74))/430*100;
+  var half=nzW?nzlab.offsetWidth/nzW*50:9; nzlab.style.left=clamp(lx,half,100-half)+'%'; nzlab.style.top=ly+'%';
+}
+// sound trace
+var scv=$('#scope'), sctx=scv.getContext('2d'), scW=0, scH=0;
+function scSize(){var r=scv.getBoundingClientRect(),dpr=Math.min(2,window.devicePixelRatio||1);scW=r.width;scH=r.height;scv.width=Math.round(scW*dpr);scv.height=Math.round(scH*dpr);sctx.setTransform(dpr,0,0,dpr,0,0)}
+function hn(i){var x=Math.sin(i*127.1+311.7)*43758.5453;return (x-Math.floor(x))*2-1}
+function sn(i){var a=Math.floor(i),f=i-a;f=f*f*(3-2*f);return hn(a)*(1-f)+hn(a+1)*f}
+function wave(k,u,t){var p=u*scW+t*120;
+  switch(k){
+    case 'grind':var cyc=((p/260)%1+1)%1,env=cyc<.62?Math.sin(cyc/.62*Math.PI):0.05;return env*(sn(p*.9)*.75+hn(Math.floor(p*1.7))*.25)*.95;
+    case 'squeal':var e=.35+.65*Math.pow(.5+.5*Math.sin(p*.012),2);return e*Math.sin(p*.85)*.8;
+    case 'clunk':var l=((p%230)+230)%230;return l<60?Math.exp(-l/11)*Math.sin(l*.55)*.95:sn(p*.3)*.04;
+    case 'whine':var f=.08+u*.32;return Math.sin(p*f+u*u*40)*(.35+u*.4);
+    case 'rattle':var r=((p%26)+26)%26;return r<9?hn(Math.floor(p*2))*.55*(1-r/9):sn(p*.4)*.05;
+    default:return sn(p*.2)*.025;
+  }}
+function scopeDraw(){
+  if(!scW)scSize(); if(!scW)return;
+  var c=sctx,W=scW,H=scH,mid=H/2,amp=H*.42,n=NZ[NS.cur],o=NZ[NS.from],m=NS.mix;
+  c.clearRect(0,0,W,H);
+  c.strokeStyle='rgba(237,233,225,.07)';c.lineWidth=1;c.beginPath();
+  for(var gx=0;gx<W;gx+=W/16){c.moveTo(Math.round(gx)+.5,0);c.lineTo(Math.round(gx)+.5,H)}
+  c.moveTo(0,Math.round(mid)+.5);c.lineTo(W,Math.round(mid)+.5);c.stroke();
+  c.strokeStyle=SEVC[n.sev];c.lineWidth=1.6;c.lineJoin='round';c.beginPath();
+  var steps=Math.min(900,Math.round(W*1.2));
+  for(var s=0;s<=steps;s++){var u=s/steps,v=wave(n.k,u,NS.t);if(m<1)v=lerp(wave(o.k,u,NS.t),v,m);var y=mid-v*amp;if(s)c.lineTo(u*W,y);else c.moveTo(u*W,y)}
+  c.stroke();
+}
+function nzTick(){
+  if(!NS.vis)return;
+  if(!RM){
+    NS.vx=(NS.vx+(NS.tx-NS.x)*.07)*.8; NS.vy=(NS.vy+(NS.ty-NS.y)*.07)*.8;
+    NS.x+=NS.vx; NS.y+=NS.vy; NS.mix=Math.min(1,NS.mix+.035); NS.t+=1/60;
+    nzPlace(); scopeDraw();
+  }
+}
+nzSelect(0,true);
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){NS.vis=es[es.length-1].isIntersecting;if(NS.vis&&RM){scSize();scopeDraw()}}).observe($('#noise'))}else NS.vis=true;
+window.addEventListener('resize',function(){scSize();scopeDraw();nzPlace()});
+
+/* ============ BEFORE / AFTER ============ */
+var ba=$('#ba'), baB=$('#baB'), baH=$('#baH'), BA={v:50,t:50,drag:false};
+function baSet(v,now){BA.t=clamp(v,0,100);if(now||RM)BA.v=BA.t;ba.setAttribute('aria-valuenow',Math.round(BA.t));ba.setAttribute('aria-valuetext',Math.round(BA.t)+' percent before');baDraw()}
+function baDraw(){baB.style.clipPath='inset(0 '+(100-BA.v).toFixed(2)+'% 0 0)';baH.style.left=BA.v.toFixed(2)+'%';$('.ba-l.b',ba).classList.toggle('off',BA.v<16);$('.ba-l.a',ba).classList.toggle('off',BA.v>86)}
+function baFrom(e){var r=ba.getBoundingClientRect();return (e.clientX-r.left)/r.width*100}
+ba.addEventListener('pointerdown',function(e){BA.drag=true;ba.classList.add('drag');try{ba.setPointerCapture(e.pointerId)}catch(_){ }baSet(baFrom(e))});
+ba.addEventListener('pointermove',function(e){if(BA.drag)baSet(baFrom(e))});
+['pointerup','pointercancel','lostpointercapture'].forEach(function(t){ba.addEventListener(t,function(){BA.drag=false;ba.classList.remove('drag')})});
+ba.addEventListener('keydown',function(e){var d={ArrowLeft:-5,ArrowDown:-5,ArrowRight:5,ArrowUp:5,PageDown:-20,PageUp:20}[e.key];
+  if(e.key==='Home'){e.preventDefault();baSet(0);return}if(e.key==='End'){e.preventDefault();baSet(100);return}
+  if(d!==undefined){e.preventDefault();baSet(BA.t+d)}});
+function baTick(){if(Math.abs(BA.t-BA.v)>.05){BA.v=lerp(BA.v,BA.t,BA.drag?.35:.14);baDraw()}}
+baDraw();
+
+/* ============ OTTAWA JOB MAP ============ */
+var NB=[
+  ['Kanata',250,262,-1,'Kanata',25],['Stittsville',182,326,-1,'Stittsville',30],['Barrhaven',398,408,-1,'Barrhaven',22],['Nepean',418,300,-1,'Nepean',18],
+  ['Westboro',452,226,-1,'Westboro',15],['The Glebe',530,250,1,'The Glebe',7],['Alta Vista',612,292,1,'Alta Vista',4],['Orléans',806,210,1,'Orléans',20],
+  ['Manotick',470,490,1,'Manotick',25],['Rockcliffe Park',602,184,1,'Rockcliffe Park',12],['Greely',598,506,1,'Greely',22]
+];
+var JOBS=[
+  ['Rear brake lines','Greely','March','b',590,520],['Pre-purchase inspection','Barrhaven','February','m',372,430],['Timing belt + water pump','Westboro','April','m',468,228],
+  ['Winter tire swap','Kanata','November','t',230,272],['Pads + rotors, front','Nepean','January','b',420,318],['Check engine light','The Glebe','June','m',522,270],
+  ['Wheel bearing','Orléans','September','b',806,228],['Battery, −27°C morning','Alta Vista','January','m',630,300],['Winter tire swap','Stittsville','October','t',196,340],
+  ['Exhaust heat shield','Manotick','July','m',436,492],['Strut mounts','Rockcliffe Park','May','b',616,196],['Tire storage pickup','Orléans','April','t',864,252],
+  ['Alignment after a pothole','Barrhaven','August','t',432,412],['Oil + inspection','Westboro','March','m',418,252],['Brakes, all four','Kanata','December','b',284,298],
+  ['Pre-purchase inspection','Alta Vista','October','m',590,342]
+];
+(function(){
+  var g='<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="7" stroke="rgba(27,25,23,.38)" stroke-width="1.4"/></pattern></defs>';
+  // Greenbelt
+  g+='<path d="M330 182 C300 300 400 386 520 388 S724 330 742 172" fill="none" stroke="rgba(111,163,107,.55)" stroke-width="16" stroke-linecap="round" opacity=".35"/>';
+  g+='<text class="lbl2" x="356" y="372" style="fill:#4f7a4b">Greenbelt</text>';
+  // rivers
+  var ott='M-10 168 C100 138 180 150 262 170 S400 192 470 194 S545 206 586 190 S700 150 800 150 S920 140 1010 118';
+  g+='<path id="ottR" d="'+ott+'" fill="none" stroke="url(#hatch)" stroke-width="30" stroke-linecap="round"/>';
+  g+='<path d="'+ott+'" fill="none" stroke="rgba(27,25,23,.55)" stroke-width="1.2" transform="translate(0 -15)"/><path d="'+ott+'" fill="none" stroke="rgba(27,25,23,.55)" stroke-width="1.2" transform="translate(0 15)"/>';
+  g+='<text class="lbl2" dy="-22"><textPath href="#ottR" startOffset="9%">Ottawa River</textPath></text>';
+  var rid='M455 610 C470 540 482 502 478 470 C474 432 500 402 520 362 S560 300 568 262 S584 208 586 192';
+  g+='<path id="ridR" d="'+rid+'" fill="none" stroke="url(#hatch)" stroke-width="11" stroke-linecap="round"/><path d="'+rid+'" fill="none" stroke="rgba(27,25,23,.5)" stroke-width="1"/>';
+  g+='<text class="lbl2" dy="-11"><textPath href="#ridR" startOffset="18%">Rideau River</textPath></text>';
+  g+='<path d="M548 318 C534 292 528 266 525 240 S520 212 520 198" fill="none" stroke="rgba(27,25,23,.6)" stroke-width="1.4" stroke-dasharray="5 4"/>';
+  // 417
+  g+='<path d="M110 302 C200 292 240 270 300 264 S420 246 482 241 S562 233 622 223 S742 226 842 238 L1010 252" fill="none" stroke="rgba(27,25,23,.75)" stroke-width="2.6"/>';
+  g+='<g transform="translate(330 262)"><rect x="-17" y="-10" width="34" height="20" rx="3" fill="#EDE9E1" stroke="#1B1917" stroke-width="1.4"/><text x="0" y="4.5" text-anchor="middle" style="font:600 12px var(--f-m);fill:#1B1917">417</text></g>';
+  g+='<text class="lbl2" x="430" y="118">Gatineau, QC</text>';
+  // north + scale
+  g+='<g transform="translate(950 500)"><path d="M0 -30 L9 4 L0 -3 L-9 4Z" fill="#1B1917"/><text x="0" y="24" text-anchor="middle" class="lbl2" style="fill:#1B1917">N</text></g>';
+  g+='<g transform="translate(40 548)"><path d="M0 0h60M0 -6v12M60 -6v12M30 -4v8" stroke="#1B1917" stroke-width="1.4" fill="none"/><text x="70" y="4" class="lbl2">5 km</text></g>';
+  NB.forEach(function(n,i){var x=n[1],y=n[2],right=n[3]>0;
+    g+='<circle class="hitring" data-nb="'+i+'" cx="'+x+'" cy="'+y+'" r="13"/><circle class="nbp" cx="'+x+'" cy="'+y+'" r="3"/>';
+    g+='<text class="nb" data-nb="'+i+'" x="'+(x+(right?9:-9))+'" y="'+(y-9)+'" text-anchor="'+(right?'start':'end')+'">'+n[0]+'</text>'});
+  var svg='<svg viewBox="0 95 1000 480" role="img" aria-label="Stylised map of Ottawa showing the Ottawa and Rideau rivers, Highway 417, the Greenbelt and sixteen example job locations">'+g+'</svg>';
+  var mc=$('#mapc'); mc.insertAdjacentHTML('afterbegin',svg);
+  var shop=document.createElement('div');shop.className='shop';shop.style.left='69%';shop.style.top=((404-95)/480*100)+'%';shop.innerHTML='<b>Torque House</b>';mc.appendChild(shop);
+  var tip=$('#mtip');
+  JOBS.forEach(function(j,i){var b=document.createElement('button');b.type='button';b.className='jd';b.dataset.c=j[3];
+    b.style.left=(j[4]/10)+'%';b.style.top=((j[5]-95)/480*100)+'%';
+    b.setAttribute('aria-label',j[0]+', '+j[1]+', '+j[2]+' (example job)');
+    function show(){tip.querySelector('b').textContent=j[0];tip.querySelector('span').textContent=j[1]+' · '+j[2];tip.style.left=b.style.left;tip.style.top=b.style.top;tip.classList.add('on');$$('.jd',mc).forEach(function(x){x.classList.toggle('on',x===b)})}
+    function hide(){tip.classList.remove('on');b.classList.remove('on')}
+    b.addEventListener('mouseenter',show);b.addEventListener('focus',show);b.addEventListener('click',show);
+    b.addEventListener('mouseleave',function(){if(document.activeElement!==b)hide()});b.addEventListener('blur',hide);
+    mc.appendChild(b)});
+  // keep the tooltip inside the map horizontally
+  function tipFit(){var r=mc.getBoundingClientRect(),w=tip.offsetWidth,l=parseFloat(tip.style.left)/100*r.width;tip.style.marginLeft=(clamp(l,w/2+4,r.width-w/2-4)-l)+'px'}
+  window.addEventListener('resize',tipFit);
+  new MutationObserver(tipFit).observe(tip,{attributes:true,attributeFilter:['style']});
+})();
+var AREA={'centretown':8,'downtown':8,'old ottawa south':6,'ottawa south':6,'vanier':10,'hintonburg':12,'little italy':9,'sandy hill':9,'new edinburgh':11,'riverside south':20,'gloucester':12,'south keys':6,'hunt club':8,'blackburn hamlet':16,'carp':35,'osgoode':30,'richmond':32,'navan':30,'cumberland':35,'carlington':12,'bells corners':20,'riverview':6,'heron gate':5,'elmvale acres':6,'lowertown':10,'byward market':10,'westboro village':15,'beacon hill':14,'overbrook':9,'kanata north':28};
+NB.forEach(function(n){AREA[n[4].toLowerCase().replace('é','e')]=n[5]});
+function norm(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/^the /,'').replace(/[^a-z0-9 ]/g,'').trim()}
+function areaCheck(raw){
+  var v=norm(raw), pc=v.replace(/\s/g,'').toUpperCase(), res;
+  $$('#mapc .nb, #mapc .hitring').forEach(function(e){e.classList.remove('hit','on')});
+  // "Kanata, ON" / "Barrhaven Ottawa" / "K1S Ottawa"
+  var bare=v.replace(/( (on|ont|ontario|canada))+$/,'').replace(/ ottawa$/,''); if(bare!==v){v=bare;pc=v.replace(/\s/g,'').toUpperCase()}
+  // a postal code inside a longer address: "123 Bank St, Ottawa, ON K2P 1X3"
+  var inl=v.match(/(?:^| )([a-z][0-9][a-z])(?: ?[0-9][a-z][0-9])?$/); if(inl)pc=inl[1].toUpperCase();
+  if(!v)return {c:'var(--mu2)',h:'Type a neighbourhood, like <b>Barrhaven</b>, or the first three characters of your postal code, like <b>K2J</b>.'};
+  if(/^K[0-9][A-Z]/.test(pc)){
+    if(/^K[124]/.test(pc))return {c:'var(--grn)',h:'<b>Yes, '+esc(pc.slice(0,3))+' is in our area.</b> Most Ottawa customers are 5 to 30 minutes away. On longer jobs we drive you home within 5 km.'};
+    if(/^K0A/.test(pc))return {c:'var(--amb)',h:'<b>Rural Ottawa, yes.</b> People drive in from Osgoode, Carp and Navan all the time. If the car can\'t be driven, call first and we\'ll sort out a tow.'};
+    return {c:'var(--amb)',h:'<b>'+esc(pc.slice(0,3))+' is a bit outside Ottawa.</b> We\'re happy to see you, it\'s just a longer drive. Call and we\'ll book you a first-thing slot.'};
+  }
+  if(/^K[0-9]?$/.test(pc))return {c:'var(--mu2)',h:'One more bit: we need the first three characters, like <b>K2J</b>.'};
+  if(v==='ottawa'||v==='nepean ottawa')return {c:'var(--grn)',h:'<b>Yes, we serve all of Ottawa.</b> Most customers are 5 to 30 minutes away. Add your neighbourhood for a closer guess.'};
+  if(/^J[89][A-Z]/.test(pc)||/\b(gatineau|hull|aylmer)\b/.test(v))return {c:'var(--amb)',h:'<b>Across the bridge? Sure.</b> We see Gatineau cars every week. It\'s about 20 minutes from the Macdonald-Cartier.'};
+  var ks=Object.keys(AREA),key=ks.find(function(k){return norm(k)===v})||ks.find(function(k){return v.length>=4&&norm(k).indexOf(v)===0})||ks.slice().sort(function(a,b){return b.length-a.length}).find(function(k){return (' '+v+' ').indexOf(' '+norm(k)+' ')>-1});
+  if(key){var mins=AREA[key];
+    NB.forEach(function(n,i){if(norm(n[0])===norm(key)){$$('#mapc [data-nb="'+i+'"]').forEach(function(e){e.classList.add(e.tagName==='text'?'hit':'on')})}});
+    var nb=NB.find(function(n){return norm(n[0])===norm(key)}),nice=nb?nb[0]:key.replace(/(^| )\w/g,function(c){return c.toUpperCase()});
+    return {c:mins>30?'var(--amb)':'var(--grn)',h:'<b>Yes, we serve '+esc(nice)+'.</b> It\'s about '+mins+' minutes from the shop'+(mins<=6?', close enough to walk home while we work.':'. Drop it at 7:30 and we\'ll text you photos by mid-morning.')};
+  }
+  if(/^[A-Z][0-9][A-Z]/.test(pc))return {c:'var(--red)',h:'<b>That postal code isn\'t in the Ottawa area.</b> Ottawa codes start with K1, K2 or K4.'};
+  return {c:'var(--amb)',h:'<b>We don\'t know that one by name.</b> Try your postal code, or just call: (613) 555-0163.'};
+}
+$('#areaF').addEventListener('submit',function(e){e.preventDefault();var r=areaCheck($('#areaIn').value);var o=$('#areaRes');o.style.setProperty('--c',r.c);o.innerHTML='<i></i><span>'+r.h+'</span>'});
+
+/* ============ SECTION TONE HAND-OFF ============ */
+var toneEls=$$('[data-tone]'), toneCur=[18,17,16], toneTgt=[18,17,16];
+function hex(h){return [parseInt(h.substr(1,2),16),parseInt(h.substr(3,2),16),parseInt(h.substr(5,2),16)]}
+function toneFind(){var mid=innerHeight*.5;for(var i=0;i<toneEls.length;i++){var r=toneEls[i].getBoundingClientRect();if(r.top<=mid&&r.bottom>=mid){toneTgt=hex(toneEls[i].dataset.tone);return}}}
+window.addEventListener('scroll',toneFind,{passive:true});
+function toneTick(){var ch=false;for(var i=0;i<3;i++){var d=toneTgt[i]-toneCur[i];if(Math.abs(d)>.2){toneCur[i]+=RM?d:d*.06;ch=true}}
+  if(ch)document.body.style.backgroundColor='rgb('+toneCur.map(Math.round).join(',')+')'}
+
+/* ============ SCROLL ============ */
+function smooth(){
+  if(RM||!window.Lenis)return;
+  lenis=new Lenis({lerp:.1,smoothWheel:true});
+  if(HAS_G){lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0)}
+  else{(function r(t){lenis.raf(t);requestAnimationFrame(r)})(performance.now())}
+  // a press stops the glide, so the button is still under the cursor on release
+  document.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'&&lenis.isScrolling){lenis.stop();lenis.start()}},true);
+}
+$$('a[href^="#"]:not([data-q])').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length<2)return;var el=$(id);if(!el)return;e.preventDefault();if(id==='#top'){if(lenis)lenis.scrollTo(0,{duration:1.3});else window.scrollTo({top:0,behavior:RM?'auto':'smooth'});return}if(lenis)lenis.scrollTo(el,{offset:-10,duration:1.3});else el.scrollIntoView({behavior:RM?'auto':'smooth'})})});
+/* ---------- phone + tablet menu ---------- */
+(function(){
+  var pm=document.getElementById('phm'),b=document.getElementById('pmBtn'),x=document.getElementById('pmX'),k=pm.querySelector('.phm__k'),wide=window.matchMedia('(min-width:1001px)'),at=-1e4;
+  var links=[].slice.call(pm.querySelectorAll('nav a')),isOpen=function(){return pm.classList.contains('phm-on')};
+  function settled(){return performance.now()-at>350} // Menu and Close share a spot: the second half of a double tap must not undo the first
+  function open(){
+    if(isOpen()||!settled())return;at=performance.now();
+    var r=b.getBoundingClientRect(),t=Math.max(6,r.top+r.height/2-22);x.style.top=k.style.top=t+'px';x.style.right=Math.max(12,document.documentElement.clientWidth-r.right)+'px';
+    pm.style.setProperty('--bx',(r.left+r.width/2)+'px');pm.style.setProperty('--by',(r.top+r.height/2)+'px');
+    var here=null,best=-1e9;links.forEach(function(a){a.removeAttribute('aria-current');var q=document.querySelector(a.getAttribute('href')).getBoundingClientRect();if(q.top<innerHeight*.45&&q.bottom>innerHeight*.3&&q.top>best){best=q.top;here=a}});if(here)here.setAttribute('aria-current','true');
+    pm.inert=false;pm.scrollTop=0;pm.classList.add('phm-on');b.setAttribute('aria-expanded','true');if(lenis)lenis.stop();x.focus({preventScroll:true})}
+  function close(back){if(!isOpen())return;at=performance.now();pm.classList.remove('phm-on');pm.inert=true;b.setAttribute('aria-expanded','false');if(lenis)lenis.start();if(back)b.focus({preventScroll:true})}
+  b.addEventListener('click',open);
+  x.addEventListener('click',function(){if(settled())close(true)});
+  // close first, so the link's own handler finds the page free to scroll
+  pm.addEventListener('click',function(e){if(e.target.closest('a'))close(false)},true);
+  document.addEventListener('keydown',function(e){if(!isOpen())return;
+    if(e.key==='Escape'){close(true);return}
+    if(e.key==='Tab'){var f=[x].concat([].slice.call(pm.querySelectorAll('a'))),i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&(i<0||i===f.length-1)){e.preventDefault();f[0].focus()}return}
+    if(/^(PageUp|PageDown|Home|End|ArrowUp|ArrowDown)$/.test(e.key)&&pm.scrollHeight<=pm.clientHeight+1)e.preventDefault()});
+  ['touchmove','wheel'].forEach(function(t){pm.addEventListener(t,function(e){if(!e.ctrlKey&&(!e.touches||e.touches.length<2)&&pm.scrollHeight<=pm.clientHeight+1)e.preventDefault()},{passive:false})});
+  var w=function(){if(wide.matches)close(false)};wide.addEventListener?wide.addEventListener('change',w):wide.addListener(w);
+  /* the header comes back when the visitor scrolls up, so the menu is never far away */
+  var hd=document.querySelector('.hd'),ly=window.scrollY,nav=-1e4;
+  document.addEventListener('click',function(e){if(e.target.closest('a[href^="#"]'))nav=performance.now()},true);
+  function head(){var y=window.scrollY;if(wide.matches){hd.classList.remove('stuck','hide');ly=y;return}
+    hd.classList.toggle('stuck',y>34);
+    if(y<110)hd.classList.remove('hide');else if(performance.now()-nav<2000||y>ly+5)hd.classList.add('hide');else if(y<ly-5)hd.classList.remove('hide');
+    if(Math.abs(y-ly)>5||y<110)ly=y}
+  window.addEventListener('scroll',head,{passive:true});window.addEventListener('resize',head);head();
+  hd.addEventListener('focusin',function(){hd.classList.remove('hide')});
+})();
+
+if('IntersectionObserver' in window){
+  new IntersectionObserver(function(es){if(es.some(function(x){return x.isIntersecting}))playThread()},{threshold:.35}).observe($('.phone'));
+} else playThread();
+
+function loop(){tiltTick();nzTick();baTick();toneTick();requestAnimationFrame(loop)}
+
+function intro(hero){
+  if(!HAS_G||RM)return;
+  gsap.registerPlugin(ScrollTrigger);
+  // libraries arrived late: the hero is already on screen, so leave it alone
+  if(!hero)$$('.hero [data-rv]').forEach(function(e){e.removeAttribute('data-rv')});
+  else root.classList.add('anim-h');
+  root.classList.add('anim');
+  if(hero){var tl=gsap.timeline({defaults:{ease:'expo.out'}});
+  tl.to('h1 .ln>span',{y:0,duration:1,stagger:.06},0)
+    .fromTo('#heroImg',{scale:1.15},{scale:1,duration:2,ease:'power3.out'},0)
+    .to('.hero [data-rv]',{opacity:1,y:0,duration:.8,stagger:.05},.1)
+    .fromTo('#quote',{opacity:0},{opacity:1,duration:.4,ease:'power2.out',clearProps:'opacity'},0);}
+  gsap.to('#heroImg',{yPercent:-8,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  // paper sheets land on the bench as they scroll in
+  $$('.sheet').forEach(function(s,i){
+    gsap.fromTo(s,{y:140,rotate:i%2?1.6:-1.6},{y:0,rotate:0,ease:'none',scrollTrigger:{trigger:s,start:'top bottom',end:'top 30%',scrub:true}});
+  });
+  // the car draws itself, then the hotspots pop in
+  var paths=$$('#carSvg .dr');
+  paths.forEach(function(p){var L=p.getTotalLength?p.getTotalLength():800;p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+  var ctl=gsap.timeline({scrollTrigger:{trigger:'#car',start:'top 75%'}});
+  ctl.to(paths,{strokeDashoffset:0,duration:1.8,stagger:.03,ease:'power2.inOut'})
+     .from('.hs',{scale:0,duration:.45,stagger:.04,ease:'back.out(2.2)',clearProps:'transform'},.1)
+     .from('.whl',{rotate:-180,transformOrigin:'center center',duration:1.6,ease:'power3.out'},0);
+  $$('.steps li').forEach(function(li){ScrollTrigger.create({trigger:li,start:'top 70%',onEnter:function(){li.classList.add('on')},onLeaveBack:function(){li.classList.remove('on')}})});
+  $$('main [data-rv]').forEach(function(el){if(el.closest('.hero'))return;gsap.to(el,{opacity:1,y:0,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 88%'}})});
+  $$('section:not(.hero) h2').forEach(function(h){if(h.closest('.sheet'))return;gsap.from(h,{yPercent:30,opacity:0,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:h,start:'top 90%'}})});
+  $$('.bi').forEach(function(b,i){gsap.from(b,{opacity:0,x:-12,duration:.6,delay:(i%4)*.05,ease:'power3.out',scrollTrigger:{trigger:b,start:'top 92%'}})});
+  var tline=$('#tline'); if(tline){var L=tline.getTotalLength();gsap.fromTo(tline,{strokeDasharray:L,strokeDashoffset:L},{strokeDashoffset:0,duration:2,ease:'power2.inOut',scrollTrigger:{trigger:'#chart',start:'top 75%'}})}
+  gsap.from('.mt circle',{scale:0,transformOrigin:'center',duration:.5,stagger:.08,ease:'back.out(2)',scrollTrigger:{trigger:'#chart',start:'top 70%'}});
+  // photos open like a shutter, with a slow settle
+  var CL={up:'inset(100% 0% 0% 0%)',left:'inset(0% 100% 0% 0%)',right:'inset(0% 0% 0% 100%)'};
+  $$('.prv, .job .cph').forEach(function(el){var st={trigger:el,start:'top 86%'};gsap.fromTo(el,{clipPath:CL[el.dataset.dir||'up']},{clipPath:'inset(0% 0% 0% 0%)',duration:1.7,ease:'expo.inOut',scrollTrigger:st});var im=el.querySelector('img');if(im)gsap.fromTo(im,{scale:1.06},{scale:1,duration:2.6,ease:'power2.out',scrollTrigger:st})});
+  // amber winter band wipes open from a centred panel
+  gsap.fromTo('#winter',{clipPath:'inset(7% 5% 7% 5% round 6px)'},{clipPath:'inset(0% 0% 0% 0% round 0px)',ease:'none',scrollTrigger:{trigger:'#winter',start:'top bottom',end:'top 30%',scrub:true}});
+  gsap.from('#mapc .jd',{scale:0,duration:.4,stagger:.02,ease:'back.out(2)',clearProps:'transform',scrollTrigger:{trigger:'#mapc',start:'top 72%'}});
+  // jobs and slips drift at different speeds
+  $$('.job,.slip').forEach(function(j,i){gsap.to(j,{yPercent:-(4+(i%3)*4),ease:'none',scrollTrigger:{trigger:j,start:'top bottom',end:'bottom top',scrub:true}})});
+}
+function libs(){
+  return Promise.all(['https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js','https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js','https://unpkg.com/lenis@1.1.13/dist/lenis.min.js'].map(function(u){
+    return new Promise(function(res){var e=document.createElement('script');e.src=u;e.async=false;e.onload=e.onerror=res;document.head.appendChild(e)})}));
+}
+// opened with a link straight to a section (…/#book): the fonts change the page height after the browser has jumped, so land again
+var moved=false; ['wheel','touchstart','pointerdown','keydown'].forEach(function(t){window.addEventListener(t,function(){moved=true},{passive:true,once:true})});
+function hashFix(){
+  var nav=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0], el=/^#[\w-]+$/.test(location.hash)&&$(location.hash);
+  if(!el||moved||location.hash==='#top'||(nav&&nav.type!=='navigate'))return;
+  requestAnimationFrame(function(){var y=el.getBoundingClientRect().top+window.scrollY; if(lenis)lenis.scrollTo(y,{immediate:true});else window.scrollTo(0,y)});
+}
+function ready(){
+  var sq=$$('#preSq i'), cols=['var(--red)','var(--red)','var(--amb)','var(--amb)','var(--amb)','var(--grn)','var(--grn)'], out=false, loaded=false;
+  sq.forEach(function(s,i){setTimeout(function(){s.style.background=cols[i]},RM?0:35*i)});
+  function motion(hero){HAS_G=!!(window.gsap&&window.ScrollTrigger);smooth();intro(hero)}
+  var L=libs().then(function(){loaded=true;if(out)motion(false)});
+  var fonts=document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve();
+  // leave as soon as we can, and never later than 300ms, whatever is still downloading
+  Promise.race([Promise.all([fonts,L,new Promise(function(r){setTimeout(r,RM?0:200)})]),new Promise(function(r){setTimeout(r,300)})]).then(function(){
+    out=true; $('#pre').classList.add('out'); setTimeout(function(){$('#pre').style.display='none'},RM?0:550);
+    if(loaded)motion(true);
+    requestAnimationFrame(loop);
+  });
+  if(document.fonts&&document.fonts.ready)window.addEventListener('load',function(){document.fonts.ready.then(function(){if(HAS_G)ScrollTrigger.refresh();hashFix()})});
+}
+var lastW=innerWidth;
+window.addEventListener('resize',function(){if(innerWidth===lastW)return;lastW=innerWidth;if(HAS_G)ScrollTrigger.refresh()});
+ready();
+})();
+</script>
+</body>
+</html>

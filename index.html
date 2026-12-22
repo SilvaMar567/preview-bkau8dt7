@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Websites for Ottawa Trades That Sell Big Jobs | Ottawa Web SEO</title>
-<meta name="description" content="Websites for Ottawa trades and service businesses that sell $2,500+ jobs. Built to turn the traffic you already get into booked jobs. Live in about a week. Don't love it? Don't pay.">
+<title>Website Design for Ottawa Businesses | Ottawa Web SEO</title>
+<meta name="description" content="We design, build and look after websites for Ottawa businesses. $1,500 to build, $300 a month to look after it. Live in about a week.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Your work is high-end. Your website should be too. | Ottawa Web SEO">
-<meta property="og:description" content="Websites for Ottawa trades that sell $2,500+ jobs. Live in about a week. Don't love it? Don't pay.">
+<meta property="og:description" content="We design, build and look after websites for Ottawa businesses. $1,500 to build, $300 a month to look after it. Live in about a week.">
 <meta property="og:url" content="https://silvamar567.github.io/preview-bkau8dt7/">
 <meta property="og:image" content="https://silvamar567.github.io/preview-bkau8dt7/assets/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -88,6 +88,9 @@ html.locked{overflow:hidden}
 .link:hover::after,.link:focus-visible::after{transform:scaleX(1);transform-origin:left}
 
 /* ---------- header ---------- */
+.links a{display:block;padding:12px 0;opacity:.8;transition:opacity .3s,color .3s}
+.links a:hover,.links a:focus-visible{opacity:1;color:var(--brass)}
+.hdr.on-light .links a:is(:hover,:focus-visible){color:#8A6A2E}
 .hdr{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:var(--s3);height:72px;padding:0 var(--pad);transition:background .5s var(--ease),border-color .5s,color .4s;border-bottom:1px solid transparent}
 .hdr.solid,.hdr.menu-open{background:rgba(13,12,11,.94);border-color:var(--line)}
 .hdr.on-light:not(.menu-open){color:var(--night);background:rgba(237,230,218,.94);border-color:rgba(13,12,11,.12)}
@@ -95,11 +98,7 @@ html.locked{overflow:hidden}
 .logo{display:flex;align-items:center;gap:12px;font-family:'Instrument Serif',serif;font-size:22px;letter-spacing:-.01em;white-space:nowrap}
 .logo svg{width:30px;height:30px;flex:none}
 .logo text{transition:fill .4s}
-.trades{display:flex;gap:clamp(18px,2.4vw,36px);align-items:center;list-style:none}
-.grp{display:flex;align-items:center;gap:8px;padding:10px 0;opacity:.8;transition:opacity .3s}
-.grp:hover,.grp[aria-expanded="true"]{opacity:1}
-.grp i{width:6px;height:6px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .4s var(--spring)}
-.grp[aria-expanded="true"] i{transform:rotate(225deg) translateY(-1px)}
+.links{display:flex;gap:clamp(18px,2.4vw,36px);align-items:center;list-style:none}
 .hdr-r{display:flex;align-items:center;gap:var(--s3)}
 .menu-btn{display:flex;align-items:center;gap:10px;padding:10px 0}
 .menu-btn .bars{width:22px;height:9px;position:relative}
@@ -108,22 +107,8 @@ html.locked{overflow:hidden}
 .menu-btn:hover .bars::after{left:0}
 .hdr .btn{padding:.7em 1.2em;font-size:14px}
 .hdr.on-light:not(.menu-open) .btn:not(:hover){color:var(--night)}
-.t-only{display:none}
 
-/* both menus open through a registered number, not by animating clip-path itself: otherwise the browser ignores clicks on links you can already see until the opening has finished */
-@property --mr{syntax:"<percentage>";inherits:false;initial-value:100%}
-.mega{--mr:100%;position:fixed;left:0;right:0;top:72px;z-index:49;background:var(--night);border-bottom:1px solid var(--line);clip-path:inset(0 0 var(--mr) 0);transition:--mr .7s var(--ease-io),visibility 0s .7s;visibility:hidden;pointer-events:none;max-height:calc(100vh - 72px);overflow:auto;overscroll-behavior:contain;color:var(--plaster)}
-@media (min-width:861px){.mega.all ul{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s3)}.mega.all li a{font-size:24px}}
-.mega.open{--mr:0%;visibility:visible;pointer-events:auto;transition:--mr .7s var(--ease-io)}
-.mega-in{display:grid;grid-template-columns:1fr 1.15fr;gap:var(--s5);padding:var(--s5) var(--pad);max-width:1440px;margin:0 auto}
-.mega h3{margin-bottom:var(--s3);color:var(--smoke)}
-.mega ul{list-style:none;border-top:1px solid var(--line)}
-.mega li a{display:flex;justify-content:space-between;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line);font-family:'Instrument Serif';font-size:clamp(26px,2.5vw,38px);line-height:1.1;transition:color .3s,padding .5s var(--ease)}
-.mega li a .mono{color:var(--smoke)}
-.mega li a:hover,.mega li a:focus-visible{color:var(--brass);padding-left:12px}
-.mega-prev{position:relative;aspect-ratio:16/10;overflow:hidden;border:1px solid var(--line)}
-.mega-prev .cap{position:absolute;left:16px;bottom:14px;z-index:3}
-
+/* the menu opens through a registered number, not by animating clip-path itself: otherwise the browser ignores clicks on links you can already see until the opening has finished */
 @property --cr{syntax:"<percentage>";inherits:false;initial-value:0%}
 .curtain{position:fixed;inset:0;z-index:60;background:var(--night-3);--cr:0%;clip-path:circle(var(--cr) at calc(100% - 60px) 36px);transition:--cr .6s var(--ease-io),visibility 0s .6s;visibility:hidden;pointer-events:none;overflow:auto;overscroll-behavior:contain;color:var(--plaster)}
 .curtain.open{--cr:150%;visibility:visible;pointer-events:auto;transition:--cr .6s var(--ease-io)}
@@ -143,33 +128,26 @@ html.locked{overflow:hidden}
 .close-btn .x::before,.close-btn .x::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:currentColor;transform:rotate(45deg)}
 .close-btn .x::after{transform:rotate(-45deg)}
 
-/* ---------- scenes (drawn stand-ins until the Muse photos arrive) ---------- */
+/* ---------- hero drawing ---------- */
 .scene{position:absolute;inset:0;overflow:hidden;background:#0D0C0B}
-.scene .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 50%;z-index:1}
-.scene .art{position:absolute;inset:0}
 .scene .grain{position:absolute;inset:-50%;z-index:2;opacity:.08;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.sc-kitchens .art{background:radial-gradient(40% 30% at 66% 62%,rgba(201,162,91,.16),transparent 70%),linear-gradient(#0E0D0B,#0B0A09)}
-.sc-kitchens .art i{position:absolute;top:0;width:1px;background:rgba(237,230,218,.16)}
-.sc-kitchens .art i::after{content:"";position:absolute;left:50%;bottom:-.9em;width:3.4em;height:1.8em;transform:translateX(-50%);border-radius:50% 50% 45% 45%/70% 70% 30% 30%;background:radial-gradient(60% 60% at 50% 80%,#FFE3B0,#C9A25B 45%,#3a2e1c)}
-.sc-kitchens .art i::before{content:"";position:absolute;left:50%;top:100%;width:21em;height:26em;transform:translate(-50%,-18%);background:radial-gradient(closest-side,rgba(255,214,150,.17),rgba(255,214,150,.05) 55%,transparent)}
-.sc-kitchens .art b{position:absolute;left:44%;right:6%;bottom:22%;height:12%;background:linear-gradient(#26211B,#100E0C);border-top:1px solid rgba(201,162,91,.5);box-shadow:0 -60px 120px rgba(201,162,91,.09)}
-.sc-roofing .art{background:linear-gradient(180deg,#1A1714 0%,#2A2018 46%,#3B2816 58%,#0D0C0B 59%)}
-.sc-roofing .art::before{content:"";position:absolute;left:30%;right:-10%;top:34%;bottom:0;background:repeating-linear-gradient(90deg,#141210 0 22px,#1C1916 22px 24px);clip-path:polygon(0 100%,50% 0,100% 100%)}
-.sc-landscaping .art{background:radial-gradient(30% 50% at 66% 40%,rgba(201,162,91,.22),transparent 70%),linear-gradient(#0F1416,#0C0D0C 60%,#0B0A09)}
-.sc-landscaping .art::before{content:"";position:absolute;left:52%;top:8%;width:30%;height:58%;border-radius:50% 50% 46% 46%;background:radial-gradient(closest-side,rgba(180,150,90,.35),rgba(60,52,36,.5) 60%,transparent);filter:blur(6px)}
-.sc-landscaping .art::after{content:"";position:absolute;left:30%;right:4%;bottom:16%;height:6px;background:radial-gradient(circle,rgba(255,214,150,.9) 0 2px,transparent 3px) 0 0/80px 6px repeat-x;filter:drop-shadow(0 0 10px rgba(255,200,130,.6))}
-.sc-pools .art{background:linear-gradient(#0C0C0B 0 52%,#0B0A09 52%)}
-.sc-pools .art::before{content:"";position:absolute;left:24%;right:-4%;top:56%;height:26%;background:linear-gradient(#5E7A6E,#2F4640 60%,#1A2522);transform:perspective(600px) rotateX(58deg);transform-origin:top;box-shadow:0 0 120px rgba(120,170,150,.25)}
-.sc-pools .art::after{content:"";position:absolute;left:44%;width:26%;top:30%;height:24%;background:#090908;border-top:1px solid rgba(201,162,91,.35)}
-.sc-hvac .art{background:radial-gradient(30% 60% at 66% 30%,rgba(255,214,150,.14),transparent 70%),#0C0B0A}
-.sc-hvac .art::before{content:"";position:absolute;left:40%;width:34%;top:0;bottom:0;background:repeating-linear-gradient(90deg,transparent 0 26px,#8A5A34 26px 30px,#C98B58 30px 31px,transparent 31px 54px);opacity:.7}
-.sc-hvac .art::after{content:"";position:absolute;left:50%;width:30%;top:34%;height:40%;background:linear-gradient(90deg,#1D1B19,#2A2723 50%,#1A1816);border:1px solid rgba(237,230,218,.08)}
-.sc-detailing .art{background:#0A0A0A}
-.sc-detailing .art::before{content:"";position:absolute;left:18%;right:2%;top:44%;height:30%;background:#060606;border-radius:46% 54% 12% 12%/100% 100% 10% 10%;box-shadow:inset 0 2px 0 rgba(255,214,150,.55),0 30px 60px rgba(0,0,0,.6)}
-.sc-detailing .art::after{content:"";position:absolute;left:26%;right:8%;top:49%;height:3px;background:linear-gradient(90deg,transparent,rgba(237,230,218,.75) 30%,rgba(237,230,218,.85) 70%,transparent);border-radius:3px}
-.sc-paving .art{background:radial-gradient(40% 30% at 70% 38%,rgba(255,214,150,.18),transparent 70%),linear-gradient(#0D0C0B 0 50%,#121110 50%)}
-.sc-paving .art::before{content:"";position:absolute;left:10%;right:-10%;top:52%;bottom:0;background:repeating-linear-gradient(90deg,rgba(237,230,218,.05) 0 1px,transparent 1px 40px),repeating-linear-gradient(0deg,rgba(237,230,218,.05) 0 1px,transparent 1px 20px);transform:perspective(500px) rotateX(55deg);transform-origin:top}
-.sc-generic .art{background:radial-gradient(40% 40% at 66% 50%,rgba(201,162,91,.16),transparent 70%),#0C0B0A}
+
+.xp{position:absolute;left:31%;top:9%;height:min(92%,64vw);width:auto;aspect-ratio:1300/1140;overflow:visible}
+.xp{shape-rendering:geometricPrecision}
+.xp .ln{fill:none;stroke:#C9A25B;stroke-width:1.5;stroke-linejoin:round;stroke-opacity:.75;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.9s var(--ease-io) var(--k,0s)}
+.xp .th{stroke-width:.9;stroke-opacity:.4}
+.xp .hi{stroke:#EDE6DA;stroke-opacity:.5}
+.xp .cn{fill:none;stroke:#C9A25B;stroke-width:1;stroke-dasharray:2 7;opacity:0;transition:opacity 1s 2.9s}
+.xp .fl{opacity:0;transition:opacity .9s}
+.xp .l2 .fl{transition-delay:.5s}.xp .l3 .fl{transition-delay:1.2s}.xp .pg .fl{transition-delay:1.7s}
+.xp .ly{transition:transform 1.5s var(--ease-io) 1.5s}
+.xp.go .ln{stroke-dashoffset:0}
+.xp.go .fl{opacity:1}
+.xp.go .cn{opacity:.55}
+.xp.go .l2{transform:translateY(-190px)}
+.xp.go .l3{transform:translateY(-380px)}
+.xp .ly,.xp .cn{translate:calc(var(--mx,0)*var(--f,0px)) calc(var(--my,0)*var(--f,0px))}
+.xp .l1{--f:-6px}.xp .l2{--f:10px}.xp .l3{--f:26px}
 
 /* ---------- the walk: stage, world, legs ---------- */
 .stage{position:fixed;inset:0;overflow:hidden;overflow:clip}
@@ -218,8 +196,7 @@ html.flow .row{padding:0!important}
 .badge.real{border-color:var(--brass);color:var(--brass)}
 
 /* ---------- A1 hero ---------- */
-.hero .scene .art{font-size:16px}
-.hero-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(13,12,11,.94) 0%,rgba(13,12,11,.62) 40%,rgba(13,12,11,.1) 72%),linear-gradient(0deg,rgba(13,12,11,.85) 0%,transparent 28%)}
+.hero-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(13,12,11,.96) 0%,rgba(13,12,11,.78) 34%,rgba(13,12,11,0) 62%),linear-gradient(0deg,rgba(13,12,11,.8) 0%,transparent 22%)}
 .hero .pin{padding-top:clamp(84px,11vh,112px);padding-bottom:clamp(56px,8vh,88px)}
 .hero-ui{position:relative;z-index:2;height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(32px,4vw,72px);align-items:center}
 .tag{color:var(--smoke);display:flex;gap:14px;align-items:center}
@@ -229,24 +206,13 @@ html.flow .row{padding:0!important}
 .hero-meta{display:flex;gap:var(--s3);align-items:center;margin-top:clamp(20px,4vh,40px);color:var(--smoke)}
 .hero-meta b{color:var(--plaster);font-weight:500}
 .hero-mcta{display:none;margin-top:var(--s3)}
-.hero .fit-wrap{width:100%;max-width:700px;justify-self:end}
-.hero .fit{padding:clamp(22px,3.4vh,34px) clamp(22px,2.6vw,40px) clamp(18px,2.6vh,26px);background:rgba(13,12,11,.86);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.hero .fit h2{font-size:clamp(32px,5vh,50px)}
-.hero .fit .lede{font-size:15px}
-.hero .fit .q{font-size:19px}
-.hero .fit .chips.cols .chip{padding:14px 18px;font-size:15px}
-.hero .steps{min-height:clamp(220px,33vh,300px)}
-.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.chip.tile{position:relative;height:clamp(44px,calc(11vh - 14px),96px);border-radius:10px;padding:6px 10px;display:flex;align-items:center;justify-content:center;text-align:center;text-shadow:0 1px 10px rgba(0,0,0,.75);font-size:15px;line-height:1.15;font-weight:500;color:var(--plaster);overflow:hidden;isolation:isolate}
-.chip.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 50%;z-index:-2;opacity:.9;transition:opacity .4s,transform .9s var(--ease)}
-.chip.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(13,12,11,.5);transition:background .4s}
-.chip.tile:hover img{opacity:1;transform:scale(1.07)}
-.chip.tile:hover::after{background:rgba(13,12,11,.36)}
-.chip.tile[aria-pressed="true"]{background:transparent;color:var(--plaster);border-color:var(--brass);box-shadow:inset 0 0 0 1px var(--brass)}
-.chip.tile[aria-pressed="true"] img{opacity:1}
-.chip.tile[aria-pressed="true"]::before{content:"";position:absolute;right:9px;top:9px;width:8px;height:8px;border-radius:50%;background:var(--brass);box-shadow:0 0 0 4px rgba(201,162,91,.25)}
-.chip.tile.other{grid-column:1/-1;height:auto;min-height:44px;padding:9px 12px;color:var(--smoke);text-shadow:none}
-.chip.tile.other::after{display:none}
+.hero .fit-wrap{width:100%;max-width:clamp(440px,42vw,760px);justify-self:end}
+.hero .fit{padding:clamp(24px,4vh,44px) clamp(24px,3vw,52px) clamp(18px,3vh,32px);background:rgba(13,12,11,.93);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.hero .fit h2{font-size:clamp(36px,6.4vh,68px)}
+.hero .fit .lede{font-size:16px}
+.hero .fit .q{font-size:clamp(19px,2.5vh,23px)}
+.hero .fit .chips.cols .chip{padding:clamp(11px,1.9vh,19px) 20px;font-size:clamp(15px,1.15vw,17px)}
+.hero .steps{min-height:clamp(236px,37vh,360px)}
 
 /* fit form */
 .fit{position:relative;background:rgba(13,12,11,.9);border:1px solid var(--line-2);padding:clamp(20px,3vh,28px) 28px clamp(18px,2.6vh,24px);box-shadow:0 40px 90px -30px rgba(0,0,0,.8)}
@@ -270,7 +236,43 @@ legend + *{clear:both}
 .chip:active{filter:brightness(.8)}
 .chip[aria-pressed="true"]{background:var(--brass);border-color:var(--brass);color:var(--night)}
 .chips.cols{display:grid;grid-template-columns:1fr 1fr}
-.chips.cols .chip{border-radius:10px;padding:12px 14px;text-align:left}
+.chips.cols .chip{border-radius:10px;padding:12px 14px;line-height:1.25;text-align:left}
+.q small{display:block;font:400 13px/1.4 Inter,sans-serif;color:var(--smoke);margin-top:4px}
+.many .chip{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.many .chip::after{content:"";flex:none;width:9px;height:9px;border:1px solid currentColor;border-radius:2px;opacity:.45;transition:transform .4s var(--spring),background .3s,opacity .3s}
+.many .chip[aria-pressed="true"]::after{background:currentColor;opacity:1;transform:rotate(45deg)}
+/* roomier in the big form */
+.hero .sl{margin-bottom:clamp(12px,2.6vh,30px)}
+.hero .pgs{margin-bottom:clamp(16px,3vh,32px)}
+.hero .two-f{gap:clamp(10px,2.6vh,30px) 32px;padding-top:6px}
+/* the pages you ask for, drawn as you slide */
+.pgs{--n:10;display:grid;grid-template-columns:repeat(10,1fr);gap:clamp(5px,.6vw,9px);margin-bottom:clamp(12px,2.2vh,24px)}
+.pgs span{position:relative;aspect-ratio:3/4;border:1px dashed var(--line-2);cursor:pointer}
+.pgs b{position:absolute;inset:-1px;background:var(--plaster);transform:translateY(10px) scale(.6);opacity:0;transition:transform .5s var(--spring),opacity .25s}
+.pgs span.on b{transform:none;opacity:1}
+.pgs span:first-child b{background:var(--brass)}
+.pgs b::before{content:"";position:absolute;left:14%;right:14%;top:12%;height:32%;background:rgba(13,12,11,.22)}
+.pgs span:nth-child(3n+2) b::before{height:18%;right:38%}
+.pgs span:nth-child(4n+3) b::before{top:auto;bottom:12%}
+.pgs b::after{content:"";position:absolute;left:14%;right:34%;top:56%;height:7%;background:rgba(13,12,11,.6);box-shadow:0 .5em 0 rgba(13,12,11,.28);font-size:clamp(9px,1vw,14px)}
+.pgs span:nth-child(4n+3) b::after{top:16%}
+.sl{display:block;position:relative;margin-bottom:clamp(8px,1.6vh,18px)}
+.sl-t{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.sl-t .mono{color:var(--smoke)}
+.sl output{font-family:'Instrument Serif',serif;font-size:clamp(21px,2.9vh,28px);line-height:1.15}
+.sl input{--p:50%;-webkit-appearance:none;appearance:none;display:block;width:100%;height:36px;background:transparent;cursor:grab;touch-action:pan-y;position:relative;z-index:1}
+.sl input:active{cursor:grabbing}
+.sl input::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:linear-gradient(90deg,var(--brass) var(--p),var(--line-2) var(--p))}
+.sl input::-moz-range-track{height:3px;border-radius:2px;background:linear-gradient(90deg,var(--brass) var(--p),var(--line-2) var(--p))}
+.sl input::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-10.5px;border-radius:50%;background:var(--brass);border:5px solid var(--night-3);box-shadow:0 0 0 1px var(--brass);transition:box-shadow .3s}
+.sl input::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--brass);border:5px solid var(--night-3);box-shadow:0 0 0 1px var(--brass)}
+.sl input:hover::-webkit-slider-thumb,.sl input:active::-webkit-slider-thumb{box-shadow:0 0 0 1px var(--brass),0 0 0 9px rgba(201,162,91,.16)}
+.sl input:focus-visible{outline:none}
+.sl input:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 1px var(--brass),0 0 0 4px var(--plaster)}
+.sl input:focus-visible::-moz-range-thumb{box-shadow:0 0 0 1px var(--brass),0 0 0 4px var(--plaster)}
+.sl-k{position:absolute;left:12px;right:12px;bottom:4px;display:flex;justify-content:space-between;pointer-events:none}
+.sl-k i{width:1px;height:6px;background:var(--line-2)}
+.two-f{display:grid;grid-template-columns:1fr 1fr;gap:clamp(6px,1.6vh,18px) 28px}
 .fld{display:block;margin-bottom:12px}
 .fld span{display:block;color:var(--smoke);margin-bottom:6px}
 .fld input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line-2);padding:9px 0;font-size:16px;color:var(--plaster);border-radius:0;transition:border-color .3s}
@@ -282,8 +284,8 @@ legend + *{clear:both}
 .fit .btn{padding:.8em 1.3em;font-size:14px}
 .fit .btn[aria-disabled="true"]{opacity:.45}
 .fit-foot{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);color:var(--smoke);font-size:12.5px;display:flex;gap:8px;align-items:center}
-.notfit p,.done p{color:rgba(237,230,218,.8);font-size:15px;margin-bottom:12px}
-.done h3,.notfit h3{font-family:'Instrument Serif';font-weight:400;font-size:28px;line-height:1.05;margin-bottom:12px;overflow-wrap:anywhere}
+.done p{color:rgba(237,230,218,.8);font-size:15px;margin-bottom:12px}
+.done h3{font-family:'Instrument Serif';font-weight:400;font-size:28px;line-height:1.05;margin-bottom:12px;overflow-wrap:anywhere}
 .done ol{list-style:none;border-top:1px solid var(--line);margin:12px 0}
 .done li{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;color:rgba(237,230,218,.86)}
 .done li .mono{color:var(--brass);padding-top:3px}
@@ -299,12 +301,11 @@ legend + *{clear:both}
 .scrim{position:fixed;inset:0;z-index:79;background:rgba(5,5,4,.6);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .6s,visibility 0s .6s} /* no clicks while it fades out, or it swallows the next press */
 .scrim.on{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .6s}
 
-/* ---------- A2 the websites we'd build (12 concept heroes) ---------- */
+/* ---------- A2 design concepts ---------- */
 .pnl.auto{width:auto}
 .pnl.auto .pin{position:relative;inset:auto;height:100%;display:flex;gap:clamp(48px,5vw,96px);align-items:center}
 .reel-copy{flex:none;width:min(32vw,440px)}
 .reel-copy .h2{max-width:9ch}
-.reel-copy .legend{margin-top:var(--s4);display:flex;gap:14px;align-items:center;color:var(--smoke)}
 .msites{--mh:calc((var(--H) - 26vh - 92px) / 2);display:flex;flex-direction:column;justify-content:center;gap:clamp(20px,3vh,34px);height:100%}
 .mrow{display:flex;gap:clamp(28px,3vw,56px)}
 .mrow.r2{padding-left:calc(var(--mh) * .95)}
@@ -343,51 +344,18 @@ legend + *{clear:both}
 .ms .lab .go{opacity:0;transform:translateX(-6px);transition:opacity .4s,transform .5s var(--spring);color:var(--brass)}
 .ms:hover .lab .go,.ms:focus-visible .lab .go{opacity:1;transform:none}
 
-/* ---------- A2 video ---------- */
-.vsl-wrap{display:grid;grid-template-columns:.62fr 1.38fr;gap:var(--s5);align-items:center}
-.vsl{position:relative;aspect-ratio:16/9;width:min(100%,calc((var(--H) - 210px)*1.7778));margin-left:auto;background:radial-gradient(60% 70% at 50% 45%,#1D1915,var(--night-3) 78%) center/cover;border:1px solid var(--line-2);overflow:hidden}
-.vsl video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
-.vsl-play{position:absolute;inset:0;width:100%;display:grid;place-items:center}
-.vsl-play i{width:clamp(72px,8vw,112px);aspect-ratio:1;border-radius:50%;border:1px solid var(--brass);display:grid;place-items:center;transition:background .45s var(--ease),transform .6s var(--spring)}
-.vsl-play i::after{content:"";width:24%;aspect-ratio:.86;margin-left:7%;background:var(--brass);clip-path:polygon(0 0,100% 50%,0 100%);transition:background .3s}
-.vsl-play:not(:disabled):hover i,.vsl-play:focus-visible i{background:var(--brass);transform:scale(1.06)}
-.vsl-play:not(:disabled):hover i::after,.vsl-play:focus-visible i::after{background:var(--night)}
-.vsl-play:disabled{cursor:default}
-.vsl-note{position:absolute;left:0;right:0;bottom:clamp(16px,3vw,32px);text-align:center;color:var(--smoke)}
-
-/* ---------- A3 problem ---------- */
-.prob{display:grid;grid-template-columns:.85fr 1fr;gap:var(--s5);align-items:center}
-.paths{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.6vw,44px)}
-.path{border-top:1px solid var(--line-2);padding-top:var(--s2)}
-.path h3{font-family:'Instrument Serif';font-weight:400;font-size:clamp(26px,min(2.3vw,4.4vh),38px);line-height:1.05;letter-spacing:-.01em;min-height:2.1em}
-.path ol{list-style:none;margin-top:clamp(14px,2.4vh,26px)}
-.path li{position:relative;padding:0 0 clamp(18px,3.2vh,34px) 30px;font-size:16px;line-height:1.4;color:var(--smoke);opacity:0;transform:translateY(10px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--i)*.28s + .2s)}
-.paths.in .path li{opacity:1;transform:none}
-.path li::before{content:"";position:absolute;left:0;top:6px;width:11px;height:11px;border-radius:50%;border:1px solid var(--smoke);background:var(--night)}
-.path li:not(:last-child)::after{content:"";position:absolute;left:5px;top:22px;bottom:0;width:1px;background:var(--line-2)}
-.path li:last-child{padding-bottom:0;font-size:18px;color:var(--plaster)}
-.path.win{border-top-color:var(--brass)}
-.path.win li{color:rgba(237,230,218,.86)}
-.path.win li::before{border-color:var(--brass)}
-.path.win li:not(:last-child)::after{background:rgba(201,162,91,.5)}
-.path.win li:last-child{color:var(--brass)}
-.path.win li:last-child::before{background:var(--brass);box-shadow:0 0 0 5px rgba(201,162,91,.18)}
-.prob-cap{margin-top:clamp(20px,3.4vh,36px);color:var(--smoke);max-width:46ch}
-.leak-alt{margin-top:clamp(16px,2.6vh,28px);max-width:52ch;font-size:15px;line-height:1.55;color:var(--smoke)}
-.leak-alt b{color:var(--plaster);font-weight:500}
 .keep{margin-top:clamp(20px,3.5vh,40px);padding-top:16px;border-top:1px solid var(--line);font-size:14px;line-height:1.55;color:var(--smoke);max-width:36ch}
 .keep .mono{display:block;color:var(--brass);margin-bottom:8px}
 .keep b{color:var(--plaster);font-weight:500}
-.hdr-link{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.8;transition:opacity .3s}
-.hdr-link:hover,.hdr-link:focus-visible{opacity:1;color:var(--brass)}
-.hdr.on-light:not(.menu-open) .hdr-link:is(:hover,:focus-visible){color:#8A6A2E}
-.leaks{list-style:none;margin-top:clamp(24px,4vh,48px);border-top:1px solid var(--line)}
-.leaks li{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:clamp(12px,2vh,18px) 0;border-bottom:1px solid var(--line)}
-.leaks .mono{color:var(--brass);padding-top:5px}
-.leaks b{display:block;font-family:'Instrument Serif';font-weight:400;font-size:clamp(22px,2vw,30px);line-height:1.1}
-.leaks span{color:var(--smoke);font-size:15px}
+
+.any{margin-top:var(--s3);padding-top:var(--s2);border-top:1px solid var(--line);max-width:40ch;color:var(--smoke);font-size:15px;line-height:1.55}
+.any b{color:var(--plaster);font-weight:500}
 
 /* ---------- A4 how ---------- */
+html.zz #how{width:calc(var(--W)*1.45 + var(--H)*.38)}
+html.zz #how .pin{padding-right:calc(var(--pad) + var(--H)*.38)}
+html.zz #pricing{width:calc(var(--W) + var(--H)*.38)}
+html.zz #pricing .pin{padding-right:calc(var(--pad) + var(--H)*.38)}
 .how-pin{display:grid;grid-template-columns:24% 1fr;gap:var(--s5);align-items:center}
 .tl{position:relative;display:grid;grid-template-columns:repeat(4,1fr);list-style:none;--p:0}
 .tl::before,.tl::after{content:"";position:absolute;left:0;right:0;top:15px;height:1px;background:var(--line-2)}
@@ -405,42 +373,18 @@ legend + *{clear:both}
 
 /* ---------- B built in ---------- */
 .legB{padding:clamp(120px,18vh,180px) var(--pad) clamp(140px,20vh,200px)}
+@media (max-width:1300px){html.zz .legB .feat{padding-right:36px}} /* clear of the scroll line */
 .built-head{display:grid;grid-template-columns:1fr 1fr;gap:var(--s5);align-items:end}
 .built{display:grid;grid-template-columns:1.05fr 1fr;gap:var(--s5);align-items:start;margin-top:var(--s5)}
-.est{position:relative;border:1px solid var(--line-2);background:var(--night-2);padding:clamp(22px,3vw,40px)}
-.est-top{display:flex;justify-content:space-between;color:var(--smoke);margin-bottom:var(--s3);gap:12px;flex-wrap:wrap}
-.est-top .demo{color:var(--brass)}
-.est-trades{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:var(--s3);padding-bottom:var(--s3);border-bottom:1px solid var(--line)}
-.est-trades .chip{font-size:13px;padding:6px 12px}
-.est h3{font-family:'Instrument Serif';font-weight:400;font-size:clamp(28px,2.6vw,40px);line-height:1.05;margin-bottom:var(--s2)}
-.est .row2{padding:14px 0;border-top:1px solid var(--line)}
-.est .row2 > .mono{display:flex;justify-content:space-between;color:var(--smoke);margin-bottom:12px}
-.est .row2 > .mono b{color:var(--plaster);font-weight:500}
-input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:22px;background:transparent;cursor:pointer}
-input[type=range]::-webkit-slider-runnable-track{height:1px;background:var(--line-2)}
-input[type=range]::-moz-range-track{height:1px;background:var(--line-2)}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--brass);margin-top:-9px;box-shadow:0 0 0 6px rgba(201,162,91,.15)}
-input[type=range]::-moz-range-thumb{width:18px;height:18px;border:0;border-radius:50%;background:var(--brass)}
-.est-out{position:relative;margin-top:var(--s2);padding-top:var(--s3);border-top:1px solid var(--line-2);display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s3);flex-wrap:wrap}
-.est-out .price{font-family:'Instrument Serif';font-size:clamp(40px,4.2vw,64px);line-height:1;letter-spacing:-.02em;white-space:nowrap}
-.est-out .price span{color:var(--smoke);margin:0 .15em}
-.est-note{margin-top:14px;color:var(--smoke);font-size:12.5px}
+.built .mk{width:100%;min-width:0;margin-top:0}
 .feat{list-style:none;border-top:1px solid var(--line)}
 .feat li{display:grid;grid-template-columns:48px 1fr;gap:var(--s2);padding:var(--s3) 0;border-bottom:1px solid var(--line)}
 .feat li .mono{color:var(--brass);padding-top:6px}
 .feat h3{font-family:'Instrument Serif';font-weight:400;font-size:clamp(24px,2vw,30px);line-height:1.1;margin-bottom:6px}
 .feat p{color:var(--smoke);font-size:15px}
-.toast{position:absolute;right:0;bottom:calc(100% + 10px);display:flex;gap:12px;align-items:center;background:#1A1714;border:1px solid var(--line-2);padding:12px 16px;box-shadow:0 20px 40px -10px rgba(0,0,0,.7);transform:translateY(12px);opacity:0;transition:opacity .4s var(--ease),transform .8s var(--spring);font-size:13.5px;max-width:330px;z-index:3;pointer-events:none}
-.toast.show{opacity:1;transform:none}
-.toast i{width:8px;height:8px;border-radius:50%;background:var(--brass);flex:none;box-shadow:0 0 0 4px rgba(201,162,91,.2)}
-.toast small{display:block;color:var(--smoke);font-size:12px}
 
 /* ---------- A5 what you get to see: the design taking shape, then the report ---------- */
 .keep + .keep{margin-top:var(--s2)}
-.see{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,34%);gap:clamp(40px,5vw,96px);align-items:center}
-html.zz #see{width:calc(var(--W) + var(--H)*.38)} /* room to stop before the page turns down */
-html.zz .see{padding-right:calc(var(--pad) + var(--H)*.38)}
-.see .h2{font-size:clamp(34px,min(4vw,7.4vh),70px);max-width:none}
 .mk{position:relative;width:min(100%,calc((var(--H) - 450px)*1.6));min-width:min(100%,440px);margin-top:var(--s3);border:1px solid var(--line-2);box-shadow:0 50px 100px -40px rgba(0,0,0,.9)}
 .mk .bar{height:28px;display:flex;align-items:center;gap:10px;padding:0 12px;border-bottom:1px solid var(--line);background:#141210;color:var(--smoke);font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.06em}
 .mk .bar i{width:7px;height:7px;border-radius:50%;background:var(--seam)}
@@ -459,19 +403,6 @@ html.zz .see{padding-right:calc(var(--pad) + var(--H)*.38)}
 .mk-tabs .mono{margin-right:8px;font-size:10px}
 .mk-tabs button:hover,.mk-tabs [aria-pressed="true"]{color:var(--plaster)}
 .mk-tabs [aria-pressed="true"]{border-color:var(--brass)}
-.rep{margin-top:var(--s3);background:var(--plaster);color:var(--night);padding:clamp(20px,3.2vh,34px) clamp(20px,2.2vw,34px);box-shadow:0 50px 100px -40px rgba(0,0,0,.9)}
-.rep-t{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s2)}
-.rep-t h3{font-family:'Instrument Serif';font-weight:400;font-size:clamp(28px,2.5vw,38px);line-height:1.05;letter-spacing:-.02em}
-.rep .mono{color:#7A5C24}
-.rep table{width:100%;border-collapse:collapse;margin-top:clamp(10px,2vh,20px)}
-.rep th,.rep td{padding:clamp(7px,1.3vh,12px) 0;border-bottom:1px solid rgba(13,12,11,.18);text-align:right;font-weight:400;font-size:15px;vertical-align:baseline}
-.rep thead th{font-size:inherit;padding-top:0}
-.rep tbody th{text-align:left}
-.rep td{width:21%;color:#5E574C}
-.rep td b{font-family:'Instrument Serif';font-weight:400;font-size:clamp(26px,2.3vw,36px);line-height:1;color:var(--night)}
-.rep-n{margin-top:clamp(12px,2.2vh,22px)}
-.rep-n p{margin-top:6px;font-size:15px;line-height:1.5}
-.rep-f{margin-top:clamp(10px,1.8vh,18px);font-size:13px;line-height:1.5;color:#5E574C}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 
 /* ---------- C work ---------- */
@@ -520,8 +451,8 @@ html.zz .see{padding-right:calc(var(--pad) + var(--H)*.38)}
 .kp{list-style:none;margin-top:var(--s4);border-top:1px solid var(--line)}
 .kp li{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:clamp(10px,1.8vh,16px) 0;border-bottom:1px solid var(--line);font-size:15px;color:rgba(237,230,218,.8)}
 .kp .mono{color:var(--brass);padding-top:4px}
-.kchart{--w:1}
-.kc-in{position:absolute;top:0;left:0;width:var(--W);height:100%;padding:clamp(96px,13vh,132px) var(--pad) clamp(84px,11vh,112px);display:flex;flex-direction:column}
+html.zz .kchart{width:calc(var(--W) + var(--H)*.38)} /* room to stop before the page turns down */
+.kc-in{position:absolute;top:0;right:0;width:var(--W);height:100%;padding:clamp(96px,13vh,132px) var(--pad) clamp(84px,11vh,112px);display:flex;flex-direction:column}
 .kc-top{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s4)}
 .kc-top .h2{max-width:13ch}
 .kc-count{text-align:right;flex:none}
@@ -534,7 +465,6 @@ html.zz .see{padding-right:calc(var(--pad) + var(--H)*.38)}
 .kc-grid line.b{stroke:var(--line-2)}
 .kc-line{fill:none;stroke:var(--brass);stroke-width:1.5;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .kc-area{fill:var(--brass);opacity:.09}
-.kc-note.low .kc-nt{width:min(17ch,calc(11.8vw - 42px))}
 .kc-y{position:absolute;left:0;transform:translateY(-130%);color:var(--smoke);font-size:10px}
 .kc-x{position:absolute;left:0;right:0;bottom:0;height:16px}
 .kc-x span{position:absolute;top:0;color:var(--smoke);font-size:10px}
@@ -543,13 +473,15 @@ html.zz .see{padding-right:calc(var(--pad) + var(--H)*.38)}
 .kc-note.on{opacity:1}
 .kc-nt{position:absolute;top:0;left:12px;width:17ch;transform:translateY(8px);transition:transform .6s var(--spring)}
 .kc-note.on .kc-nt{transform:none}
-@media (max-width:1240px){.kc-note:first-of-type .kc-nt{left:auto;right:12px;text-align:right}} /* the first and last notes ran into each other */
+.kc-note.end{border-left:0}
+.kc-note.end .kc-nt{left:auto;right:20px;text-align:right}
+@media (max-width:1200px){html.zz .kc-note .kc-nt{width:13ch}}
 .kc-nt .mono{display:block;color:var(--brass)}
 .kc-nt p{margin-top:6px;font-size:14px;line-height:1.4}
 .kc-in .fine a{color:var(--plaster)}
 
 
-/* ---------- D guarantee (light) ---------- */
+/* ---------- D ownership (light) ---------- */
 .legD{background:var(--plaster);color:var(--night);padding:clamp(110px,16vh,170px) var(--pad);min-height:var(--H,0);display:flex;flex-direction:column;justify-content:center}
 .legD .kicker{color:#6E685C}
 .g-big{font-family:'Instrument Serif';font-weight:400;font-size:clamp(72px,12vw,220px);line-height:.86;letter-spacing:-.045em}
@@ -559,8 +491,9 @@ html.zz .see{padding-right:calc(var(--pad) + var(--H)*.38)}
 @keyframes spin{to{transform:rotate(360deg)}}
 .g-seal p{max-width:46ch;color:#4E483F}
 
-/* ---------- E pricing / who ---------- */
+/* ---------- E pricing ---------- */
 .price-wrap{display:grid;grid-template-columns:26% 1fr;gap:var(--s5);align-items:center}
+.price-cta{margin-top:var(--s4)}
 .price-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line-2)}
 .pcol{padding:clamp(20px,3.4vh,36px) var(--s4) 0 0}
 .pcol + .pcol{padding-left:var(--s4);border-left:1px solid var(--line-2)}
@@ -574,19 +507,6 @@ html.zz .see{padding-right:calc(var(--pad) + var(--H)*.38)}
 .pcol li::before{content:"";flex:none;width:12px;height:1px;background:var(--brass);margin-top:11px}
 .pcol li.x{color:var(--smoke)}
 .pcol li.x::before{background:var(--smoke)}
-.terms{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);margin-top:clamp(20px,3.4vh,36px)}
-.terms div{padding:clamp(12px,2vh,20px) var(--s3) clamp(12px,2vh,20px) 0}
-.terms div + div{padding-left:var(--s3);border-left:1px solid var(--line)}
-.terms b{display:block;font-family:'Instrument Serif';font-weight:400;font-size:clamp(20px,1.8vw,28px);line-height:1.1;margin-top:6px}
-.terms .mono{color:var(--smoke)}
-.who-wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:var(--s5);align-items:center}
-.who-wrap h3{font-family:'Instrument Serif';font-weight:400;font-size:clamp(30px,2.8vw,44px);margin-bottom:var(--s3)}
-.who-wrap ul{list-style:none;border-top:1px solid var(--line)}
-.who-wrap li{padding:clamp(12px,2vh,16px) 0;border-bottom:1px solid var(--line);font-size:clamp(15px,1.25vw,18px)}
-.who-wrap .no li{color:var(--smoke);text-decoration:line-through;text-decoration-color:rgba(140,133,122,.5)}
-.trade-list{margin-top:var(--s4);display:flex;flex-wrap:wrap;gap:8px}
-.trade-list a{border:1px solid var(--line-2);border-radius:99px;padding:7px 13px;font-size:13.5px;transition:border-color .3s,color .3s}
-.trade-list a:hover,.trade-list a:focus-visible{border-color:var(--brass);color:var(--brass)}
 
 /* ---------- F about / faq / final ---------- */
 .legF{padding:clamp(120px,18vh,180px) var(--pad) 0}
@@ -611,7 +531,7 @@ html.zz .see{padding-right:calc(var(--pad) + var(--H)*.38)}
 .final .big{font-family:'Instrument Serif';font-weight:400;font-size:clamp(64px,12vw,220px);line-height:.86;letter-spacing:-.045em}
 .final-row{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s4);margin-top:var(--s4);flex-wrap:wrap}
 .ftr{border-top:1px solid var(--line);padding:var(--s5) 0 var(--s4);color:var(--smoke);font-size:14px}
-.ftr-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:var(--s4)}
+.ftr-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--s4)}
 .ftr h4{color:var(--plaster);margin-bottom:var(--s2)}
 .ftr ul{list-style:none}
 .ftr li{padding:4px 0}
@@ -629,7 +549,7 @@ html.flow .col{width:auto}
 html.flow .pnl{width:auto;height:auto;overflow:visible}
 html.flow .pin{position:relative;inset:auto;padding:var(--s6) var(--pad) 0}
 html.flow .hero{overflow:hidden}
-html.flow :is(section,#guarantee,.fit-wrap,#top-form){scroll-margin-top:92px}
+html.flow :is(section,#yours,.fit-wrap,#top-form){scroll-margin-top:92px}
 html.flow .pnl:not(.hero){scroll-margin-top:0}
 html.flow .fit-nav{flex-wrap:wrap}
 html.flow .err{flex:1 0 100%;order:-1;padding:0 0 12px;text-align:left}
@@ -639,8 +559,12 @@ html.flow [data-depth]{transform:none!important}
 html.flow .hero-ui{grid-template-columns:1fr;height:auto;width:100%}
 html.flow .hero-shade{background:linear-gradient(0deg,rgba(13,12,11,.97) 0%,rgba(13,12,11,.7) 50%,rgba(13,12,11,.25) 100%)}
 html.flow .hero-ui{gap:var(--s4)}
+html.flow .hero-shade{display:none}
+html.flow .xp{left:auto;right:-4vw;top:84px;width:52vw;height:auto}
+html.flow .kc-plot{right:8px}
+html.flow .hero .grain{opacity:.03}
 html.flow .hero .fit-wrap{justify-self:stretch;max-width:none}
-html.flow .reel-pin,html.flow .vsl-wrap,html.flow .see,html.flow .prob,html.flow .how-pin,html.flow .built-head,html.flow .built,html.flow .k-hero,html.flow .two,html.flow .price-wrap,html.flow .who-wrap,html.flow .contact,html.flow .faq,html.flow .price-grid{grid-template-columns:1fr}
+html.flow .how-pin,html.flow .built-head,html.flow .built,html.flow .k-hero,html.flow .two,html.flow .price-wrap,html.flow .contact,html.flow .faq,html.flow .price-grid{grid-template-columns:1fr}
 html.flow .pnl.auto .pin{display:block;height:auto}
 html.flow .reel-copy{width:auto}
 html.flow .msites{height:auto;flex-direction:row;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--pad);margin:var(--s4) calc(var(--pad) * -1) 0;padding:0 var(--pad) 8px;gap:16px;scrollbar-width:none}
@@ -655,23 +579,19 @@ html.flow .legB{padding:var(--s6) var(--pad) 0}
 html.flow .k-shots{height:62vw;margin-top:var(--s4)}
 html.flow .two{gap:var(--s4)}
 html.flow .pieces li{grid-template-columns:1fr;gap:4px}
-html.flow .vsl,html.flow .mk{width:100%;min-width:0}
-html.flow .see-b{max-width:560px}
+html.flow .mk{width:100%;min-width:0}
 html.flow .kc-in{position:relative;width:auto;height:auto;padding:var(--s6) var(--pad) 0}
 html.flow .kc-chart{flex:none;height:min(110vw,420px)}
 html.flow .kc-top{flex-direction:column;align-items:flex-start;gap:var(--s2)}
 html.flow .kc-count{text-align:left}
 html.flow .kc-nt{width:15ch}
 html.flow .kc-note{border-left-style:solid}
-html.flow .kc-note .kc-nt,html.flow .kc-note.low .kc-nt{width:15ch;top:0;left:auto;right:12px;text-align:right}
+html.flow .kc-note .kc-nt{width:15ch;top:0;left:auto;right:12px;text-align:right}
 html.flow .kc-chart{overflow:hidden}
 html.flow .kc-nt p{font-size:12.5px}
 html.flow .legD{min-height:0;padding:var(--s6) var(--pad);margin-top:var(--s6)}
 html.flow .pcol,html.flow .pcol + .pcol{padding:var(--s4) 0 var(--s3);border-left:0}
 html.flow .pcol + .pcol{border-top:1px solid var(--line-2)}
-html.flow .terms{grid-template-columns:1fr 1fr}
-html.flow .terms div:nth-child(3){padding-left:0;border-left:0}
-html.flow .terms div:nth-child(n+3){border-top:1px solid var(--line)}
 html.flow .legF{padding:var(--s6) var(--pad) 0}
 html.flow .ftr-grid{grid-template-columns:1fr 1fr}
 html.flow .final{padding-bottom:var(--s6)}
@@ -696,6 +616,12 @@ html.flow .final{padding-bottom:var(--s6)}
 @media (max-height:700px){
   html.zz .hero .fit .lede{display:none}
   html.zz .hero .fit .fld{margin-bottom:6px}
+  html.zz .hero .fit h2{font-size:34px;margin:8px 0 0}
+  html.zz .hero .pgs{width:62%}
+  html.zz .hero .sl{margin-bottom:2px}
+  html.zz .hero .sl input{height:28px}
+  html.zz .hero .sl-k{bottom:0}
+  html.zz .hero .steps{min-height:226px}
   html.zz .hero .fit .fld span{margin-bottom:0}
   html.zz .hero .fit .fld input{padding:6px 0}
   html.zz .hero .fit-prog{margin:12px 0}
@@ -708,18 +634,18 @@ html.flow .final{padding-bottom:var(--s6)}
   html.zz .minimap{display:none}
 }
 @media (max-width:1100px){
-  .trades{display:none}
-  .t-only{display:flex}
-  .hdr-link{display:none}
+  .links{display:none}
 }
 @media (max-width:860px){
   .hdr .btn{display:none}
-  .mega-prev{display:none}
-  .mega{bottom:0;max-height:none}
-  .mega-in,.cur-in{grid-template-columns:1fr}
+  .cur-in{grid-template-columns:1fr}
   .cur-side{align-self:start}
   .hero h1{font-size:clamp(50px,14vw,76px)}
   .hero-meta{display:none}
+  /* phones: the drawing gets its own space above the headline, never behind the words */
+  html.flow .xp{right:auto;left:50%;margin-left:calc(min(80vw,440px)/-2);top:70px;width:min(80vw,440px)}
+  html.flow .hero .pin{padding-top:calc(82px + min(70vw,386px))}
+  html.flow .hero-mcta{display:inline-flex}
   .fit-wrap.as-sheet{width:100%;border-left:0;padding-top:72px}
   .k-big{font-size:clamp(72px,22vw,120px)}
   .new .nw{bottom:12cqw;width:60cqw}
@@ -727,17 +653,17 @@ html.flow .final{padding-bottom:var(--s6)}
   .new .rv-row{top:auto;bottom:4cqw}
   .ftr-grid{grid-template-columns:1fr}
 }
-@media (min-width:1024px) and (max-width:1240px){.chip.tile{font-size:13.5px;padding:6px 3px}}
-@media (max-width:560px){
-  .tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .chip.tile{height:96px;font-size:17px}
-}
 @media (max-width:480px){
   .logo span{font-size:19px}
-  .chips.cols{grid-template-columns:1fr}
+  .chips.cols{grid-template-columns:1fr 1fr}
+  .hero .fit h2{font-size:33px}
+  .hero .fit .q{font-size:18px}
+  .hero .fit .chips.cols .chip{padding:12px 13px}
+  .hero .two-f{gap:0;padding-top:0}
+  .q small{display:block;margin:4px 0 0}
+  .two-f{grid-template-columns:1fr;gap:0}
   .k-nums{grid-template-columns:1fr}
   .k-nums div:nth-child(even){padding-left:0;border-left:0}
-  .terms b{font-size:19px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
@@ -760,27 +686,19 @@ html.flow .final{padding-bottom:var(--s6)}
     <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" fill="none" stroke="#C9A25B" stroke-width="1.2"/><text x="24" y="33.5" text-anchor="middle" font-family="Instrument Serif,serif" font-style="italic" font-size="31" fill="#EDE6DA">O</text></svg>
     <span>Ottawa Web SEO</span>
   </a>
-  <nav aria-label="Trades we build for">
-    <ul class="trades mono">
-      <li><button class="grp" aria-expanded="false" aria-controls="mega" data-grp="home">Home trades <i></i></button></li>
-      <li><button class="grp" aria-expanded="false" aria-controls="mega" data-grp="systems">Systems <i></i></button></li>
-      <li><button class="grp" aria-expanded="false" aria-controls="mega" data-grp="auto">Auto <i></i></button></li>
+  <nav aria-label="Main">
+    <ul class="links mono">
+      <li><a href="#designs" data-go="#designs">Designs</a></li>
+      <li><a href="#how" data-go="#how">How it works</a></li>
+      <li><a href="#work" data-go="#work">Our client</a></li>
+      <li><a href="#pricing" data-go="#pricing">Pricing</a></li>
     </ul>
   </nav>
   <div class="hdr-r">
-    <button class="grp mono t-only" aria-expanded="false" aria-controls="mega" data-grp="all">Trades</button>
-    <a class="hdr-link mono" href="#pricing" data-go="#pricing">Pricing</a>
-    <a class="btn" href="#top-form" data-open-form>See your homepage first <span class="ar">→</span></a>
+    <a class="btn" href="#top-form" data-open-form>Start your website <span class="ar">→</span></a>
     <button class="menu-btn mono" id="menuBtn" aria-expanded="false" aria-controls="curtain">Menu <span class="bars"></span></button>
   </div>
 </header>
-
-<div class="mega" id="mega" data-lenis-prevent role="region" aria-label="Trades">
-  <div class="mega-in">
-    <div><h3 class="mono" id="megaTitle">Home trades</h3><ul id="megaList"></ul></div>
-    <div class="mega-prev" aria-hidden="true"><div id="megaScene"></div><span class="cap mono" id="megaCap"></span></div>
-  </div>
-</div>
 
 <div class="curtain" id="curtain" data-lenis-prevent role="dialog" aria-modal="true" aria-label="Menu">
   <div class="cur-top">
@@ -789,16 +707,16 @@ html.flow .final{padding-bottom:var(--s6)}
   </div>
   <div class="cur-in">
     <ul class="cur-links">
-      <li><a href="#how" data-go="#how" style="--i:0"><span class="mono">01</span>How it works</a></li>
-      <li><a href="#work" data-go="#work" style="--i:1"><span class="mono">02</span>Work</a></li>
-      <li><a href="#guarantee" data-go="#guarantee" style="--i:2"><span class="mono">03</span>Guarantee</a></li>
+      <li><a href="#designs" data-go="#designs" style="--i:0"><span class="mono">01</span>Designs</a></li>
+      <li><a href="#how" data-go="#how" style="--i:1"><span class="mono">02</span>How it works</a></li>
+      <li><a href="#work" data-go="#work" style="--i:2"><span class="mono">03</span>Our client</a></li>
       <li><a href="#pricing" data-go="#pricing" style="--i:3"><span class="mono">04</span>Pricing</a></li>
-      <li><a href="#contact" data-go="#contact" style="--i:4"><span class="mono">05</span>Contact</a></li>
-      <li><a href="#faq" data-go="#faq" style="--i:5"><span class="mono">06</span>FAQ</a></li>
-      <li><a href="#top-form" data-open-form style="--i:6"><span class="mono">07</span><em>Free homepage</em></a></li>
+      <li><a href="#faq" data-go="#faq" style="--i:4"><span class="mono">05</span>FAQ</a></li>
+      <li><a href="#contact" data-go="#contact" style="--i:5"><span class="mono">06</span>Contact</a></li>
+      <li><a href="#top-form" data-open-form style="--i:6"><span class="mono">07</span><em>Start your website</em></a></li>
     </ul>
     <div class="cur-side">
-      <p>Websites for Ottawa trades that sell big jobs. Live in about a week. Don't love it? Don't pay.</p>
+      <p>Websites for Ottawa businesses. Designed, built and looked after.</p>
       <span class="mono">Write to us</span><br>
       <a class="link" href="mailto:marcus@ottawawebseo.ca">marcus@ottawawebseo.ca</a>
     </div>
@@ -812,7 +730,7 @@ html.flow .final{padding-bottom:var(--s6)}
 </div>
 <div class="trail-dot" id="trailDot" aria-hidden="true"></div>
 <div class="dir-cue mono" id="dirCue" aria-hidden="true">Scroll <i id="dirArrow">→</i></div>
-<div class="follow" id="follow"><a class="btn solid" href="#top-form" data-open-form>See your homepage first <span class="ar">→</span></a></div>
+<div class="follow" id="follow"><a class="btn solid" href="#top-form" data-open-form>Start your website <span class="ar">→</span></a></div>
 <div class="scrim" id="scrim"></div>
 
 <div class="stage" id="stage">
@@ -823,61 +741,49 @@ html.flow .final{padding-bottom:var(--s6)}
   <div class="leg row" id="legA">
 
     <section class="pnl hero" id="top" style="--w:1" aria-labelledby="t-hero">
-      <div class="scene sc-kitchens" data-depth="-.3"><div class="art"><i style="left:58%;height:30%"></i><i style="left:70%;height:34%"></i><i style="left:82%;height:30%"></i><b></b></div><img class="ph" alt="" src="assets/hero/kitchens.jpg" srcset="assets/hero/m/kitchens-1280.jpg 1280w, assets/hero/m/kitchens-1800.jpg 1800w, assets/hero/kitchens.jpg 2560w" sizes="(max-width:600px) 143vw, (max-width:1000px) 104vw, 112vw" onerror="this.remove()"><div class="grain"></div></div>
+      <div class="scene" data-depth="-.3"><svg class="xp" id="xp" viewBox="-20 -690 1300 1140" aria-hidden="true" focusable="false"><g class="ly l1"><path class="fl" fill="#141210" stroke="#141210" fill-opacity="0.5" stroke-opacity="0.5" d="M0.0 0.0L519.6 -300.0L1247.1 120.0L727.5 420.0Z"/><path pathLength="1" class="ln th" style="--k:0s" d="M0.0 0.0L727.5 420.0M43.3 -25.0L770.8 395.0M86.6 -50.0L814.1 370.0M129.9 -75.0L857.4 345.0M173.2 -100.0L900.7 320.0M216.5 -125.0L944.0 295.0M259.8 -150.0L987.3 270.0M303.1 -175.0L1030.6 245.0M346.4 -200.0L1073.9 220.0M389.7 -225.0L1117.2 195.0M433.0 -250.0L1160.5 170.0M476.3 -275.0L1203.8 145.0M519.6 -300.0L1247.1 120.0M0.0 0.0L519.6 -300.0M52.0 30.0L571.6 -270.0M103.9 60.0L623.5 -240.0M155.9 90.0L675.5 -210.0M207.8 120.0L727.5 -180.0M259.8 150.0L779.4 -150.0M311.8 180.0L831.4 -120.0M363.7 210.0L883.3 -90.0M415.7 240.0L935.3 -60.0M467.7 270.0L987.3 -30.0M519.6 300.0L1039.2 0.0M571.6 330.0L1091.2 30.0M623.5 360.0L1143.2 60.0M675.5 390.0L1195.1 90.0M727.5 420.0L1247.1 120.0"/><path pathLength="1" class="ln" style="--k:0s" d="M0.0 0.0L519.6 -300.0L1247.1 120.0L727.5 420.0Z"/></g><path class="cn" d="M0.0 0.0V-380.0M519.6 -300.0V-680.0M1247.1 120.0V-260.0M727.5 420.0V40.0"/><g class="ly l2"><path class="fl" fill="#141210" stroke="#141210" fill-opacity="0.72" stroke-opacity="0.72" d="M0.0 0.0L519.6 -300.0L1247.1 120.0L727.5 420.0Z"/><path pathLength="1" class="ln" style="--k:0.5s" d="M0.0 0.0L519.6 -300.0L1247.1 120.0L727.5 420.0Z"/><path pathLength="1" class="ln" style="--k:0.7s" d="M60.6 -5.0L121.2 -40.0L138.6 -30.0L77.9 5.0ZM315.2 -148.0L358.5 -173.0L367.2 -168.0L323.9 -143.0ZM375.9 -183.0L419.2 -208.0L427.8 -203.0L384.5 -178.0ZM436.5 -228.0L505.8 -268.0L531.7 -253.0L462.5 -213.0ZM129.9 35.0L346.4 -90.0L511.0 5.0L294.4 130.0ZM363.7 -120.0L562.9 -235.0L779.4 -110.0L580.2 5.0ZM372.4 175.0L511.0 95.0L658.2 180.0L519.6 260.0ZM528.3 85.0L666.8 5.0L814.1 90.0L675.5 170.0ZM684.2 -5.0L822.7 -85.0L969.9 0.0L831.4 80.0ZM562.9 285.0L1013.2 25.0L1091.2 70.0L640.9 330.0ZM675.5 350.0L779.4 290.0L831.4 320.0L727.5 380.0ZM840.0 255.0L944.0 195.0L995.9 225.0L892.0 285.0ZM1004.6 160.0L1125.8 90.0L1177.8 120.0L1056.6 190.0Z"/><path pathLength="1" class="ln th" style="--k:0.9s" d="M363.7 -120.0L779.4 -110.0M562.9 -235.0L580.2 5.0M372.4 175.0L658.2 180.0M511.0 95.0L519.6 260.0M528.3 85.0L814.1 90.0M666.8 5.0L675.5 170.0M684.2 -5.0L969.9 0.0M822.7 -85.0L831.4 80.0"/></g><g class="ly l3"><path class="fl" fill="#1B1815" stroke="#1B1815" fill-opacity="0.97" stroke-opacity="0.97" d="M0.0 0.0L519.6 -300.0L1247.1 120.0L727.5 420.0Z"/><path pathLength="1" class="ln hi" style="--k:1s" d="M0.0 0.0L519.6 -300.0L1247.1 120.0L727.5 420.0Z"/><g class="pg"><path class="fl" fill="#EDE6DA" stroke="#EDE6DA" d="M64.1 -3.0L124.7 -38.0L135.1 -32.0L74.5 3.0Z"/><path class="fl" fill="#EDE6DA" stroke="#EDE6DA" fill-opacity="0.5" stroke-opacity="0.5" d="M317.0 -147.0L360.3 -172.0L366.3 -168.5L323.0 -143.5ZM377.6 -182.0L420.9 -207.0L427.0 -203.5L383.6 -178.5Z"/><path class="fl" fill="#C9A25B" stroke="#C9A25B" d="M436.5 -228.0L505.8 -268.0L531.7 -253.0L462.5 -213.0Z"/><path class="fl" fill="#EDE6DA" stroke="#EDE6DA" d="M135.1 38.0L334.3 -77.0L360.3 -62.0L161.1 53.0ZM173.2 60.0L337.7 -35.0L363.7 -20.0L199.2 75.0Z"/><path class="fl" fill="#C9A25B" stroke="#C9A25B" d="M211.3 82.0L332.6 12.0L358.5 27.0L237.3 97.0Z"/><path class="fl" fill="#EDE6DA" stroke="#EDE6DA" fill-opacity="0.45" stroke-opacity="0.45" d="M256.3 108.0L438.2 3.0L444.3 6.5L262.4 111.5ZM270.2 116.0L426.1 26.0L432.1 29.5L276.3 119.5Z"/><path class="fl" fill="#EDE6DA" stroke="#EDE6DA" d="M294.4 130.0L377.6 82.0L403.6 97.0L320.4 145.0Z"/><path class="fl" fill="#6E5A35" stroke="#6E5A35" d="M363.7 -120.0L562.9 -235.0L779.4 -110.0L580.2 5.0Z"/><path class="fl" fill="#F1DDB0" stroke="#F1DDB0" d="M492.8 -134.5L495.8 -132.5L498.2 -130.2L499.9 -127.7L501.0 -125.2L501.4 -122.5L501.0 -119.8L499.9 -117.3L498.2 -114.8L495.8 -112.5L492.8 -110.5L489.3 -108.8L485.3 -107.4L481.1 -106.4L476.6 -105.7L472.0 -105.5L467.4 -105.7L462.9 -106.4L458.6 -107.4L454.7 -108.8L451.2 -110.5L448.2 -112.5L445.8 -114.8L444.0 -117.3L443.0 -119.8L442.6 -122.5L443.0 -125.2L444.0 -127.7L445.8 -130.2L448.2 -132.5L451.2 -134.5L454.7 -136.2L458.6 -137.6L462.9 -138.6L467.4 -139.3L472.0 -139.5L476.6 -139.3L481.1 -138.6L485.3 -137.6L489.3 -136.2L492.8 -134.5Z"/><path class="fl" fill="#2C251A" stroke="#2C251A" d="M580.2 5.0L538.7 -19.0L546.5 -89.5L635.7 -95.0L644.3 -140.0L711.9 -149.0L779.4 -110.0Z"/><path class="fl" fill="#7A6A4C" stroke="#7A6A4C" d="M372.4 175.0L511.0 95.0L614.9 155.0L476.3 235.0Z"/><path class="fl" fill="#0D0C0B" stroke="#0D0C0B" fill-opacity="0.42" stroke-opacity="0.42" d="M476.3 235.0L445.1 217.0L471.5 168.2L588.9 140.0L614.9 155.0Z"/><path class="fl" fill="#94784A" stroke="#94784A" d="M528.3 85.0L666.8 5.0L770.8 65.0L632.2 145.0Z"/><path class="fl" fill="#0D0C0B" stroke="#0D0C0B" fill-opacity="0.42" stroke-opacity="0.42" d="M632.2 145.0L601.0 127.0L627.3 78.2L744.8 50.0L770.8 65.0Z"/><path class="fl" fill="#5D5748" stroke="#5D5748" d="M684.2 -5.0L822.7 -85.0L926.6 -25.0L788.1 55.0Z"/><path class="fl" fill="#0D0C0B" stroke="#0D0C0B" fill-opacity="0.42" stroke-opacity="0.42" d="M788.1 55.0L756.9 37.0L783.2 -11.8L900.7 -40.0L926.6 -25.0Z"/><path class="fl" fill="#EDE6DA" stroke="#EDE6DA" d="M490.2 243.0L585.4 188.0L593.2 192.5L498.0 247.5ZM646.1 153.0L724.0 108.0L731.8 112.5L653.8 157.5ZM801.9 63.0L905.9 3.0L913.7 7.5L809.7 67.5Z"/><path class="fl" fill="#EDE6DA" stroke="#EDE6DA" fill-opacity="0.4" stroke-opacity="0.4" d="M505.8 252.0L627.0 182.0L632.2 185.0L511.0 255.0ZM661.6 162.0L774.2 97.0L779.4 100.0L666.8 165.0ZM817.5 72.0L935.3 4.0L940.5 7.0L822.7 75.0Z"/><path class="fl" fill="#EDE6DA" stroke="#EDE6DA" d="M528.3 305.0L1047.9 5.0L1125.8 50.0L606.2 350.0Z"/><path class="fl" fill="#0D0C0B" stroke="#0D0C0B" d="M582.0 296.0L772.5 186.0L788.1 195.0L597.6 305.0Z"/><path class="fl" fill="#0D0C0B" stroke="#0D0C0B" fill-opacity="0.55" stroke-opacity="0.55" d="M609.7 312.0L739.6 237.0L745.6 240.5L615.7 315.5Z"/><path class="fl" fill="#0D0C0B" stroke="#0D0C0B" d="M944.0 95.0L1039.2 40.0L1066.9 56.0L971.7 111.0Z"/><path class="fl" fill="#EDE6DA" stroke="#EDE6DA" fill-opacity="0.7" stroke-opacity="0.7" d="M679.8 352.5L757.8 307.5L763.8 311.0L685.9 356.0ZM844.4 257.5L905.0 222.5L911.1 226.0L850.4 261.0ZM1008.9 162.5L1086.9 117.5L1092.9 121.0L1015.0 166.0Z"/><path class="fl" fill="#EDE6DA" stroke="#EDE6DA" fill-opacity="0.35" stroke-opacity="0.35" d="M696.3 362.0L756.9 327.0L762.1 330.0L701.5 365.0ZM710.1 370.0L782.9 328.0L788.1 331.0L715.3 373.0ZM860.8 267.0L938.8 222.0L944.0 225.0L866.0 270.0ZM874.7 275.0L926.6 245.0L931.8 248.0L879.9 278.0ZM1025.4 172.0L1120.6 117.0L1125.8 120.0L1030.6 175.0ZM1039.2 180.0L1108.5 140.0L1113.7 143.0L1044.4 183.0Z"/></g></g></svg><div class="grain"></div></div>
       <div class="hero-shade"></div>
       <div class="pin">
         <div class="hero-ui">
           <div class="hero-copy">
-            <span class="tag mono">For Ottawa trades · $2,500+ jobs</span>
+            <span class="tag mono">Web design in Ottawa</span>
             <h1 id="t-hero" class="split"><span class="ln"><span>Your work is high-end.</span></span><span class="ln"><span style="--i:1">Your website should be <em>too.</em></span></span></h1>
-            <p class="hero-sub rv" style="--d:.3s">Built to turn the traffic you already get into booked jobs. Live in about a week. Don't love it? Don't pay.</p>
-            <div class="hero-meta mono rv" style="--d:.4s"><span><b>2</b> new clients a month</span><span>·</span><span>Built in Ottawa</span></div>
-            <button class="btn solid hero-mcta" data-open-form>See your homepage first <span class="ar">→</span></button>
+            <p class="hero-sub rv" style="--d:.3s">We design, build and look after websites for Ottawa businesses of every kind. Live in about a week.</p>
+            <div class="hero-meta mono rv" style="--d:.4s"><span><b>$1,500</b> to build</span><span>·</span><span><b>$300</b> a month to look after</span></div>
+            <button class="btn solid hero-mcta" data-open-form>Start your website <span class="ar">→</span></button>
           </div>
 
           <div class="fit-wrap rv" id="fitWrap" style="--d:.35s">
             <button class="close-btn mono sheet-x" type="button" data-close-form>Close <span class="x"></span></button>
             <form class="fit" id="top-form" novalidate aria-labelledby="fitTitle">
-              <div class="fit-top mono"><span>Free homepage design</span><span id="fitStep">01 / 05</span></div>
-              <h2 id="fitTitle">See your homepage <em>first.</em></h2>
-              <p class="lede">We design it before you pay anything. Takes 40 seconds.</p>
+              <div class="fit-top mono"><span>New website</span><span id="fitStep">01 / 04</span></div>
+              <h2 id="fitTitle">Start your <em>website.</em></h2>
+              <p class="lede">Four quick steps, then we get in touch.</p>
               <div class="fit-prog"><i id="fitBar"></i></div>
               <input class="hp" type="text" name="company_fax" tabindex="-1" autocomplete="off" aria-hidden="true">
               <div class="steps">
-                <fieldset class="step on" data-step="1"><legend class="q">What's your trade?</legend><div class="tiles" id="tradeChips"></div></fieldset>
-                <fieldset class="step" data-step="2"><legend class="q">What's your average job worth?</legend>
-                  <div class="chips cols">
-                    <button type="button" class="chip" data-v="under-2500" aria-pressed="false">Under $2,500</button>
-                    <button type="button" class="chip" data-v="2500-10k" aria-pressed="false">$2,500–10k</button>
-                    <button type="button" class="chip" data-v="10k-50k" aria-pressed="false">$10k–50k</button>
-                    <button type="button" class="chip" data-v="50k+" aria-pressed="false">$50k+</button>
-                  </div></fieldset>
-                <fieldset class="step" data-step="3"><legend class="q">Where's your website now?</legend>
-                  <label class="fld"><span class="mono">Website address</span><input type="url" name="site" inputmode="url" placeholder="yourcompany.ca" autocomplete="url"></label>
-                  <div class="chips"><button type="button" class="chip" id="noSite" aria-pressed="false">I don't have one yet</button></div></fieldset>
-                <fieldset class="step" data-step="4"><legend class="q">How fast do you answer a new enquiry?</legend>
-                  <div class="chips cols">
-                    <button type="button" class="chip" data-v="hour" aria-pressed="false">Within the hour</button>
-                    <button type="button" class="chip" data-v="same-day" aria-pressed="false">Same day</button>
-                    <button type="button" class="chip" data-v="1-2-days" aria-pressed="false">A day or two</button>
-                    <button type="button" class="chip" data-v="longer" aria-pressed="false">Longer</button>
-                  </div></fieldset>
-                <fieldset class="step" data-step="5"><legend class="q">Where should we send it?</legend>
+                <fieldset class="step on" data-step="1"><legend class="q">What kind of business do you run?</legend>
+                  <div class="chips cols" id="kindChips"><button type="button" class="chip" data-v="trades" aria-pressed="false">Trades or home</button><button type="button" class="chip" data-v="food" aria-pressed="false">Restaurant or café</button><button type="button" class="chip" data-v="health" aria-pressed="false">Health or beauty</button><button type="button" class="chip" data-v="shop" aria-pressed="false">Shop or retail</button><button type="button" class="chip" data-v="pro" aria-pressed="false">Professional services</button><button type="button" class="chip" data-v="auto" aria-pressed="false">Cars and auto</button><button type="button" class="chip" data-v="community" aria-pressed="false">Non-profit</button><button type="button" class="chip" data-v="other" aria-pressed="false">Something else</button></div></fieldset>
+                <fieldset class="step" data-step="2"><legend class="q">What should visitors be able to do? <small>Pick as many as you like</small></legend>
+                  <div class="chips cols many" id="goalChips"><button type="button" class="chip" data-v="calls" aria-pressed="false">Call or message us</button><button type="button" class="chip" data-v="booking" aria-pressed="false">Book online</button><button type="button" class="chip" data-v="photos" aria-pressed="false">See our work</button><button type="button" class="chip" data-v="menu" aria-pressed="false">See a menu or prices</button><button type="button" class="chip" data-v="orders" aria-pressed="false">Order online</button><button type="button" class="chip" data-v="unsure" aria-pressed="false">Not sure yet</button></div></fieldset>
+                <fieldset class="step" data-step="3"><legend class="q">How big, and how soon?</legend>
+                  <div class="pgs" id="pgs" aria-hidden="true"></div>
+                  <label class="sl"><span class="sl-t"><span class="mono">Pages</span><output id="pagesOut">About 5 pages</output></span><input type="range" name="pages" min="1" max="10" step="1" value="5"></label>
+                  <label class="sl"><span class="sl-t"><span class="mono">Timing</span><output id="whenOut">In the next month</output></span><input type="range" name="when" min="0" max="3" step="1" value="1"><span class="sl-k" aria-hidden="true"><i></i><i></i><i></i><i></i></span></label></fieldset>
+                <fieldset class="step" data-step="4"><legend class="q">How can we reach you?</legend>
+                  <div class="two-f">
                   <label class="fld"><span class="mono">Your name</span><input name="fullname" autocomplete="name" required></label>
                   <label class="fld"><span class="mono">Email</span><input type="email" name="email" autocomplete="email" required></label>
                   <label class="fld"><span class="mono">Phone</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel"></label>
+                  <label class="fld"><span class="mono">Website (optional)</span><input type="url" name="site" inputmode="url" placeholder="yourcompany.ca" autocomplete="url"></label>
+                  </div>
                 </fieldset>
-                <div class="step notfit" data-step="nf">
-                  <h3>Honest answer: we're probably not the right fit yet.</h3>
-                  <p>We build for trades selling jobs of $2,500 or more, so the website pays for itself fast. Smaller jobs need a simpler setup.</p>
-                  <a class="btn" href="https://ottawawebseo.ca/free-website-checkup/">Run the free checkup instead <span class="ar">→</span></a>
-                </div>
                 <div class="step done" data-step="done" tabindex="-1">
-                  <h3 id="doneH">Got it. Your homepage is next.</h3>
+                  <h3 id="doneH">Got it. Talk soon.</h3>
                   <ol>
                     <li><span class="mono">01</span>You get an email from us confirming your request.</li>
-                    <li><span class="mono">02</span>We book a short call to learn about your business.</li>
-                    <li><span class="mono">03</span>You see your new homepage in about 3 days. Still nothing to pay.</li>
+                    <li><span class="mono">02</span>We set up a short call about your business.</li>
+                    <li><span class="mono">03</span>We start designing your website.</li>
                   </ol>
                   <a class="btn" href="https://ottawawebseo.ca/book-a-call/">Pick a call time now <span class="ar">→</span></a>
                 </div>
@@ -894,105 +800,32 @@ html.flow .final{padding-bottom:var(--s6)}
       </div>
     </section>
 
-    <!-- VIDEO: put the file in assets/video/ and fill in data-src (and data-poster, data-captions). Empty data-src = placeholder. -->
-    <section class="pnl" id="video" style="--w:1" aria-labelledby="t-video">
-      <div class="pin vsl-wrap">
-        <div>
-          <span class="kicker mono rv">Watch first</span>
-          <h2 class="h2 split" id="t-video"><span class="ln"><span>The offer,</span></span><span class="ln"><span style="--i:1">on <em>video.</em></span></span></h2>
-          <p class="body-l rv" style="--d:.2s;margin-top:var(--s3)">What you get, what it costs, and what happens if you don't like it.</p>
-        </div>
-        <div class="vsl rv" id="vsl" style="--d:.1s" data-src="" data-poster="" data-captions="">
-          <button class="vsl-play" type="button" aria-label="Play the video"><i></i></button>
-          <span class="vsl-note mono">Your video goes here</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="pnl auto" id="trades" aria-labelledby="t-trades">
+    <section class="pnl auto" id="designs" aria-labelledby="t-designs">
       <div class="pin">
         <div class="reel-copy">
-          <span class="kicker mono rv">What we'd build for you</span>
-          <h2 class="h2 split" id="t-trades"><span class="ln"><span>Twelve trades.</span></span><span class="ln"><span style="--i:1">One <em>standard.</em></span></span></h2>
-          <p class="body-l rv" style="--d:.2s;margin-top:var(--s3)">Every one is a full website we designed for a trade we build for. Find yours and open it.</p>
-          <div class="legend rv" style="--d:.3s"><span class="badge mono">Concept</span><span class="mono">Designed by us. Made-up companies. Click one to open the full site.</span></div>
+          <span class="kicker mono rv">Our style</span>
+          <h2 class="h2 split" id="t-designs"><span class="ln"><span>Design</span></span><span class="ln"><span style="--i:1"><em>concepts.</em></span></span></h2>
+          <p class="body-l rv" style="--d:.2s;margin-top:var(--s3)">Sample websites we designed to show what we can do. The companies are made up. Open any of them and look around.</p>
+          <p class="any rv" style="--d:.28s"><b>Any kind of business.</b> Restaurants, clinics, shops, trades, offices. If it needs a website, we can build it.</p>
         </div>
         <div class="msites" id="msites"></div>
       </div>
     </section>
 
-    <section class="pnl" id="problem" style="--w:1" aria-labelledby="t-prob">
-      <div class="pin prob">
-        <div>
-          <span class="kicker mono rv">The problem</span>
-          <h2 class="h2 split" id="t-prob"><span class="ln"><span>You already</span></span><span class="ln"><span style="--i:1">have the <em>traffic.</em></span></span></h2>
-          <ul class="leaks">
-            <li class="rv"><span class="mono">01</span><div><b>No price, no call.</b><span>Big-job buyers want a ballpark before they pick up the phone.</span></div></li>
-            <li class="rv" style="--d:.08s"><span class="mono">02</span><div><b>No proof beside the button.</b><span>Reviews and real jobs buried three clicks deep.</span></div></li>
-            <li class="rv" style="--d:.16s"><span class="mono">03</span><div><b>A form that feels like homework.</b><span>Ten fields and a "submit" button. Nobody finishes it on a phone.</span></div></li>
-          </ul>
-          <p class="leak-alt rv" style="--d:.24s"><b>Site already decent?</b> Then the leaks are quieter: calls nobody counts, estimate requests nobody follows up, pages that drag on a phone. Those are what we fix first.</p>
-        </div>
-        <div>
-          <div class="paths rv" id="paths">
-            <div class="path"><h3>A site that loses the job</h3><ol>
-              <li style="--i:0">They find you on Google.</li>
-              <li style="--i:1">They look for a price. There isn't one.</li>
-              <li style="--i:2">They look for photos of real jobs. Three old ones.</li>
-              <li style="--i:3">They call the next company.</li>
-            </ol></div>
-            <div class="path win"><h3>A site that wins it</h3><ol>
-              <li style="--i:1">They find you on Google.</li>
-              <li style="--i:2">They get a ballpark in 20 seconds.</li>
-              <li style="--i:3">They see your work and your reviews.</li>
-              <li style="--i:4">They ask you for a quote.</li>
-            </ol></div>
-          </div>
-          <p class="prob-cap">Same visitor both times. We build you the second one.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="pnl" id="how" style="--w:1.7" aria-labelledby="t-how">
+    <section class="pnl" id="how" aria-labelledby="t-how">
       <div class="pin how-pin">
         <div>
           <span class="kicker mono rv">How it works</span>
-          <h2 class="h2 split" id="t-how"><span class="ln"><span>About a week</span></span><span class="ln"><span style="--i:1">to go live.</span></span><span class="ln"><span style="--i:2">Then we <em>prove it.</em></span></span></h2>
-          <p class="keep rv" style="--d:.2s"><span class="mono">Already ranking?</span><b>You keep it.</b> Your pages that bring visitors from Google come across, and the old addresses redirect.</p>
-          <p class="keep rv" style="--d:.28s"><span class="mono">Have your own system?</span><b>We build on it.</b> You don't have to switch anything. If you don't have one, we host it for you.</p>
+          <h2 class="h2 split" id="t-how"><span class="ln"><span>Live in about</span></span><span class="ln"><span style="--i:1"><em>a week.</em></span></span></h2>
+          <p class="keep rv" style="--d:.2s"><span class="mono">Already have a website?</span>We bring over the pages that matter and point the old addresses to the new ones.</p>
+          <p class="keep rv" style="--d:.28s"><span class="mono">Have your own system?</span>We build on it. If you don't have one, we host the website for you.</p>
         </div>
         <ol class="tl" id="tl">
-          <li><span class="pt"></span><div class="day"><small>Day one</small>Start</div><h3>Say yes</h3><p>Sign a one-page agreement and fill in a short form: photos, reviews, services.</p><span class="money mono">$0 paid</span></li>
-          <li><span class="pt"></span><div class="day"><small>About</small>3 days</div><h3>See your homepage</h3><p>Your new homepage, designed. Two rounds of changes.</p><span class="money mono">$0 paid</span></li>
-          <li><span class="pt"></span><div class="day"><small>About</small>1 week</div><h3>Go live</h3><p>We build the rest. You approve the finished site, then pay, then it goes live.</p><span class="money mono">$1,500 on approval</span></li>
-          <li><span class="pt"></span><div class="day"><small>About</small>40 days</div><h3>See the numbers</h3><p>Calls, form fills and estimate requests, counted with tracking we set up before launch. In plain English.</p><span class="money mono">$300/mo from launch</span></li>
+          <li><span class="pt"></span><div class="day"><small>Day one</small>Start</div><h3>We talk</h3><p>A short call about your business. You send your logo, photos and services.</p></li>
+          <li><span class="pt"></span><div class="day"><small>About</small>3 days</div><h3>You see the design</h3><p>We show you the homepage and adjust it together, with two rounds of changes.</p></li>
+          <li><span class="pt"></span><div class="day"><small>About</small>1 week</div><h3>It goes live</h3><p>We build the rest, check it on phones and computers, and put it online.</p></li>
+          <li><span class="pt"></span><div class="day"><small>Every</small>Month</div><h3>We look after it</h3><p>Updates, small edits and one improvement to your website every month.</p></li>
         </ol>
-      </div>
-    </section>
-
-    <section class="pnl" id="see" style="--w:1" aria-labelledby="t-see">
-      <div class="pin see">
-        <div class="see-a">
-          <span class="kicker mono rv"><b>About 3 days</b> Your homepage</span>
-          <h3 class="h2 split" id="t-see"><span class="ln"><span>From sketch to <em>finished.</em></span></span></h3>
-          <div class="mk rv" id="mk" data-s="2">
-            <div class="bar"><i></i><i></i><i></i>Roofing company · concept</div>
-            <div class="mk-v"><img loading="lazy" width="1000" height="625" alt="Finished homepage concept for a roofing company, with a quote form beside a photo of a house" src="assets/sites/roofing.jpg"><svg class="mk-l mk-dr" viewBox="0 0 1000 625" aria-hidden="true"><rect width="1000" height="625" fill="#23211E"/><path d="M0 0L1000 625M1000 0L0 625" stroke="#322F2A"/><path d="M325 272L346 224L408 222L498 70L692 205V500H326Z" fill="#35312B"/><rect x="410" y="262" width="130" height="92" rx="0" fill="#4A443B"/><rect x="410" y="374" width="130" height="112" rx="0" fill="#4A443B"/><rect x="606" y="346" width="50" height="146" rx="0" fill="#4A443B"/><rect x="40" y="16" width="112" height="20" rx="3" fill="#8C857A"/><rect x="420" y="22" width="60" height="7" rx="3" fill="#6E675C"/><rect x="496" y="22" width="68" height="7" rx="3" fill="#6E675C"/><rect x="581" y="22" width="51" height="7" rx="3" fill="#6E675C"/><rect x="650" y="22" width="68" height="7" rx="3" fill="#6E675C"/><rect x="742" y="22" width="70" height="7" rx="3" fill="#6E675C"/><rect x="836" y="12" width="124" height="29" rx="15" fill="#8C857A"/><g fill="#EDE6DA" font-family="Inter,sans-serif" font-weight="600" font-size="88"><text x="40" y="392" textLength="284" lengthAdjust="spacingAndGlyphs">ONE ROOF.</text><text x="40" y="476" textLength="496" lengthAdjust="spacingAndGlyphs">THIRTY WINTERS.</text></g><rect x="40" y="508" width="262" height="8" rx="3" fill="#8C857A"/><rect x="40" y="526" width="245" height="8" rx="3" fill="#8C857A"/><rect x="40" y="544" width="160" height="8" rx="3" fill="#8C857A"/><rect x="40" y="574" width="148" height="36" rx="18" fill="none" stroke="#6E675C"/><rect x="206" y="589" width="110" height="6" rx="3" fill="#6E675C"/><rect x="690" y="84" width="270" height="170" rx="8" fill="#1B1917"/><rect x="702" y="95" width="58" height="6" rx="3" fill="#6E675C"/><rect x="904" y="95" width="42" height="6" rx="3" fill="#6E675C"/><rect x="702" y="121" width="58" height="6" rx="3" fill="#6E675C"/><rect x="904" y="121" width="42" height="6" rx="3" fill="#6E675C"/><rect x="702" y="151" width="58" height="6" rx="3" fill="#6E675C"/><rect x="904" y="151" width="42" height="6" rx="3" fill="#6E675C"/><rect x="702" y="180" width="58" height="6" rx="3" fill="#6E675C"/><rect x="904" y="180" width="42" height="6" rx="3" fill="#6E675C"/><rect x="702" y="209" width="58" height="6" rx="3" fill="#6E675C"/><rect x="904" y="209" width="42" height="6" rx="3" fill="#6E675C"/><rect x="702" y="238" width="58" height="6" rx="3" fill="#6E675C"/><rect x="904" y="238" width="42" height="6" rx="3" fill="#6E675C"/><rect x="690" y="340" width="270" height="270" rx="8" fill="#1B1917"/><text x="704" y="400" fill="#EDE6DA" font-family="Inter,sans-serif" font-weight="600" font-size="20">What's the job?</text><rect x="704" y="414" width="98" height="26" rx="4" fill="none" stroke="#6E675C"/><rect x="808" y="414" width="50" height="26" rx="4" fill="none" stroke="#6E675C"/><rect x="704" y="446" width="98" height="26" rx="4" fill="none" stroke="#6E675C"/><rect x="808" y="446" width="68" height="26" rx="4" fill="none" stroke="#6E675C"/><rect x="704" y="478" width="68" height="26" rx="4" fill="none" stroke="#6E675C"/><rect x="850" y="542" width="95" height="35" rx="17" fill="#8C857A"/></svg><svg class="mk-l mk-sk" viewBox="0 0 1000 625" aria-hidden="true"><rect width="1000" height="625" fill="#EDE6DA"/><g fill="none" stroke="#2A2620" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" style="--k:0.00s" stroke-width="1.4" d="M35.5 15.3Q95.0 12.1 156.9 13.1M151.5 10.8Q154.3 26.2 153.7 42.5M156.0 37.2Q94.6 39.5 36.8 37.2M40.6 40.9Q43.5 27.5 39.5 11.1M424 26L434.3 30.6L442.4 22.2L452.2 31.2L459.6 21.5L470.0 29.5L477.0 21.4L486.8 29.4M520 26L530.3 30.2L538.7 23.1L545.7 29.3L556.2 22.0L564.8 29.1L575.2 20.7L582.6 29.5L592.5 23.3L601.0 29.0M630 26L638.7 21.4L647.6 29.8L656.5 22.1L666.3 29.2L676.2 21.9L685.1 30.4L693.4 22.0M730 26L739.0 30.6L749.3 21.7L757.6 29.3L766.3 21.6L774.5 29.7L784.9 23.1L791.8 31.0L800.7 21.7M832.0 10.7Q902.0 10.1 964.5 9.6M959.9 8.3Q958.0 29.1 962.5 47.6M964.2 43.2Q899.3 41.4 830.0 42.0M834.7 43.5Q837.3 25.7 838.0 9.0"/><path pathLength="1" style="--k:0.22s" stroke-width="1.8" d="M408.6 261.2Q455.7 164.7 497.5 71.6Q592.3 137.4 690.0 206.7M422.4 265.3Q457.6 180.0 498.8 93.9Q588.5 153.9 675.1 212.9M323.1 272.2Q331.9 249.3 346.8 224.9Q458.0 216.7 568.4 215.7Q568.4 227.9 573.6 238.1Q453.7 258.8 332.0 275.8M326.8 273.8Q325.2 387.1 329.5 497.6Q494.1 498.5 665.5 500.2M565.6 240.4Q568.6 369.2 568.9 499.7M689.1 209.4Q693.4 257.5 690.5 301.5M665.3 299.1Q665.0 398.2 664.0 500.2"/><path pathLength="1" style="--k:0.44s" stroke-width="1.3" d="M407.8 263.3Q475.4 259.9 543.8 259.7M540.5 258.1Q540.9 308.0 542.0 357.4M543.8 352.6Q473.1 354.7 404.8 355.9M409.4 356.2Q411.6 307.6 409.3 260.1M476.0 263.2Q477.9 308.9 476.8 352.1M407.8 374.3Q477.1 375.5 542.1 371.5M538.7 368.8Q537.6 427.5 541.4 491.8M542.1 484.9Q472.4 487.4 405.0 486.8M411.5 488.8Q411.7 431.4 410.6 370.7M453.7 373.2Q457.2 432.4 453.6 487.7M603.0 344.9Q629.5 346.0 658.7 343.3M655.3 342.4Q656.9 418.9 659.0 494.3M658.7 491.4Q627.0 490.0 601.7 491.4M605.2 496.3Q608.4 420.3 606.7 344.4M594.4 246.9Q617.6 245.9 639.4 244.6M636.0 242.0Q637.0 277.1 637.7 310.5M639.7 307.2Q617.9 308.9 591.8 306.9M597.4 310.4Q595.5 273.9 596.4 244.5M540.6 502.7Q613.2 503.4 678.8 501.0M520.9 516.8Q612.9 520.5 700.5 520.8M500.1 535.8Q610.6 537.3 717.5 537.1"/><path pathLength="1" style="--k:0.66s" stroke-width="2" d="M37.6 325.8Q181.8 323.9 328.4 323.9M325.2 323.0Q323.4 360.9 326.5 396.5M326.4 395.3Q178.0 392.7 35.6 393.1M40.6 398.2Q38.2 358.6 42.8 323.8M36.0 408.9Q289.4 407.1 541.2 409.4M536.8 404.9Q535.3 445.1 538.8 482.2M539.3 478.8Q288.9 479.7 36.4 477.4M38.6 481.3Q38.6 444.4 40.0 405.9"/><path pathLength="1" style="--k:0.88s" stroke-width="1.4" d="M40 514L49.4 510.4L58.9 517.2L68.2 508.7L76.6 517.7L85.9 510.5L94.9 516.8L104.3 510.0L113.0 517.8L122.1 510.9L130.7 519.2L140.1 509.1L148.7 517.0L155.9 511.3L167.4 516.7L173.7 509.3L185.3 519.1L194.4 509.3L201.1 516.6L210.9 510.2L218.9 517.5L228.9 509.2L236.7 516.6L245.8 510.4L255.9 518.9L265.7 510.0L274.6 517.7L283.3 511.4L292.8 519.4L301.6 510.3M40 532L49.9 527.0L56.7 536.7L67.4 527.8L76.1 535.7L85.0 526.9L92.7 534.7L102.6 527.5L111.1 536.4L119.9 526.7L128.5 537.0L140.1 526.6L148.8 535.5L156.7 529.2L166.9 534.5L176.5 527.1L184.4 535.8L191.6 527.0L202.8 536.8L210.2 529.1L220.9 535.5L228.9 527.4L237.3 537.1L248.1 528.5L256.0 537.1L266.0 528.9L274.8 537.4L283.6 527.4M40 550L49.6 545.5L59.1 553.0L68.0 546.5L76.9 553.9L85.9 547.0L92.6 553.2L102.1 544.6L112.2 554.9L121.4 547.1L131.1 554.9L138.1 546.2L147.9 553.7L157.1 546.8L166.1 553.7L175.0 545.2L184.6 554.8L192.4 545.3M37.3 574.2Q117.6 573.8 191.3 573.4M188.2 570.4Q189.0 590.3 187.8 612.5M190.5 610.4Q116.1 611.2 35.6 610.4M39.7 611.9Q38.1 589.8 40.9 570.5M206 592L213.8 588.4L223.7 595.9L231.8 589.0L241.3 595.4L249.9 587.1L259.8 595.1L269.3 588.2L278.8 596.9L287.0 589.1L296.6 594.9L305.4 588.7L315.2 596.2"/><path pathLength="1" style="--k:1.10s" stroke-width="1.2" d="M688.4 83.4Q829.0 81.2 962.4 82.2M961.1 81.2Q962.1 169.2 960.0 258.1M963.8 253.1Q826.7 255.4 686.3 256.8M689.4 255.6Q692.1 169.1 691.5 81.8M704 98L713.5 92.6L722.6 103.4L732.0 94.5L740.2 101.2L749.4 94.2L757.8 100.6M703.1 134.5Q827.3 133.0 947.0 135.8M702.2 164.4Q821.9 162.2 945.8 162.7M700.6 193.2Q826.0 195.2 944.3 193.2M702.3 222.8Q822.7 221.9 944.3 222.5"/><path pathLength="1" style="--k:1.32s" stroke-width="1.8" d="M687.0 339.9Q824.4 338.6 962.7 339.8M960.0 337.9Q959.9 474.3 959.4 612.4M961.3 609.8Q825.3 611.0 687.8 609.2M689.4 612.5Q690.3 475.2 690.0 337.5M701.6 416.6Q748.5 415.1 798.2 416.4M795.0 413.8Q797.2 427.1 795.2 440.2M798.9 437.6Q751.2 436.6 702.4 438.6M704.9 439.6Q703.0 427.9 704.9 414.5M809.0 416.6Q834.8 415.3 862.2 415.0M860.9 414.7Q859.6 428.1 859.0 440.3M862.9 438.1Q835.5 438.0 808.7 437.9M810.9 441.0Q809.8 427.9 810.0 413.5M701.1 447.1Q751.0 446.8 797.7 448.1M795.8 445.9Q794.8 458.6 795.3 472.1M798.1 470.8Q748.8 471.4 703.0 470.5M704.1 471.7Q705.1 459.4 704.0 445.6M808.1 447.5Q845.4 448.2 880.8 447.3M877.3 446.9Q878.6 458.4 878.7 471.7M880.8 470.0Q844.0 469.2 807.2 470.6M810.7 471.5Q810.8 458.5 810.7 445.9M701.0 479.0Q736.6 480.2 773.6 480.6M771.6 478.3Q773.5 491.0 772.5 503.3M774.3 502.0Q737.2 501.3 702.0 502.2M703.9 503.6Q704.0 491.0 703.2 478.3M848.6 544.0Q897.7 543.1 947.5 543.7M944.2 542.1Q944.7 559.1 945.0 578.8M946.8 575.3Q898.5 577.0 848.5 575.5M849.6 577.5Q849.4 561.3 850.4 542.1"/></g><g fill="none" stroke="#8A6A2E" stroke-width="1.6" stroke-linecap="round"><path pathLength="1" style="--k:1.7s" d="M339.7 149.8Q368.1 156.6 390.2 159.8Q410.5 178.7 426.5 194.5M415.7 190.6Q420.9 195.3 427.7 198.9Q432.2 190.3 428.6 182.7"/><path pathLength="1" style="--k:1.9s" d="M640 580Q664 566 684 536M673 542Q681 536 686 533Q688 541 688 548"/></g><text class="mk-n" x="182" y="138" style="--k:1.7s">photo of a real job</text><text class="mk-n" x="62" y="372" style="--k:1.2s">one clear promise</text><text class="mk-n" x="436" y="590" style="--k:1.9s">quote form, no digging</text><text class="mk-n" x="712" y="392" style="--k:1.5s">What's the job?</text></svg></div>
-          </div>
-          <div class="mk-tabs" role="group" aria-label="Design stage"><button type="button" data-s="0"><span class="mono">01</span>Sketch</button><button type="button" data-s="1"><span class="mono">02</span>Layout</button><button type="button" data-s="2" aria-pressed="true"><span class="mono">03</span>Finished</button></div>
-        </div>
-        <div class="see-b">
-          <span class="kicker mono rv"><b>About 40 days</b> Your report</span>
-          <div class="rep rv" style="--d:.12s">
-            <div class="rep-t"><h3>Your first 40 days</h3><span class="mono">Example</span></div>
-            <table><thead><tr class="mono"><th scope="col"><span class="sr">What we counted</span></th><th scope="col">Before</th><th scope="col">After</th></tr></thead><tbody>
-              <tr><th scope="row">Calls from the site</th><td>11</td><td><b>16</b></td></tr>
-              <tr><th scope="row">Quote forms</th><td>3</td><td><b>7</b></td></tr>
-              <tr><th scope="row">Estimates started</th><td>none</td><td><b>21</b></td></tr></tbody></table>
-            <div class="rep-n"><span class="mono">What we'd improve next</span><p>Half the visitors stop at the roof size question. We'll swap it for three simple pictures.</p></div>
-            <p class="rep-f">Made-up numbers, to show you the layout. Yours will be real, whether they're good or bad.</p>
-          </div>
-        </div>
       </div>
     </section>
   </div>
@@ -1001,30 +834,25 @@ html.flow .final{padding-bottom:var(--s6)}
   <section class="leg col legB" id="legB" aria-labelledby="t-built">
     <div class="built-head">
       <div>
-        <span class="kicker mono rv">What's built in</span>
-        <h2 class="h2 split" id="t-built"><span class="ln"><span>Not a brochure.</span></span><span class="ln"><span style="--i:1">A <em>booking</em> machine.</span></span></h2>
+        <span class="kicker mono rv">What you get</span>
+        <h2 class="h2 split" id="t-built"><span class="ln"><span>Designed, built,</span></span><span class="ln"><span style="--i:1"><em>looked after.</em></span></span></h2>
       </div>
-      <p class="body-l rv" style="--d:.15s">Pick a trade and try it. This is the kind of tool your visitors would use on your new site, and the moment they leave their details, your phone buzzes.</p>
+      <p class="body-l rv" style="--d:.15s">We handle the whole website, from the first sketch to the small edits a year later.</p>
     </div>
-    <div class="built">
-      <div class="est rv" id="est">
-        <div class="est-top mono"><span class="demo">Try it · Live demo</span><span>Estimator</span></div>
-        <div class="est-trades" id="estTrades" role="group" aria-label="Pick a trade"></div>
-        <h3 id="estTitle">What would a new roof cost?</h3>
-        <div id="estFields"></div>
-        <div class="est-out">
-          <div class="toast" id="toast" role="status"><i></i><div><b>New estimate request</b><small id="toastTxt">just now</small></div></div>
-          <div><span class="mono" style="color:var(--smoke)">Your ballpark</span><div class="price" id="ePrice" aria-live="polite">$0</div></div>
-          <button class="btn solid" type="button" id="eBtn">Get my exact quote <span class="ar">→</span></button>
-        </div>
-        <p class="est-note">Demo numbers for illustration. On your site, the ranges are yours.</p>
+    <div class="built" id="built">
+      <div>
+          <div class="mk rv" id="mk" data-s="2">
+            <div class="bar"><i></i><i></i><i></i>Roofing company · concept</div>
+            <div class="mk-v"><img loading="lazy" width="1000" height="625" alt="Finished homepage concept for a roofing company, with a quote form beside a photo of a house" src="assets/sites/roofing.jpg"><svg class="mk-l mk-dr" viewBox="0 0 1000 625" aria-hidden="true"><rect width="1000" height="625" fill="#23211E"/><path d="M0 0L1000 625M1000 0L0 625" stroke="#322F2A"/><path d="M325 272L346 224L408 222L498 70L692 205V500H326Z" fill="#35312B"/><rect x="410" y="262" width="130" height="92" rx="0" fill="#4A443B"/><rect x="410" y="374" width="130" height="112" rx="0" fill="#4A443B"/><rect x="606" y="346" width="50" height="146" rx="0" fill="#4A443B"/><rect x="40" y="16" width="112" height="20" rx="3" fill="#8C857A"/><rect x="420" y="22" width="60" height="7" rx="3" fill="#6E675C"/><rect x="496" y="22" width="68" height="7" rx="3" fill="#6E675C"/><rect x="581" y="22" width="51" height="7" rx="3" fill="#6E675C"/><rect x="650" y="22" width="68" height="7" rx="3" fill="#6E675C"/><rect x="742" y="22" width="70" height="7" rx="3" fill="#6E675C"/><rect x="836" y="12" width="124" height="29" rx="15" fill="#8C857A"/><g fill="#EDE6DA" font-family="Inter,sans-serif" font-weight="600" font-size="88"><text x="40" y="392" textLength="284" lengthAdjust="spacingAndGlyphs">ONE ROOF.</text><text x="40" y="476" textLength="496" lengthAdjust="spacingAndGlyphs">THIRTY WINTERS.</text></g><rect x="40" y="508" width="262" height="8" rx="3" fill="#8C857A"/><rect x="40" y="526" width="245" height="8" rx="3" fill="#8C857A"/><rect x="40" y="544" width="160" height="8" rx="3" fill="#8C857A"/><rect x="40" y="574" width="148" height="36" rx="18" fill="none" stroke="#6E675C"/><rect x="206" y="589" width="110" height="6" rx="3" fill="#6E675C"/><rect x="690" y="84" width="270" height="170" rx="8" fill="#1B1917"/><rect x="702" y="95" width="58" height="6" rx="3" fill="#6E675C"/><rect x="904" y="95" width="42" height="6" rx="3" fill="#6E675C"/><rect x="702" y="121" width="58" height="6" rx="3" fill="#6E675C"/><rect x="904" y="121" width="42" height="6" rx="3" fill="#6E675C"/><rect x="702" y="151" width="58" height="6" rx="3" fill="#6E675C"/><rect x="904" y="151" width="42" height="6" rx="3" fill="#6E675C"/><rect x="702" y="180" width="58" height="6" rx="3" fill="#6E675C"/><rect x="904" y="180" width="42" height="6" rx="3" fill="#6E675C"/><rect x="702" y="209" width="58" height="6" rx="3" fill="#6E675C"/><rect x="904" y="209" width="42" height="6" rx="3" fill="#6E675C"/><rect x="702" y="238" width="58" height="6" rx="3" fill="#6E675C"/><rect x="904" y="238" width="42" height="6" rx="3" fill="#6E675C"/><rect x="690" y="340" width="270" height="270" rx="8" fill="#1B1917"/><text x="704" y="400" fill="#EDE6DA" font-family="Inter,sans-serif" font-weight="600" font-size="20">What's the job?</text><rect x="704" y="414" width="98" height="26" rx="4" fill="none" stroke="#6E675C"/><rect x="808" y="414" width="50" height="26" rx="4" fill="none" stroke="#6E675C"/><rect x="704" y="446" width="98" height="26" rx="4" fill="none" stroke="#6E675C"/><rect x="808" y="446" width="68" height="26" rx="4" fill="none" stroke="#6E675C"/><rect x="704" y="478" width="68" height="26" rx="4" fill="none" stroke="#6E675C"/><rect x="850" y="542" width="95" height="35" rx="17" fill="#8C857A"/></svg><svg class="mk-l mk-sk" viewBox="0 0 1000 625" aria-hidden="true"><rect width="1000" height="625" fill="#EDE6DA"/><g fill="none" stroke="#2A2620" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" style="--k:0.00s" stroke-width="1.4" d="M35.5 15.3Q95.0 12.1 156.9 13.1M151.5 10.8Q154.3 26.2 153.7 42.5M156.0 37.2Q94.6 39.5 36.8 37.2M40.6 40.9Q43.5 27.5 39.5 11.1M424 26L434.3 30.6L442.4 22.2L452.2 31.2L459.6 21.5L470.0 29.5L477.0 21.4L486.8 29.4M520 26L530.3 30.2L538.7 23.1L545.7 29.3L556.2 22.0L564.8 29.1L575.2 20.7L582.6 29.5L592.5 23.3L601.0 29.0M630 26L638.7 21.4L647.6 29.8L656.5 22.1L666.3 29.2L676.2 21.9L685.1 30.4L693.4 22.0M730 26L739.0 30.6L749.3 21.7L757.6 29.3L766.3 21.6L774.5 29.7L784.9 23.1L791.8 31.0L800.7 21.7M832.0 10.7Q902.0 10.1 964.5 9.6M959.9 8.3Q958.0 29.1 962.5 47.6M964.2 43.2Q899.3 41.4 830.0 42.0M834.7 43.5Q837.3 25.7 838.0 9.0"/><path pathLength="1" style="--k:0.22s" stroke-width="1.8" d="M408.6 261.2Q455.7 164.7 497.5 71.6Q592.3 137.4 690.0 206.7M422.4 265.3Q457.6 180.0 498.8 93.9Q588.5 153.9 675.1 212.9M323.1 272.2Q331.9 249.3 346.8 224.9Q458.0 216.7 568.4 215.7Q568.4 227.9 573.6 238.1Q453.7 258.8 332.0 275.8M326.8 273.8Q325.2 387.1 329.5 497.6Q494.1 498.5 665.5 500.2M565.6 240.4Q568.6 369.2 568.9 499.7M689.1 209.4Q693.4 257.5 690.5 301.5M665.3 299.1Q665.0 398.2 664.0 500.2"/><path pathLength="1" style="--k:0.44s" stroke-width="1.3" d="M407.8 263.3Q475.4 259.9 543.8 259.7M540.5 258.1Q540.9 308.0 542.0 357.4M543.8 352.6Q473.1 354.7 404.8 355.9M409.4 356.2Q411.6 307.6 409.3 260.1M476.0 263.2Q477.9 308.9 476.8 352.1M407.8 374.3Q477.1 375.5 542.1 371.5M538.7 368.8Q537.6 427.5 541.4 491.8M542.1 484.9Q472.4 487.4 405.0 486.8M411.5 488.8Q411.7 431.4 410.6 370.7M453.7 373.2Q457.2 432.4 453.6 487.7M603.0 344.9Q629.5 346.0 658.7 343.3M655.3 342.4Q656.9 418.9 659.0 494.3M658.7 491.4Q627.0 490.0 601.7 491.4M605.2 496.3Q608.4 420.3 606.7 344.4M594.4 246.9Q617.6 245.9 639.4 244.6M636.0 242.0Q637.0 277.1 637.7 310.5M639.7 307.2Q617.9 308.9 591.8 306.9M597.4 310.4Q595.5 273.9 596.4 244.5M540.6 502.7Q613.2 503.4 678.8 501.0M520.9 516.8Q612.9 520.5 700.5 520.8M500.1 535.8Q610.6 537.3 717.5 537.1"/><path pathLength="1" style="--k:0.66s" stroke-width="2" d="M37.6 325.8Q181.8 323.9 328.4 323.9M325.2 323.0Q323.4 360.9 326.5 396.5M326.4 395.3Q178.0 392.7 35.6 393.1M40.6 398.2Q38.2 358.6 42.8 323.8M36.0 408.9Q289.4 407.1 541.2 409.4M536.8 404.9Q535.3 445.1 538.8 482.2M539.3 478.8Q288.9 479.7 36.4 477.4M38.6 481.3Q38.6 444.4 40.0 405.9"/><path pathLength="1" style="--k:0.88s" stroke-width="1.4" d="M40 514L49.4 510.4L58.9 517.2L68.2 508.7L76.6 517.7L85.9 510.5L94.9 516.8L104.3 510.0L113.0 517.8L122.1 510.9L130.7 519.2L140.1 509.1L148.7 517.0L155.9 511.3L167.4 516.7L173.7 509.3L185.3 519.1L194.4 509.3L201.1 516.6L210.9 510.2L218.9 517.5L228.9 509.2L236.7 516.6L245.8 510.4L255.9 518.9L265.7 510.0L274.6 517.7L283.3 511.4L292.8 519.4L301.6 510.3M40 532L49.9 527.0L56.7 536.7L67.4 527.8L76.1 535.7L85.0 526.9L92.7 534.7L102.6 527.5L111.1 536.4L119.9 526.7L128.5 537.0L140.1 526.6L148.8 535.5L156.7 529.2L166.9 534.5L176.5 527.1L184.4 535.8L191.6 527.0L202.8 536.8L210.2 529.1L220.9 535.5L228.9 527.4L237.3 537.1L248.1 528.5L256.0 537.1L266.0 528.9L274.8 537.4L283.6 527.4M40 550L49.6 545.5L59.1 553.0L68.0 546.5L76.9 553.9L85.9 547.0L92.6 553.2L102.1 544.6L112.2 554.9L121.4 547.1L131.1 554.9L138.1 546.2L147.9 553.7L157.1 546.8L166.1 553.7L175.0 545.2L184.6 554.8L192.4 545.3M37.3 574.2Q117.6 573.8 191.3 573.4M188.2 570.4Q189.0 590.3 187.8 612.5M190.5 610.4Q116.1 611.2 35.6 610.4M39.7 611.9Q38.1 589.8 40.9 570.5M206 592L213.8 588.4L223.7 595.9L231.8 589.0L241.3 595.4L249.9 587.1L259.8 595.1L269.3 588.2L278.8 596.9L287.0 589.1L296.6 594.9L305.4 588.7L315.2 596.2"/><path pathLength="1" style="--k:1.10s" stroke-width="1.2" d="M688.4 83.4Q829.0 81.2 962.4 82.2M961.1 81.2Q962.1 169.2 960.0 258.1M963.8 253.1Q826.7 255.4 686.3 256.8M689.4 255.6Q692.1 169.1 691.5 81.8M704 98L713.5 92.6L722.6 103.4L732.0 94.5L740.2 101.2L749.4 94.2L757.8 100.6M703.1 134.5Q827.3 133.0 947.0 135.8M702.2 164.4Q821.9 162.2 945.8 162.7M700.6 193.2Q826.0 195.2 944.3 193.2M702.3 222.8Q822.7 221.9 944.3 222.5"/><path pathLength="1" style="--k:1.32s" stroke-width="1.8" d="M687.0 339.9Q824.4 338.6 962.7 339.8M960.0 337.9Q959.9 474.3 959.4 612.4M961.3 609.8Q825.3 611.0 687.8 609.2M689.4 612.5Q690.3 475.2 690.0 337.5M701.6 416.6Q748.5 415.1 798.2 416.4M795.0 413.8Q797.2 427.1 795.2 440.2M798.9 437.6Q751.2 436.6 702.4 438.6M704.9 439.6Q703.0 427.9 704.9 414.5M809.0 416.6Q834.8 415.3 862.2 415.0M860.9 414.7Q859.6 428.1 859.0 440.3M862.9 438.1Q835.5 438.0 808.7 437.9M810.9 441.0Q809.8 427.9 810.0 413.5M701.1 447.1Q751.0 446.8 797.7 448.1M795.8 445.9Q794.8 458.6 795.3 472.1M798.1 470.8Q748.8 471.4 703.0 470.5M704.1 471.7Q705.1 459.4 704.0 445.6M808.1 447.5Q845.4 448.2 880.8 447.3M877.3 446.9Q878.6 458.4 878.7 471.7M880.8 470.0Q844.0 469.2 807.2 470.6M810.7 471.5Q810.8 458.5 810.7 445.9M701.0 479.0Q736.6 480.2 773.6 480.6M771.6 478.3Q773.5 491.0 772.5 503.3M774.3 502.0Q737.2 501.3 702.0 502.2M703.9 503.6Q704.0 491.0 703.2 478.3M848.6 544.0Q897.7 543.1 947.5 543.7M944.2 542.1Q944.7 559.1 945.0 578.8M946.8 575.3Q898.5 577.0 848.5 575.5M849.6 577.5Q849.4 561.3 850.4 542.1"/></g><g fill="none" stroke="#8A6A2E" stroke-width="1.6" stroke-linecap="round"><path pathLength="1" style="--k:1.7s" d="M339.7 149.8Q368.1 156.6 390.2 159.8Q410.5 178.7 426.5 194.5M415.7 190.6Q420.9 195.3 427.7 198.9Q432.2 190.3 428.6 182.7"/><path pathLength="1" style="--k:1.9s" d="M640 580Q664 566 684 536M673 542Q681 536 686 533Q688 541 688 548"/></g><text class="mk-n" x="182" y="138" style="--k:1.7s">photo of a real job</text><text class="mk-n" x="62" y="372" style="--k:1.2s">one clear promise</text><text class="mk-n" x="436" y="590" style="--k:1.9s">quote form, no digging</text><text class="mk-n" x="712" y="392" style="--k:1.5s">What's the job?</text></svg></div>
+          </div>
+          <div class="mk-tabs" role="group" aria-label="Design stage"><button type="button" data-s="0"><span class="mono">01</span>Sketch</button><button type="button" data-s="1"><span class="mono">02</span>Layout</button><button type="button" data-s="2" aria-pressed="true"><span class="mono">03</span>Finished</button></div>
       </div>
       <ul class="feat">
-        <li class="rv"><span class="mono">01</span><div><h3>An estimator like this one</h3><p>Visitors get a ballpark in 20 seconds and leave their details to get the real number. Built for your trade and your prices.</p></div></li>
-        <li class="rv" style="--d:.06s"><span class="mono">02</span><div><h3>Step-by-step quote forms</h3><p>One question per screen, like the one at the start of this page. Every enquiry arrives already qualified.</p></div></li>
-        <li class="rv" style="--d:.12s"><span class="mono">03</span><div><h3>Alerts in seconds</h3><p>Your phone buzzes the moment someone asks for a quote, so you call back while they're still on your site.</p></div></li>
-        <li class="rv" style="--d:.18s"><span class="mono">04</span><div><h3>Your reviews, up front</h3><p>Your best reviews sit right beside the quote button, where people make up their minds.</p></div></li>
-        <li class="rv" style="--d:.24s"><span class="mono">05</span><div><h3>Made-for-you trust features</h3><p>Before/after sliders, a service-area checker, "what's included" explainers, a short video of you.</p></div></li>
+        <li class="rv" style="--d:0.00s"><span class="mono">01</span><div><h3>A design that fits you</h3><p>Your colours, your photos and your words, arranged so people understand what you do in seconds.</p></div></li>
+        <li class="rv" style="--d:0.06s"><span class="mono">02</span><div><h3>Made for phones and computers</h3><p>Text that is easy to read, buttons that are easy to tap and pages that open fast.</p></div></li>
+        <li class="rv" style="--d:0.12s"><span class="mono">03</span><div><h3>Easy ways to reach you</h3><p>Call, email, book or send a message from any page.</p></div></li>
+        <li class="rv" style="--d:0.18s"><span class="mono">04</span><div><h3>Set up for Google</h3><p>Clear titles, descriptions and structure, so search engines can read every page.</p></div></li>
+        <li class="rv" style="--d:0.24s"><span class="mono">05</span><div><h3>Looked after every month</h3><p>Hosting, updates and small edits. You ask, we do it.</p></div></li>
       </ul>
     </div>
   </section>
@@ -1032,21 +860,21 @@ html.flow .final{padding-bottom:var(--s6)}
   <!-- ===================== LEG C  ← ===================== -->
   <div class="leg row rev" id="legC">
 
-    <section class="pnl" id="work" style="--w:1.12" aria-labelledby="t-work">
+    <section class="pnl" id="work" style="--w:1" aria-labelledby="t-work">
       <div class="pin k-hero">
         <div>
           <span class="kicker mono rv">Our client · Kingston, Ontario</span>
-          <h2 class="h2 k-name split" id="t-work"><span class="ln"><span>Kinos</span></span><span class="ln"><span style="--i:1"><em>Sushi.</em></span></span></h2>
-          <p class="body-l rv" style="--d:.2s">A real restaurant with real numbers, shared with their permission.</p>
+          <h2 class="h2 k-name split" id="t-work"><span class="ln"><span>Kino's</span></span><span class="ln"><span style="--i:1"><em>Sushi.</em></span></span></h2>
+          <p class="body-l rv" style="--d:.2s">A family-owned sushi restaurant. We designed and built their website.</p>
           <ul class="kp">
-            <li class="rv"><span class="mono">01</span>A custom website built around photos of their own food.</li>
+            <li class="rv"><span class="mono">01</span>Built around photos of their own food.</li>
             <li class="rv" style="--d:.06s"><span class="mono">02</span>Order Now, the menu and the phone number at the top of every phone screen.</li>
-            <li class="rv" style="--d:.12s"><span class="mono">03</span>Every page view counted since January 2024.</li>
+            <li class="rv" style="--d:.12s"><span class="mono">03</span>Real numbers, shared with their permission.</li>
           </ul>
         </div>
         <div class="k-shots">
-          <div class="browser" data-depth=".08" style="left:0;top:4%;width:86%;height:78%"><div class="bar"><i></i><i></i><i></i>Kinos Sushi · desktop</div><img loading="lazy" width="1440" height="900" alt="Kinos Sushi website on desktop" src="assets/kinos/desktop.jpg"></div>
-          <div class="phone" data-depth="-.12" style="right:0;bottom:0;width:26%;height:72%"><img loading="lazy" width="780" height="1688" alt="Kinos Sushi website on a phone" src="assets/kinos/mobile.jpg"></div>
+          <div class="browser" data-depth=".08" style="left:0;top:4%;width:86%;height:78%"><div class="bar"><i></i><i></i><i></i>Kino's Sushi · desktop</div><img loading="lazy" width="1440" height="900" alt="Kino's Sushi website on desktop" src="assets/kinos/desktop.jpg"></div>
+          <div class="phone" data-depth="-.12" style="right:0;bottom:0;width:26%;height:72%"><img loading="lazy" width="780" height="1688" alt="Kino's Sushi website on a phone" src="assets/kinos/mobile.jpg"></div>
         </div>
       </div>
     </section>
@@ -1054,82 +882,61 @@ html.flow .final{padding-bottom:var(--s6)}
     <section class="pnl kchart" id="kchart" aria-labelledby="t-kclimb">
       <div class="kc-in" id="kcIn">
         <div class="kc-top">
-          <div><span class="kicker mono"><b>Kinos Sushi</b> Daily page views</span><h3 class="h2" id="t-kclimb">Quiet for a year. <em>Then it climbed.</em></h3></div>
-          <div class="kc-count" aria-live="off"><b id="kcCount">304.8K</b><span class="mono">page views by <span id="kcDate">Dec 2026</span></span></div>
+          <div><span class="kicker mono"><b>Kino's Sushi</b> Daily page views</span><h3 class="h2" id="t-kclimb">Quiet for a year. <em>Then it climbed.</em></h3></div>
+          <div class="kc-count" aria-live="off"><b id="kcCount">208K</b><span class="mono">page views, Jan 2024 to <span id="kcDate">May 2026</span></span></div>
         </div>
         <figure class="kc-chart">
           <div class="kc-plot">
             <svg class="kc-grid" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"><line x1="0" x2="1000" y1="80" y2="80"/><line x1="0" x2="1000" y1="230" y2="230"/><line class="b" x1="0" x2="1000" y1="380" y2="380"/></svg>
             <span class="kc-y mono" style="top:20%">2,000 a day</span><span class="kc-y mono" style="top:57.5%">1,000</span><span class="kc-y mono" style="top:95%">0</span>
-            <svg class="kc-data" id="kcData" viewBox="0 0 1000 400" preserveAspectRatio="none" role="img" aria-label="Line chart of daily page views on the Kinos Sushi website, January 2024 to December 2026. Under 200 a day until spring 2025, then rising from June 2025 and peaking near 2,000 in a day in May 2026."><path class="kc-area" id="kcArea"/><path class="kc-line" id="kcLine"/></svg>
-            <div class="kc-note" style="--x:48.1%" data-at=".481"><div class="kc-nt"><span class="mono">Jun 2025</span><p>Visits start to climb.</p></div></div>
-            <div class="kc-note low" style="--x:68.4%" data-at=".684"><div class="kc-nt"><span class="mono">Jan 2026</span><p>2026 is up 63% on 2025.</p></div></div>
-            <div class="kc-note" style="--x:80.2%" data-at=".802"><div class="kc-nt"><span class="mono">May 2026</span><p>Busiest day: close to 2,000 views.</p></div></div>
+            <svg class="kc-data" id="kcData" viewBox="0 0 1000 400" preserveAspectRatio="none" role="img" aria-label="Line chart of daily page views on the Kino's Sushi website, January 2024 to May 9, 2026. Under 250 a day until spring 2025, then rising from June 2025 to a peak near 2,000 in a day in May 2026."><path class="kc-area" id="kcArea"/><path class="kc-line" id="kcLine"/></svg>
+            <div class="kc-note" style="--x:60.2%" data-at="0.602"><div class="kc-nt"><span class="mono">Jun 2025</span><p>Visits start to climb.</p></div></div>
+            <div class="kc-note end" style="--x:100%" data-at=".99"><div class="kc-nt"><span class="mono">May 2026</span><p>Busiest day: close to 2,000 views.</p></div></div>
             <span class="kc-tip" id="kcTip"></span>
           </div>
-          <div class="kc-x mono" aria-hidden="true"><span style="left:0">2024</span><span style="left:34.1%">2025</span><span style="left:68.3%">2026</span></div>
+          <div class="kc-x mono" aria-hidden="true"><span style="left:0">2024</span><span style="left:42.6%">2025</span><span style="left:85.1%">2026</span></div>
         </figure>
-        <p class="fine">Traced from Kinos Sushi's Jetpack stats, Jan 1 2024 to Dec 7 2026. Kinos also had SEO and Google profile work, which isn't part of this offer. <a class="link" href="https://ottawawebseo.ca/kinos-sushi-case-study/">Read the full case study →</a></p>
+        <p class="fine">Traced from Kino's Sushi's Jetpack stats, Jan 1, 2024 to May 9, 2026. The growth also comes from SEO and Google profile work done alongside the website. <a class="link" href="https://ottawawebseo.ca/kinos-sushi-case-study/">Read the full case study →</a></p>
       </div>
     </section>
 
   </div>
 
-  <!-- ===================== LEG D  ↓ (light) ===================== -->
-  <section class="leg col legD" id="legD" aria-labelledby="t-guar">
-    <div id="guarantee">
-      <span class="kicker mono rv">The guarantee</span>
-      <h2 class="g-big split" id="t-guar"><span class="ln"><span>Don't love it?</span></span><span class="ln"><span style="--i:1"><em>Don't pay.</em></span></span></h2>
+  <!-- ===================== LEG D  ↓ (light: ownership) ===================== -->
+  <section class="leg col legD" id="legD" aria-labelledby="t-yours">
+    <div id="yours">
+      <span class="kicker mono rv">Ownership</span>
+      <h2 class="g-big split" id="t-yours"><span class="ln"><span>The website</span></span><span class="ln"><span style="--i:1"><em>is yours.</em></span></span></h2>
       <div class="g-seal rv">
-        <svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="sealC" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><circle cx="50" cy="50" r="48" fill="none" stroke="#8A6A2E" stroke-width=".6"/><text font-family="JetBrains Mono" font-size="7.4" letter-spacing="2.6" fill="#8A6A2E"><textPath href="#sealC">SEE IT FIRST · THEN DECIDE · NO CARD UP FRONT ·</textPath></text><text x="50" y="58" text-anchor="middle" font-family="Instrument Serif" font-style="italic" font-size="26" fill="#0D0C0B">O</text></svg>
-        <p>You see your homepage before you pay a cent, with two rounds of changes. If it's still not right, you owe nothing.</p>
+        <svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="sealC" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><circle cx="50" cy="50" r="48" fill="none" stroke="#8A6A2E" stroke-width=".6"/><text font-family="JetBrains Mono" font-size="7.4" letter-spacing="2.6" fill="#8A6A2E"><textPath href="#sealC">PAID ONCE · YOURS TO KEEP · BUILT IN OTTAWA ·</textPath></text><text x="50" y="58" text-anchor="middle" font-family="Instrument Serif" font-style="italic" font-size="26" fill="#0D0C0B">O</text></svg>
+        <p>You pay for it once and it belongs to your business. Keep it with us or take it anywhere.</p>
       </div>
     </div>
   </section>
 
   <!-- ===================== LEG E  → ===================== -->
   <div class="leg row" id="legE">
-    <section class="pnl" id="pricing" style="--w:1.25" aria-labelledby="t-price">
+    <section class="pnl" id="pricing" aria-labelledby="t-price">
       <div class="pin price-wrap">
         <div>
           <span class="kicker mono rv">Pricing</span>
-          <h2 class="h2 split" id="t-price"><span class="ln"><span>One price.</span></span><span class="ln"><span style="--i:1">No <em>surprises.</em></span></span></h2>
+          <h2 class="h2 split" id="t-price"><span class="ln"><span>Simple</span></span><span class="ln"><span style="--i:1"><em>pricing.</em></span></span></h2>
+          <a class="btn solid rv price-cta" style="--d:.2s" href="#top-form" data-open-form>Start your website <span class="ar">→</span></a>
         </div>
-        <div>
-          <div class="price-grid">
-            <div class="pcol rv">
-              <span class="mono">The website</span>
-              <div class="amt"><sup>$</sup>1,500</div>
-              <p class="when">Paid once, when you approve the finished site. Then it's yours.</p>
-              <ul><li>Designed and built for your trade, live in about a week</li><li>Estimator and step-by-step quote forms</li><li>Instant enquiry alerts on your phone</li><li>Fast on phones, set up so Google can read it</li></ul>
-            </div>
-            <div class="pcol rv" style="--d:.1s">
-              <span class="mono">Every month after</span>
-              <div class="amt"><sup>$</sup>300<small>/mo</small></div>
-              <p class="when">From launch day</p>
-              <ul><li>Updates, and hosting if the site lives with us</li><li>Small edits whenever you need them</li><li>One improvement to your website every month</li><li class="x">Extra: new pages</li><li class="x">Not included: Google profile, ads, social media</li></ul>
-            </div>
+        <div class="price-grid">
+          <div class="pcol rv">
+            <span class="mono">Your website</span>
+            <div class="amt"><sup>$</sup>1,500</div>
+            <p class="when">One time</p>
+            <ul><li>Designed around your business</li><li>Works on phones and computers</li><li>Contact and booking built in</li><li>Set up so Google can read it</li></ul>
           </div>
-          <div class="terms rv">
-            <div><span class="mono">Up front</span><b>$0</b></div>
-            <div><span class="mono">Minimum</span><b>3 months</b></div>
-            <div><span class="mono">After that</span><b>Month to month</b></div>
-            <div><span class="mono">Leaving?</span><b>The site is yours</b></div>
+          <div class="pcol rv" style="--d:.1s">
+            <span class="mono">Looking after it</span>
+            <div class="amt"><sup>$</sup>300<small>/mo</small></div>
+            <p class="when">3 months to start, then month to month</p>
+            <ul><li>Hosting on our setup</li><li>Updates that keep it running well</li><li>Small edits whenever you need them</li><li>One improvement every month</li></ul>
           </div>
         </div>
-      </div>
-    </section>
-    <section class="pnl" id="forwho" style="--w:1.15" aria-labelledby="t-who">
-      <div class="pin who-wrap">
-        <div>
-          <span class="kicker mono rv">Who it's for</span>
-          <h2 class="h2 split" id="t-who"><span class="ln"><span>For owners</span></span><span class="ln"><span style="--i:1">who <em>pick up.</em></span></span></h2>
-          <div class="trade-list rv" id="tradeList" aria-label="Trades we build for"></div>
-        </div>
-        <div class="rv"><h3>It's for you if</h3><ul>
-          <li>Your average job is $2,500 or more</li><li>You already get calls and want more of the right ones</li><li>You answer new enquiries the same day</li><li>You see your website as an investment</li></ul></div>
-        <div class="rv no" style="--d:.1s"><h3>It's not if</h3><ul>
-          <li>You're shopping for the cheapest site in town</li><li>Enquiries sit in your inbox for a week</li><li>You want a template with your logo on it</li></ul></div>
       </div>
     </section>
   </div>
@@ -1147,27 +954,24 @@ html.flow .final{padding-bottom:var(--s6)}
     </section>
 
     <section class="faq" id="faq" aria-labelledby="t-faq">
-      <div><span class="kicker mono rv">FAQ</span><h2 class="h2 split" id="t-faq"><span class="ln"><span>Fair</span></span><span class="ln"><span style="--i:1"><em>questions.</em></span></span></h2></div>
+      <div><span class="kicker mono rv">FAQ</span><h2 class="h2 split" id="t-faq"><span class="ln"><span>Good</span></span><span class="ln"><span style="--i:1"><em>questions.</em></span></span></h2></div>
       <div class="rv">
-        <details><summary>I already rank on Google. Will a new site hurt that?<i></i></summary><p class="ans">Not if the move is done properly, and that's the first job. Before we change anything, we list every page that gets you visitors from Google. Those pages come across, and every old address redirects to its new one. We don't touch your Google profile. We check your rankings before launch and again about 40 days in. If you have a lot of pages, we'll tell you on the first call how long the move takes.</p></details>
-        <details><summary>My website is already decent. What would actually change?<i></i></summary><p class="ans">Usually three things. Visitors can price the job before they call, so the enquiries you get are ready to talk. Every call and form is counted, so you know what's working. And new enquiries reach your phone in seconds, so you call back first. The free homepage shows you the difference on your own business before you decide.</p></details>
-        <details><summary>Will this get me more leads?<i></i></summary><p class="ans">We don't promise a number. We build the site to turn more of the visitors you already get into calls and estimate requests, and after about 40 days we show you the before/after numbers.</p></details>
-        <details><summary>Who owns the website, and can I leave?<i></i></summary><p class="ans">You do. You pay the $1,500 once, when you approve the finished site, and from then on it's yours. The $300 a month looks after it, with a 3-month minimum. After that it's month to month, and if you leave, the site goes with you. There's no fee to take it.</p></details>
-        <details><summary>What if I'm slow sending photos and info?<i></i></summary><p class="ans">The clock starts once your intake form is complete, and we aim for about a week from there. If it takes you a week to send photos, the launch date moves with it.</p></details>
-        <details><summary>How do you count calls and form fills?<i></i></summary><p class="ans">Before launch we add call tracking to the phone number on your site and analytics to every form. Each enquiry is counted with where it came from, like a Google search, an ad or a link on another site. That's what your first report, about 40 days in, is built on.</p></details>
-        <details><summary>What does the $300 a month cover?<i></i></summary><p class="ans">Your website, and only your website: updates, small edits whenever you need them, and one improvement every month. Hosting is included if the site lives with us. The price is the same if it lives on your own system. New pages are extra. We don't run your Google profile, ads or social media.</p></details>
-        <details><summary>We already have our own website system. Do we have to switch?<i></i></summary><p class="ans">No. If your company already has its own hosting and systems, we build the new site there, and that's what we recommend. You keep paying for your own hosting, and our $300 a month stays the same, because it pays for the work on your website. You can move to our setup if you want to, but it's a bigger job. Larger systems can also take longer than a week, and we'll tell you how long on the first call.</p></details>
-        <details><summary>I already pay an SEO or marketing company.<i></i></summary><p class="ans">Keep them if they're getting you results. We only work on the website: its speed, its quote tools and turning visits into calls. Your Google profile, ads and social media stay with them.</p></details>
-        <details><summary>Do you only work with trades?<i></i></summary><p class="ans">We work with Ottawa service businesses whose average job is $2,500 or more: home trades, systems like HVAC and roofing, and auto like detailing and bigger mechanical work.</p></details>
+        <details><summary>What kind of businesses do you work with?<i></i></summary><p class="ans">Any kind. Restaurants, clinics, salons, shops, trades, offices, community groups. If your business needs a website, we can build it.</p></details>
+        <details><summary>How long does it take?<i></i></summary><p class="ans">About a week for most websites, starting when we have your logo, photos and information. Bigger websites take longer, and we give you a date on the first call.</p></details>
+        <details><summary>What do you need from me?<i></i></summary><p class="ans">Your logo, the photos you have and a short form about your business. We take it from there and show you the design before it goes live.</p></details>
+        <details><summary>What does the $300 a month cover?<i></i></summary><p class="ans">Your website: hosting on our setup, updates, small edits whenever you need them and one improvement every month. It runs for 3 months to start, then month to month. New pages are quoted separately. We focus on the website itself, so Google profiles, ads and social media stay with you or the people who run them for you.</p></details>
+        <details><summary>Who owns the website?<i></i></summary><p class="ans">You do. You pay the $1,500 once and the website belongs to your business. You can keep it with us or take it with you.</p></details>
+        <details><summary>I already have a website. What happens to it?<i></i></summary><p class="ans">We go through it with you, bring over the pages that matter and point every old address to its new page, so saved links and Google results lead to the right place.</p></details>
+        <details><summary>We have our own hosting and systems. Can you build there?<i></i></summary><p class="ans">Yes, and for bigger companies that is what we recommend. You keep your own hosting, and the $300 a month stays the same because it covers our work on the website.</p></details>
       </div>
     </section>
 
     <section class="final" id="final" aria-labelledby="t-final">
-      <span class="kicker mono rv">Two spots a month</span>
-      <h2 class="big split" id="t-final"><span class="ln"><span>See it first.</span></span><span class="ln"><span style="--i:1"><em>Then decide.</em></span></span></h2>
+      <span class="kicker mono rv">Two new websites a month</span>
+      <h2 class="big split" id="t-final"><span class="ln"><span>Let's build</span></span><span class="ln"><span style="--i:1"><em>yours.</em></span></span></h2>
       <div class="final-row">
-        <p class="body-l rv">Your new homepage, designed in about 3 days, before you pay anything.</p>
-        <a class="btn solid rv" href="#top-form" data-open-form>See your homepage first <span class="ar">→</span></a>
+        <p class="body-l rv">Tell us about your business and we get in touch to set up a short call.</p>
+        <a class="btn solid rv" href="#top-form" data-open-form>Start your website <span class="ar">→</span></a>
       </div>
     </section>
 
@@ -1175,14 +979,20 @@ html.flow .final{padding-bottom:var(--s6)}
       <div class="ftr-grid">
         <div>
           <span class="logo" style="margin-bottom:16px"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" fill="none" stroke="#C9A25B" stroke-width="1.2"/><text x="24" y="33.5" text-anchor="middle" font-family="Instrument Serif,serif" font-style="italic" font-size="31" fill="#EDE6DA">O</text></svg><span>Ottawa Web SEO</span></span>
-          <p style="max-width:32ch">Websites for Ottawa trades that sell big jobs.</p>
+          <p style="max-width:32ch">Websites for Ottawa businesses.</p>
           <p style="margin-top:12px"><a class="link" href="mailto:marcus@ottawawebseo.ca">marcus@ottawawebseo.ca</a></p>
           <p style="margin-top:4px"><a class="link" href="tel:+13435809099">343-580-9099</a></p>
         </div>
-        <div><h4 class="mono">Home trades</h4><ul id="fHome"></ul></div>
-        <div><h4 class="mono">Systems · Auto</h4><ul id="fSys"></ul></div>
+        <div><h4 class="mono">On this page</h4><ul>
+          <li><a class="link" href="#designs" data-go="#designs">Designs</a></li>
+          <li><a class="link" href="#how" data-go="#how">How it works</a></li>
+          <li><a class="link" href="#work" data-go="#work">Our client</a></li>
+          <li><a class="link" href="#pricing" data-go="#pricing">Pricing</a></li>
+          <li><a class="link" href="#faq" data-go="#faq">FAQ</a></li>
+          <li><a class="link" href="#contact" data-go="#contact">Contact</a></li>
+        </ul></div>
         <div><h4 class="mono">More</h4><ul>
-          <li><a class="link" href="https://ottawawebseo.ca/kinos-sushi-case-study/">Kinos case study</a></li>
+          <li><a class="link" href="https://ottawawebseo.ca/kinos-sushi-case-study/">Kino's case study</a></li>
           <li><a class="link" href="https://ottawawebseo.ca/blog/">Blog</a></li>
           <li><a class="link" href="https://ottawawebseo.ca/free-website-checkup/">Free website checkup</a></li>
           <li><a class="link" href="/preview-bkau8dt7/privacy/">Privacy</a></li>
@@ -1206,67 +1016,32 @@ function $(s,c){ return (c||document).querySelector(s); }
 function $$(s,c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); }
 function clamp(v,a,b){ return Math.max(a, Math.min(b, v)); }
 
-/* ================= data ================= */
-var TRADES = [
-  {slug:'kitchen-renovations', key:'kitchens', name:'Kitchen renovations', short:'Kitchens', grp:'home'},
-  {slug:'basement-finishing', key:'basements', name:'Basement finishing', short:'Basements', grp:'home'},
-  {slug:'decks-and-fences', key:'decks-fences', name:'Decks & fences', short:'Decks & fences', grp:'home'},
-  {slug:'landscaping', key:'landscaping', name:'Landscaping', short:'Landscaping', grp:'home'},
-  {slug:'pools', key:'pools', name:'Pools', short:'Pools', grp:'home'},
-  {slug:'driveway-paving', key:'paving', name:'Driveway paving', short:'Paving', grp:'home'},
-  {slug:'roofing', key:'roofing', name:'Roofing', short:'Roofing', grp:'systems'},
-  {slug:'hvac', key:'hvac', name:'HVAC', short:'HVAC', grp:'systems'},
-  {slug:'plumbing', key:'plumbing', name:'Plumbing', short:'Plumbing', grp:'systems'},
-  {slug:'electrical', key:'electrical', name:'Electrical', short:'Electrical', grp:'systems'},
-  {slug:'car-detailing', key:'detailing', name:'Car detailing', short:'Detailing', grp:'auto'},
-  {slug:'auto-repair', key:'mechanic', name:'Mechanic', short:'Mechanic', grp:'auto'}
+/* ================= the twelve design concepts on the homepage ================= */
+var SITES = [
+  {slug:'kitchen-renovations', key:'kitchens', name:'Kitchen renovations', b:'Hearth & Stone Kitchens', ac:'#D9A066'},
+  {slug:'pools', key:'pools', name:'Pools', b:'Stillwater Pools', ac:'#7EC8C0'},
+  {slug:'car-detailing', key:'detailing', name:'Car detailing', b:'Mirror Lab', ac:'#E8E8E4'},
+  {slug:'basement-finishing', key:'basements', name:'Basement finishing', b:'Below Grade Co.', ac:'#8FB3D1'},
+  {slug:'electrical', key:'electrical', name:'Electrical', b:'Brightwire Electric', ac:'#F2C14E'},
+  {slug:'decks-and-fences', key:'decks-fences', name:'Decks and fences', b:'Cedar & Rail', ac:'#C98B58'},
+  {slug:'landscaping', key:'landscaping', name:'Landscaping', b:'Fernway Landscapes', ac:'#A9C47F'},
+  {slug:'plumbing', key:'plumbing', name:'Plumbing', b:'Copperline Plumbing', ac:'#D08B5B'},
+  {slug:'roofing', key:'roofing', name:'Roofing', b:'Ridgeline Roofing', ac:'#C8743A'},
+  {slug:'hvac', key:'hvac', name:'Heating and cooling', b:'Northlight Heating & Air', ac:'#E07A4A'},
+  {slug:'auto-repair', key:'mechanic', name:'Auto repair', b:'Torque House', ac:'#D94B3B'},
+  {slug:'driveway-paving', key:'paving', name:'Driveway paving', b:'Blackline Paving', ac:'#E0B04A'}
 ];
-var GRP = {home:'Home trades', systems:'Systems', auto:'Auto', all:'All trades'};
-var ART = {kitchens:1, roofing:1, landscaping:1, pools:1, hvac:1, detailing:1, paving:1};
-function sceneHTML(key){
-  var inner = key === 'kitchens' ? '<i style="left:50%;height:30%"></i><i style="left:66%;height:34%"></i><i style="left:82%;height:30%"></i><b></b>' : '';
-  return '<div class="scene ' + (ART[key] ? 'sc-' + key : 'sc-generic') + '"><div class="art">' + inner + '</div>' +
-    '<img class="ph" alt="" loading="lazy" src="assets/hero/sm/' + key + '.jpg" onerror="this.remove()"><div class="grain"></div></div>';
-}
-var tradeBy = {}; TRADES.forEach(function(t){ tradeBy[t.key] = t; });
-
-/* ================= build repeated bits ================= */
-var SITES = {
-  kitchens:{b:'Your kitchen company', dom:'yourcompany.ca', f:'serif', ac:'#D9A066', h:'Kitchens built around<br>the way you <i>live.</i>', p:'Design-build kitchens with a fixed price before we start.', c:'Price my kitchen'},
-  basements:{b:'Your basement company', dom:'yourcompany.ca', f:'sans', ac:'#8FB3D1', h:'The best room in<br>the house is <i>downstairs.</i>', p:'Basements finished by one crew, start to finish.', c:'Plan my basement'},
-  'decks-fences':{b:'Your deck company', dom:'yourcompany.ca', f:'serif', ac:'#C98B58', h:'Decks built for<br><i>twenty summers.</i>', p:'Cedar, composite and glass. Drawn, quoted and built by the same team.', c:'Design my deck'},
-  landscaping:{b:'Your landscaping company', dom:'yourcompany.ca', f:'serif', ac:'#A9C47F', h:'A yard you\'ll want<br>to <i>come home to.</i>', p:'Patios, planting and lighting, designed as one.', c:'Price my yard'},
-  pools:{b:'Your pool company', dom:'yourcompany.ca', f:'sans', ac:'#7EC8C0', h:'Your backyard,<br><i>finished.</i>', p:'Inground pools designed, dug and landscaped by one crew.', c:'Plan my pool'},
-  paving:{b:'Your paving company', dom:'yourcompany.ca', f:'cond', ac:'#E0B04A', h:'Driveways<br><i>that last.</i>', p:'Asphalt and interlock, graded right so they stay flat.', c:'Measure my driveway'},
-  roofing:{b:'Your roofing company', dom:'yourcompany.ca', f:'cond', ac:'#C8743A', h:'One roof.<br><i>Thirty winters.</i>', p:'Shingle and metal roofs. A real number before anyone climbs a ladder.', c:'Estimate my roof'},
-  hvac:{b:'Your HVAC company', dom:'yourcompany.ca', f:'sans', ac:'#E07A4A', h:'Warm in January.<br><i>Cool in July.</i>', p:'Furnaces, heat pumps and AC, sized for your home.', c:'Size my system'},
-  plumbing:{b:'Your plumbing company', dom:'yourcompany.ca', f:'sans', ac:'#D08B5B', h:'Fixed right,<br><i>the first time.</i>', p:'Renovation plumbing and repairs, with clear prices up front.', c:'Book a plumber'},
-  electrical:{b:'Your electrical company', dom:'yourcompany.ca', f:'sans', ac:'#F2C14E', h:'Wired right.<br><i>Signed off.</i>', p:'Panels, EV chargers and renovations, permitted and inspected.', c:'Get a quote'},
-  detailing:{b:'Your detailing studio', dom:'yourcompany.ca', f:'cond', ac:'#E8E8E4', h:'Showroom finish.<br><i>Every time.</i>', p:'Paint correction and ceramic coating, booked in one tap.', c:'Book a detail'},
-  mechanic:{b:'Your auto shop', dom:'yourcompany.ca', f:'cond', ac:'#D94B3B', h:'Honest repairs.<br><i>Straight answers.</i>', p:'Photos of every problem before we fix anything.', c:'Book my car in'}
-};
-var BRAND = {kitchens:"Hearth & Stone Kitchens", basements:"Below Grade Co.", "decks-fences":"Cedar & Rail", landscaping:"Fernway Landscapes", pools:"Stillwater Pools", paving:"Blackline Paving", roofing:"Ridgeline Roofing", hvac:"Northlight Heating & Air", plumbing:"Copperline Plumbing", electrical:"Brightwire Electric", detailing:"Mirror Lab", mechanic:"Torque House"};
 var SITE_BASE = "/preview-bkau8dt7/";
 /* these pages live on the WordPress site only: on a local preview, open them there instead of a 404 */
 if (SITE_BASE !== '/') $$('a[href^="/kinos-"],a[href^="/blog/"],a[href^="/free-"],a[href^="/book-"]').forEach(function(a){ a.href = 'https://ottawawebseo.ca' + a.getAttribute('href'); });
-function msHTML(k){
-  var s = SITES[k], t = tradeBy[k], b = BRAND[k].replace(/&/g, "&amp;");
-  return '<a class="ms" href="' + SITE_BASE + t.slug + '/" style="--ac:' + s.ac + '" aria-label="' + b + ', a concept website for ' + t.name.toLowerCase() + '. Open the full site">' +
+function msHTML(s){
+  var k = s.key, b = s.b.replace(/&/g, "&amp;");
+  return '<a class="ms" href="' + SITE_BASE + s.slug + '/" style="--ac:' + s.ac + '" aria-label="' + b + ', a concept website for ' + s.name.toLowerCase() + '. Open the full site">' +
     '<div class="mbox"><div class="bar"><i></i><i></i><i></i><span>' + b + '</span><span class="badge mono">Concept</span></div>' +
-    '<div class="mx shot"><img src="assets/sites/' + k + '.jpg" srcset="assets/sites/m/' + k + '-800.jpg 800w, assets/sites/' + k + '.jpg 1000w" sizes="(max-width:600px) 60vw, (max-width:1000px) 82vw, 32vw" alt="Homepage hero of ' + b + ', a concept ' + t.name.toLowerCase() + ' website" loading="lazy"></div></div>' +
-    '<div class="lab mono"><b>' + t.name + '</b><span class="go">Open the site →</span></div></a>';
+    '<div class="mx shot"><img src="assets/sites/' + k + '.jpg" srcset="assets/sites/m/' + k + '-800.jpg 800w, assets/sites/' + k + '.jpg 1000w" sizes="(max-width:600px) 60vw, (max-width:1000px) 82vw, 32vw" alt="Homepage hero of ' + b + ', a concept ' + s.name.toLowerCase() + ' website" loading="lazy"></div></div>' +
+    '<div class="lab mono"><b>' + s.name + '</b><span class="go">Open the site →</span></div></a>';
 }
-$('#msites').innerHTML =
-  '<div class="mrow" data-depth=".04">' + ['kitchens','roofing','pools','landscaping','hvac','detailing'].map(msHTML).join('') + '</div>' +
-  '<div class="mrow r2" data-depth="-.03">' + ['basements','decks-fences','paving','plumbing','electrical','mechanic'].map(msHTML).join('') + '</div>';
-$('#tradeChips').innerHTML = TRADES.map(function(t){ return '<button type="button" class="chip tile" data-v="' + t.key + '" aria-pressed="false"><img src="assets/hero/xs/' + t.key + '.jpg" alt="">' + t.short + '</button>'; }).join('') + '<button type="button" class="chip tile other" data-v="other" aria-pressed="false">Something else</button>';
-$('#tradeList').innerHTML = TRADES.map(function(t){ return '<a href="' + SITE_BASE + t.slug + '/">' + t.name + '</a>'; }).join('');
-function footList(f){ return TRADES.filter(f).map(function(t){ return '<li><a class="link" href="' + SITE_BASE + t.slug + '/">' + t.name + '</a></li>'; }).join(''); }
-$('#fHome').innerHTML = footList(function(t){ return t.grp === 'home'; });
-$('#fSys').innerHTML = footList(function(t){ return t.grp !== 'home'; });
-
-
-
+$('#msites').innerHTML = '<div class="mrow" data-depth=".04">' + SITES.slice(0, 6).map(msHTML).join('') + '</div><div class="mrow r2" data-depth="-.03">' + SITES.slice(6).map(msHTML).join('') + '</div>';
 
 /* ================= smooth scroll ================= */
 /* loaded without holding the page up: until it arrives (or if it never does) native scrolling is used */
@@ -1281,7 +1056,7 @@ $('#lenisJs').addEventListener('load', initLenis); initLenis();
 function lock(on){
   locks = on ? 1 : 0; root.classList.toggle('locked', on);
   if (lenis) lenis[on ? 'stop' : 'start']();
-  [hdr, $('#stage'), $('#mega'), follow].forEach(function(e){ e.inert = on; });
+  [hdr, $('#stage'), follow].forEach(function(e){ e.inert = on; });
 }
 function scrollToY(y, now){
   if (lenis) lenis.scrollTo(y, {immediate: !!now, duration: 1.6, force:true});
@@ -1299,7 +1074,7 @@ var HK = .75;           /* sideways legs move 1.33px per scrolled px, so long ro
 var TO = [0, 0];        /* where the brass trail head sits in the viewport */
 var trailLen = 0, mm = null, mmLast = '', laidOut = false;
 var sizes = '', goal = null, goalT = 0, backTo = null, curSec = null, lastW = 0, lastH = 0;
-var LEGNAMES = ['Intro', 'Built in', 'Work', 'Guarantee', 'Pricing', 'Contact'];
+var LEGNAMES = ['Intro', 'What you get', 'Our client', 'Yours', 'Pricing', 'Contact'];
 var ARROWS = ['→', '↓', '←', '↓', '→', '↓'];
 
 function place(el, x, y){ el.style.left = x + 'px'; el.style.top = y + 'px'; }
@@ -1442,7 +1217,7 @@ function render(force){
   if (c && d > c.d - c.r) nextI = si + 1;
   if (dirArrow.textContent !== ARROWS[nextI]) dirArrow.textContent = ARROWS[nextI];
   dirCue.style.opacity = d > L - 40 ? 0 : 1;
-  /* on the light guarantee? flip the header and map to dark ink */
+  /* on the light ownership panel? flip the header and map to dark ink */
   var gr = legs.D.getBoundingClientRect();
   var onLight = gr.top < 36 && gr.bottom > 72 && gr.left <= 1 && gr.right >= VW - 1;
   var nearLight = !onLight && gr.top < 72 && gr.bottom > 0 && gr.left < VW && gr.right > 0;
@@ -1454,9 +1229,10 @@ function render(force){
 }
 /* the floating button steps aside while it would sit on something you can press */
 function toolsBelow(){
-  var hit = ['#est', '#vsl', '#faq > .rv', '#kcIn .fine'].some(function(q){ var r = $(q).getBoundingClientRect(); return r.top < innerHeight - 10 && r.bottom > innerHeight - 84 && r.left < innerWidth / 2 + 120 && r.right > innerWidth / 2 - 120; });
-  minimap.style.opacity = ['#est', '.g-seal'].some(function(q){ var e = $(q).getBoundingClientRect(); return e.top < innerHeight && e.bottom > innerHeight - 70 && e.left < 240 && e.right > 0; }) ? 0 : 1;
-  return hit;
+  var hit = ['#built > div', '#faq > .rv', '#kcIn .fine'].some(function(q){ var r = $(q).getBoundingClientRect(); return r.top < innerHeight - 10 && r.bottom > innerHeight - 84 && r.left < innerWidth / 2 + 120 && r.right > innerWidth / 2 - 120; });
+  minimap.style.opacity = ['#built > div', '.kp', '.g-seal'].some(function(q){ var e = $(q).getBoundingClientRect(); return e.top < innerHeight && e.bottom > innerHeight - 70 && e.left < 240 && e.right > 0; }) ? 0 : 1;
+  var pc = $('.price-cta').getBoundingClientRect(); /* it has its own button */
+  return hit || (pc.top < innerHeight && pc.bottom > 0 && pc.left < innerWidth && pc.right > 0);
 }
 (function loop(){ render(false); requestAnimationFrame(loop); })();
 
@@ -1526,7 +1302,7 @@ function relayout(){
   }
   if (goal) goTo(goal);
 }
-/* a row opening (FAQ), a new estimator or late fonts change a leg's height: the route has to follow */
+/* a row opening (FAQ), or late fonts change a leg's height: the route has to follow */
 if ('ResizeObserver' in window){
   var ro = new ResizeObserver(function(){ if (laidOut && !flow && innerWidth === lastW && legSizes() !== sizes) relayout(); if (flow) goBackTo(); });
   Object.keys(legs).forEach(function(k){ ro.observe(legs[k]); });
@@ -1534,7 +1310,7 @@ if ('ResizeObserver' in window){
 /* remember which section is on screen, for resizing between the two layouts */
 var secT; addEventListener('scroll', function(){ clearTimeout(secT); secT = setTimeout(function(){
   if (innerWidth !== lastW || innerHeight !== lastH || isFlow() !== flow) return;
-  $$('section,#guarantee', world).forEach(function(s){ var r = s.getBoundingClientRect(); if (r.left <= innerWidth / 2 && r.right > innerWidth / 2 && r.top <= innerHeight / 2 && r.bottom > innerHeight / 2) curSec = s; });
+  $$('section,#yours', world).forEach(function(s){ var r = s.getBoundingClientRect(); if (r.left <= innerWidth / 2 && r.right > innerWidth / 2 && r.top <= innerHeight / 2 && r.bottom > innerHeight / 2) curSec = s; });
 }, 120); }, {passive:true});
 ['wheel','touchmove','keydown'].forEach(function(n){ addEventListener(n, function(){ goal = null; backDone(); }, {passive:true}); });
 var rT; addEventListener('resize', function(){ clearTimeout(rT); rT = setTimeout(relayout, 160); });
@@ -1552,43 +1328,22 @@ function tlUpdate(){
 }
 
 /* ================= menus ================= */
-var mega = $('#mega'), megaList = $('#megaList'), openGrp = null;
-function setMegaPrev(t){ $('#megaScene').innerHTML = sceneHTML(t.key); $('#megaCap').textContent = t.name; }
-function fillMega(g){
-  var list = TRADES.filter(function(t){ return g === 'all' || t.grp === g; });
-  $('#megaTitle').textContent = GRP[g]; mega.classList.toggle('all', g === 'all'); mega.scrollTop = 0;
-  megaList.innerHTML = list.map(function(t, i){ return '<li><a href="' + SITE_BASE + t.slug + '/" data-key="' + t.key + '" data-name="' + t.name + '">' + t.name + '<span class="mono">' + String(i+1).padStart(2,'0') + '</span></a></li>'; }).join('');
-  setMegaPrev(list[0]);
-}
-function megaHover(e){ var a = e.target.closest('a'); if (a && $('#megaCap').textContent !== a.dataset.name) setMegaPrev({key:a.dataset.key, name:a.dataset.name}); }
-megaList.addEventListener('mouseover', megaHover); megaList.addEventListener('focusin', megaHover);
-function closeMega(){ if (!openGrp) return; mega.classList.remove('open'); openGrp = null; hdr.classList.remove('menu-open'); $$('.grp').forEach(function(b){ b.setAttribute('aria-expanded','false'); }); }
-$$('.grp').forEach(function(b){
-  b.addEventListener('click', function(){
-    var g = b.dataset.grp;
-    if (openGrp === g){ closeMega(); return; }
-    fillMega(g); openGrp = g; mega.classList.add('open'); hdr.classList.add('menu-open');
-    $$('.grp').forEach(function(x){ x.setAttribute('aria-expanded', x === b ? 'true' : 'false'); });
-  });
-});
-document.addEventListener('click', function(e){ if (openGrp && !e.target.closest('.mega,.grp')) closeMega(); });
-
 var cur = $('#curtain'), menuBtn = $('#menuBtn');
-function openCur(){ closeMega(); cur.scrollTop = 0; cur.classList.add('open'); menuBtn.setAttribute('aria-expanded','true'); lock(true); $('#curClose').focus({preventScroll:true}); }
+function openCur(){ cur.scrollTop = 0; cur.classList.add('open'); menuBtn.setAttribute('aria-expanded','true'); lock(true); $('#curClose').focus({preventScroll:true}); }
 function closeCur(){ if (!cur.classList.contains('open')) return false; cur.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); if (!sheetOpen) lock(false); return true; }
 menuBtn.addEventListener('click', openCur);
 $('#curClose').addEventListener('click', function(){ closeCur(); menuBtn.focus(); });
 $$('[data-go]').forEach(function(a){
   a.addEventListener('click', function(e){
     e.preventDefault(); var t = $(a.dataset.go); var wasOpen = cur.classList.contains('open');
-    closeCur(); closeMega(); setTimeout(function(){ goTo(t); }, wasOpen ? 200 : 0);
+    closeCur(); setTimeout(function(){ goTo(t); }, wasOpen ? 200 : 0);
   });
 });
-document.addEventListener('keydown', function(e){ if (e.key === 'Escape'){ if (closeCur()) menuBtn.focus({preventScroll:true}); if (openGrp){ var g = $('.grp[aria-expanded="true"]'); closeMega(); if (g) g.focus({preventScroll:true}); } closeSheet(); } });
+document.addEventListener('keydown', function(e){ if (e.key === 'Escape'){ if (closeCur()) menuBtn.focus({preventScroll:true}); closeSheet(); } });
 $('#skip').addEventListener('click', function(e){ e.preventDefault(); $('#main').focus({preventScroll:true}); });
 
-/* ================= free-homepage form ================= */
-var form = $('#top-form'), F = form.elements, stepsEl = $$('.step', form), stepNo = 1, data = {trade:null, job:null, nosite:false, reply:null};
+/* ================= start-your-website form ================= */
+var form = $('#top-form'), F = form.elements, stepsEl = $$('.step', form), stepNo = 1, data = {kind:null, goals:[]}, STEPS = 4;
 var nextBtn = $('#fitNext'), backBtn = $('#fitBack'), bar = $('#fitBar'), stepLbl = $('#fitStep'), nav = $('#fitNav');
 var errEl = $('#fitErr'), autoT = 0, autoAt = -1e4, autoX = -99, autoY = -99, sending = false;
 function pick(group, btn){ $$('.chip', group).forEach(function(c){ c.setAttribute('aria-pressed', c === btn ? 'true' : 'false'); }); }
@@ -1597,28 +1352,43 @@ form.addEventListener('click', function(e){
   var since = performance.now() - autoAt, same = e.detail > 0 && Math.abs(e.clientX - autoX) + Math.abs(e.clientY - autoY) < 14;
   if (same && since < (e.detail > 1 ? 700 : 250)) return; /* second half of a double-click on the last step */
   autoX = e.clientX; autoY = e.clientY;
-  if (stepNo === 1) data.trade = c.dataset.v;
-  else if (stepNo === 2) data.job = c.dataset.v;
-  else if (stepNo === 3){ data.nosite = true; F['site'].value = ''; }
-  else if (stepNo === 4) data.reply = c.dataset.v;
+  if (stepNo === 1) data.kind = c.dataset.v;
+  else if (stepNo === 2){ /* as many as they like; "Not sure yet" stands alone */
+    var on = c.getAttribute('aria-pressed') !== 'true', un = c.dataset.v === 'unsure';
+    $$('.chip', g).forEach(function(x){ if (x === c) x.setAttribute('aria-pressed', String(on)); else if (on && (un || x.dataset.v === 'unsure')) x.setAttribute('aria-pressed', 'false'); });
+    data.goals = $$('.chip[aria-pressed="true"]', g).map(function(x){ return x.textContent; }); validate(); return;
+  }
   pick(g, c); validate();
   /* one move per choice: a second tap, or Continue pressed meanwhile, must not skip a step */
   clearTimeout(autoT); autoT = setTimeout(function(){ autoAt = performance.now(); next(); }, 260);
 });
-F['site'].addEventListener('input', function(){ if (F['site'].value){ data.nosite = false; $('#noSite').setAttribute('aria-pressed','false'); } validate(); });
-['fullname','email','phone'].forEach(function(n){ F[n].addEventListener('input', validate); });
+/* the two sliders: the little pages appear as you drag */
+var WHEN = ['As soon as possible', 'In the next month', 'In 1 to 3 months', 'Just planning for now'], pgs = $('#pgs');
+pgs.innerHTML = new Array(11).join('<span><b></b></span>');
+function pagesText(){ var n = +F['pages'].value; return n === 1 ? 'One page' : n === 10 ? '10 pages or more' : 'About ' + n + ' pages'; }
+function slide(){
+  var n = +F['pages'].value, w = +F['when'].value;
+  $$('span', pgs).forEach(function(s, i){ s.classList.toggle('on', i < n); });
+  [['pages', pagesText(), '#pagesOut', (n - 1) / 9], ['when', WHEN[w], '#whenOut', w / 3]].forEach(function(r){
+    $(r[2]).textContent = r[1]; F[r[0]].setAttribute('aria-valuetext', r[1]); F[r[0]].style.setProperty('--p', 'calc(12px + (100% - 24px) * ' + r[3] + ')');
+  });
+}
+['pages','when'].forEach(function(n){ F[n].addEventListener('input', slide); });
+pgs.addEventListener('click', function(e){ var s = e.target.closest('span'); if (s){ F['pages'].value = $$('span', pgs).indexOf(s) + 1; slide(); } });
+slide();
+['fullname','email','phone','site'].forEach(function(n){ F[n].addEventListener('input', validate); });
 function emailOk(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v); }
 function problem(){ /* what's missing on this step: [message, field to focus] */
   var ph = F['phone'].value.trim(), em = F['email'].value.trim();
-  if (stepNo === 1) return data.trade ? null : ['Pick your trade first.'];
-  if (stepNo === 2) return data.job ? null : ['Pick a range first.'];
-  if (stepNo === 3) return data.nosite || /^\S+\.\S{2,}$/.test(F['site'].value.trim()) ? null : ['Add an address like yourcompany.ca, or tap the button if you don\'t have one.', 'site'];
-  if (stepNo === 4) return data.reply ? null : ['Pick one first.'];
-  if (stepNo === 5){
+  if (stepNo === 1) return data.kind ? null : ['Pick the closest one.'];
+  if (stepNo === 2) return data.goals.length ? null : ['Pick at least one.'];
+  if (stepNo === 3) return null;
+  if (stepNo === 4){
     if (F['fullname'].value.trim().length < 2) return ['Add your name.', 'fullname'];
     if (!em) return ['Add your email.', 'email'];
     if (!emailOk(em)) return ['Check the email address.', 'email'];
     if (ph && ph.replace(/\D/g, '').length < 10) return ['Check the phone number, or leave it empty.', 'phone'];
+    if (F['site'].value.trim() && !/^\S+\.\S{2,}$/.test(F['site'].value.trim())) return ['Check the website address, or leave it empty.', 'site'];
     return null;
   }
   return [''];
@@ -1627,11 +1397,10 @@ function validate(){ var ok = !problem(); nextBtn.setAttribute('aria-disabled', 
 function show(key, back){ stepsEl.forEach(function(s){ var on = s.dataset.step === String(key); s.classList.toggle('back', !on && !!back); s.classList.toggle('on', on); }); }
 function setStep(n, back){
   clearTimeout(autoT); stepNo = n; show(n, back);
-  stepLbl.textContent = String(n).padStart(2,'0') + ' / 05';
-  bar.style.transform = 'scaleX(' + (n / 5) + ')';
+  stepLbl.textContent = String(n).padStart(2,'0') + ' / 0' + STEPS;
+  bar.style.transform = 'scaleX(' + (n / STEPS) + ')';
   backBtn.classList.toggle('show', n > 1);
-  nextBtn.style.display = '';
-  nextBtn.innerHTML = n === 5 ? 'Send my request <span class="ar">→</span>' : 'Continue <span class="ar">→</span>';
+  nextBtn.innerHTML = n === STEPS ? 'Send my request <span class="ar">→</span>' : 'Continue <span class="ar">→</span>';
   validate();
   var first = $('.step.on input, .step.on .chip', form);
   if (first && n > 1 && matchMedia('(hover:hover)').matches) setTimeout(function(){
@@ -1641,18 +1410,16 @@ function setStep(n, back){
 }
 function next(){
   clearTimeout(autoT);
-  if (sending || stepNo === 'nf' || stepNo === 'done') return;
+  if (sending || stepNo === 'done') return;
   if (!validate()){ var pr = problem(); errEl.textContent = pr[0]; if (pr[1]) F[pr[1]].focus({preventScroll:true}); return; }
-  if (stepNo === 2 && data.job === 'under-2500'){ show('nf'); nextBtn.style.display = 'none'; backBtn.classList.add('show'); stepNo = 'nf'; return; }
-  if (stepNo < 5) setStep(stepNo + 1); else submit();
+  if (stepNo < STEPS) setStep(stepNo + 1); else submit();
 }
 form.addEventListener('input', function(){ autoAt = -1e4; }); /* they've answered the new step: Continue counts again */
 nextBtn.addEventListener('click', function(){ if (performance.now() - autoAt < 450) return; /* that press was for the step that just moved on by itself */ next(); });
-backBtn.addEventListener('click', function(){ if (sending) return; if (stepNo === 'nf'){ setStep(2, true); return; } if (stepNo > 1) setStep(stepNo - 1, true); });
+backBtn.addEventListener('click', function(){ if (sending) return; if (stepNo > 1) setStep(stepNo - 1, true); });
 form.addEventListener('keydown', function(e){ if (e.key === 'Enter' && e.target.tagName === 'INPUT'){ e.preventDefault(); next(); } });
 form.addEventListener('submit', function(e){ e.preventDefault(); });
 var LEAD_URL = ''; /* test copy: the form is switched off */
-var JOB = {'2500-10k':'$2,500 to $10k', '10k-50k':'$10k to $50k', '50k+':'$50k+'}, REPLY = {'hour':'within the hour', 'same-day':'same day', '1-2-days':'a day or two', 'longer':'longer'};
 function sent(name){
   $('#doneH').textContent = 'Test version, ' + name.split(' ')[0] + '. Nothing was sent.';
   sending = false; stepNo = 'done'; show('done'); nav.style.display = 'none'; stepLbl.textContent = 'Sent'; bar.style.transform = 'scaleX(1)';
@@ -1665,12 +1432,12 @@ function notSent(msg){ /* everything they typed stays; the button works again */
 function submit(){
   var name = F['fullname'].value.trim(), p = new URLSearchParams({action:'lead_form_submit_210', source:'home_hero_fit',
     name:name, email:F['email'].value.trim(), phone:F['phone'].value.trim(),
-    website:data.nosite ? 'No website yet' : F['site'].value.trim(),
-    niche:tradeBy[data.trade] ? tradeBy[data.trade].name : 'Other',
-    message:'Average job: ' + (JOB[data.job] || data.job) + '. Answers new enquiries: ' + (REPLY[data.reply] || data.reply) + '.',
+    website:F['site'].value.trim(),
+    niche:$('#kindChips [data-v="' + data.kind + '"]').textContent,
+    message:'Wants a new website. Visitors should be able to: ' + data.goals.join(', ').toLowerCase() + '. Size: ' + pagesText().toLowerCase() + '. Timing: ' + WHEN[+F['when'].value].toLowerCase() + '.',
     company_fax:F['company_fax'].value, page_url:location.origin + location.pathname});
   sending = true; errEl.textContent = ''; nextBtn.setAttribute('aria-disabled', 'true'); nextBtn.textContent = 'Sending…';
-  if (!LEAD_URL){ console.info('[free homepage form] test only, not sent', p.toString()); setTimeout(function(){ sent(name); if (window.owsTrack) owsTrack('generate_lead', {lead_source:'homepage'}); }, 700); return; }
+  if (!LEAD_URL){ console.info('[website form] test only, not sent', p.toString()); setTimeout(function(){ sent(name); if (window.owsTrack) owsTrack('generate_lead', {lead_source:'homepage'}); }, 700); return; }
   var ctl = new AbortController(), t = setTimeout(function(){ ctl.abort(); }, 25000);
   fetch(LEAD_URL, {method:'POST', body:p, signal:ctl.signal, credentials:'same-origin'}).then(function(res){
     return res.json().catch(function(){ return null; });
@@ -1684,7 +1451,7 @@ var fitWrap = $('#fitWrap'), fitHome = fitWrap.parentNode, fitMark = document.cr
 var fitHold = document.createElement('div'); /* keeps the form's space in the hero while it is out, or the page behind the drawer jumps */
 fitHome.insertBefore(fitMark, fitWrap);
 function fitBackHome(){
-  var next = $('#trades'), y = next.getBoundingClientRect().top;
+  var next = $('#designs'), y = next.getBoundingClientRect().top;
   root.style.overflowAnchor = 'none';
   fitWrap.classList.remove('as-sheet'); fitWrap.removeAttribute('data-lenis-prevent'); fitHold.remove(); fitHome.insertBefore(fitWrap, fitMark);
   var d = next.getBoundingClientRect().top - y; /* the form can be on a shorter or taller step than when it left */
@@ -1709,7 +1476,7 @@ $('[data-close-form]').addEventListener('click', closeSheet);
 scrim.addEventListener('click', closeSheet);
 $$('[data-open-form]').forEach(function(a){
   a.addEventListener('click', function(e){
-    e.preventDefault(); var fromMenu = closeCur(); closeMega();
+    e.preventDefault(); var fromMenu = closeCur();
     opener = fromMenu ? menuBtn : a;
     /* only counts as "already on screen" when it's in its place in the hero and not half way out of view */
     var fr = fitWrap.getBoundingClientRect(), heroFormVisible = fitWrap.parentNode === fitHome && fr.top < innerHeight * .7 && fr.bottom > innerHeight * .3 && fr.left >= 0 && fr.right <= innerWidth + 1;
@@ -1721,70 +1488,9 @@ $$('[data-open-form]').forEach(function(a){
   });
 });
 
-/* ================= estimator (pick a trade) ================= */
-var EST = {
-  roofing:{label:'Roofing', title:'What would a new roof cost?', fields:[
-    {k:'size', type:'range', label:'Roof size', min:800, max:4000, step:100, v:1800, unit:' sq ft'},
-    {k:'mat', type:'chips', label:'Material', opts:[['asphalt','Architectural shingle'],['metal','Standing-seam metal']], v:'asphalt'},
-    {k:'st', type:'chips', label:'Storeys', opts:[['1','1'],['2','2'],['3','3+']], v:'2'}],
-    calc:function(f){ var r = f.mat === 'metal' ? [10.5,14.5] : [4.6,6.4], m = {'1':1,'2':1.12,'3':1.24}[f.st]; return [f.size*r[0]*m, f.size*r[1]*m]; }},
-  kitchens:{label:'Kitchens', title:'What would your new kitchen cost?', fields:[
-    {k:'size', type:'chips', label:'Kitchen size', opts:[['s','Small'],['m','Medium'],['l','Large']], v:'m'},
-    {k:'fin', type:'chips', label:'Finish', opts:[['std','Quality'],['prem','Premium'],['lux','Custom luxury']], v:'prem'},
-    {k:'lay', type:'chips', label:'Moving walls or plumbing?', opts:[['no','No'],['yes','Yes']], v:'no'}],
-    calc:function(f){ var b = {s:[25000,40000], m:[40000,65000], l:[65000,100000]}[f.size], m = {std:.8, prem:1, lux:1.5}[f.fin] * (f.lay === 'yes' ? 1.18 : 1); return [b[0]*m, b[1]*m]; }},
-  landscaping:{label:'Landscaping', title:'What would your backyard cost?', fields:[
-    {k:'area', type:'range', label:'Yard size', min:300, max:3000, step:50, v:1200, unit:' sq ft'},
-    {k:'pat', type:'chips', label:'Main feature', opts:[['plant','Planting & sod'],['patio','Stone patio'],['full','Full design-build']], v:'patio'},
-    {k:'light', type:'chips', label:'Landscape lighting', opts:[['no','No'],['yes','Yes']], v:'yes'}],
-    calc:function(f){ var r = {plant:[8,14], patio:[22,38], full:[40,70]}[f.pat], add = f.light === 'yes' ? [3500,7000] : [0,0]; return [f.area*r[0] + add[0], f.area*r[1] + add[1]]; }},
-  detailing:{label:'Detailing', title:'What would your detail cost?', fields:[
-    {k:'veh', type:'chips', label:'Vehicle', opts:[['car','Car'],['suv','SUV'],['truck','Truck']], v:'suv'},
-    {k:'pkg', type:'chips', label:'Package', opts:[['full','Full detail'],['corr','Paint correction'],['cer','Ceramic coating']], v:'cer'}],
-    calc:function(f){ var b = {full:[350,550], corr:[900,1600], cer:[1800,3200]}[f.pkg], m = {car:1, suv:1.15, truck:1.25}[f.veh]; return [b[0]*m, b[1]*m]; }}
-};
-var estKey = 'roofing', estVals = {}, shown = [0,0], target = [0,0], estRun = 0, ePrice = $('#ePrice'), estTrades = $('#estTrades'), estFields = $('#estFields');
-estTrades.innerHTML = Object.keys(EST).map(function(k){ return '<button type="button" class="chip" data-k="' + k + '" aria-pressed="' + (k === estKey) + '">' + EST[k].label + '</button>'; }).join('');
-function money(n){ var s = n >= 1000 ? Math.round(n / 100) * 100 : Math.round(n / 10) * 10; return '$' + s.toLocaleString('en-CA'); }
-function buildEst(){
-  var cfg = EST[estKey]; estVals = {};
-  $('#estTitle').textContent = cfg.title;
-  estFields.innerHTML = cfg.fields.map(function(f){
-    estVals[f.k] = f.v;
-    if (f.type === 'range') return '<div class="row2"><div class="mono"><span>' + f.label + '</span><b id="ev_' + f.k + '">' + (+f.v).toLocaleString('en-CA') + f.unit + '</b></div><input type="range" data-k="' + f.k + '" min="' + f.min + '" max="' + f.max + '" step="' + f.step + '" value="' + f.v + '" aria-label="' + f.label + '"></div>';
-    return '<div class="row2"><div class="mono"><span>' + f.label + '</span></div><div class="chips" data-k="' + f.k + '" role="group" aria-label="' + f.label + '">' + f.opts.map(function(o){ return '<button type="button" class="chip" data-v="' + o[0] + '" aria-pressed="' + (o[0] === f.v) + '">' + o[1] + '</button>'; }).join('') + '</div></div>';
-  }).join('');
-  calc();
-}
-function calc(){
-  var cfg = EST[estKey], v = {};
-  cfg.fields.forEach(function(f){ v[f.k] = f.type === 'range' ? +estVals[f.k] : estVals[f.k]; });
-  target = cfg.calc(v); var from = shown.slice(), t0 = performance.now(), run = ++estRun, goalP = target;
-  (function tick(t){
-    if (run !== estRun) return;
-    var k = reduce ? 1 : Math.min(1, (t - t0) / 650), e = 1 - Math.pow(1 - k, 3);
-    shown = [from[0] + (goalP[0] - from[0]) * e, from[1] + (goalP[1] - from[1]) * e];
-    ePrice.innerHTML = money(shown[0]) + '<span>–</span>' + money(shown[1]);
-    if (k < 1) requestAnimationFrame(tick);
-  })(t0);
-}
-estTrades.addEventListener('click', function(e){ var c = e.target.closest('.chip'); if (!c) return; pick(estTrades, c); estKey = c.dataset.k; buildEst(); });
-estFields.addEventListener('input', function(e){
-  if (e.target.type !== 'range') return; var k = e.target.dataset.k, f = EST[estKey].fields.filter(function(x){ return x.k === k; })[0];
-  estVals[k] = e.target.value; $('#ev_' + k).textContent = (+e.target.value).toLocaleString('en-CA') + f.unit; calc();
-});
-estFields.addEventListener('click', function(e){ var c = e.target.closest('.chip'); if (!c) return; var g = c.parentNode; pick(g, c); estVals[g.dataset.k] = c.dataset.v; calc(); });
-var toast = $('#toast'), toastT;
-$('#eBtn').addEventListener('click', function(){
-  $('#toastTxt').textContent = EST[estKey].label + ' · ' + money(target[0]) + ' to ' + money(target[1]) + ' · just now';
-  toast.classList.remove('show'); void toast.offsetWidth; toast.classList.add('show');
-  clearTimeout(toastT); toastT = setTimeout(function(){ toast.classList.remove('show'); }, 4200);
-});
-buildEst();
-
-/* ================= Kinos climb: the graph draws itself when you reach it =================
-   Real daily page views traced from their Jetpack stats (same data as the live case study). */
-var KS = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,8,0,8,0,8,8,0,8,32,40,40,40,119,126,71,87,87,40,79,111,103,47,71,87,87,87,103,95,63,87,95,71,47,71,71,55,71,103,103,55,71,71,40,47,55,63,79,71,63,63,71,71,63,87,87,87,71,79,79,71,63,71,71,63,63,55,47,47,40,47,47,55,55,55,55,55,55,71,71,63,55,71,63,63,71,71,63,63,63,71,63,71,71,47,87,95,55,79,79,79,55,63,71,63,95,103,79,55,63,63,63,47,55,55,47,71,71,47,63,71,71,40,71,71,71,79,87,79,40,79,79,40,79,79,63,47,71,63,47,55,63,55,40,55,55,55,71,71,63,87,87,150,150,142,142,87,134,134,95,79,87,79,47,111,119,95,95,111,103,103,103,111,95,237,245,190,40,71,103,103,71,79,71,71,103,103,63,134,134,63,71,87,95,71,63,63,55,95,119,119,55,103,111,87,87,87,79,47,87,95,55,79,87,79,71,103,134,119,87,87,79,87,103,103,87,134,229,292,403,427,292,285,419,419,182,443,451,364,364,277,261,261,656,664,269,277,277,261,253,285,277,237,237,198,198,316,324,300,245,862,877,767,735,925,925,704,877,893,783,988,1130,1115,482,711,783,775,909,988,972,490,1146,1146,783,688,1091,1091,498,870,862,759,996,1012,696,751,1336,1336,593,909,909,719,561,822,838,822,846,846,751,822,862,838,506,1304,1320,1202,1051,1075,996,577,585,545,648,1043,1043,806,688,767,941,933,767,893,1534,1621,1605,751,688,1178,1178,893,593,1067,1067,514,909,917,783,909,909,672,577,909,909,632,1447,1731,1731,727,1043,1051,941,893,909,901,806,877,877,791,585,609,498,482,482,466,213,372,372,253,364,553,664,751,1178,1170,909,1004,1051,1051,964,972,949,711,933,933,783,625,1913,1937,1597,862,1012,1012,585,664,664,735,862,854,640,814,1012,996,545,656,751,767,846,854,862,553,625,625,569,688,688,664,490,680,696,506,617,625,609,680,680,593,514,514,490,474,601,680,680,711,735,783,775,711,751,727,617,640,640,482,569,577,569,625,759,759,490,514,553,545,490,577,585,490,640,632,585,1162,1162,522,625,664,656,451,909,933,925,688,719,727,577,822,941,949,743,648,648,569,735,727,545,451,348,142,142,158,158,111], kn = KS.length, kcum = [], ktot = 0;
+/* ================= Kino's climb: the graph draws itself when you reach it =================
+   Real daily page views traced from their Jetpack stats (same data as the live case study), shown up to the busiest day: May 9, 2026. */
+var KS = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,8,0,8,0,8,8,0,8,32,40,40,40,119,126,71,87,87,40,79,111,103,47,71,87,87,87,103,95,63,87,95,71,47,71,71,55,71,103,103,55,71,71,40,47,55,63,79,71,63,63,71,71,63,87,87,87,71,79,79,71,63,71,71,63,63,55,47,47,40,47,47,55,55,55,55,55,55,71,71,63,55,71,63,63,71,71,63,63,63,71,63,71,71,47,87,95,55,79,79,79,55,63,71,63,95,103,79,55,63,63,63,47,55,55,47,71,71,47,63,71,71,40,71,71,71,79,87,79,40,79,79,40,79,79,63,47,71,63,47,55,63,55,40,55,55,55,71,71,63,87,87,150,150,142,142,87,134,134,95,79,87,79,47,111,119,95,95,111,103,103,103,111,95,237,245,190,40,71,103,103,71,79,71,71,103,103,63,134,134,63,71,87,95,71,63,63,55,95,119,119,55,103,111,87,87,87,79,47,87,95,55,79,87,79,71,103,134,119,87,87,79,87,103,103,87,134,229,292,403,427,292,285,419,419,182,443,451,364,364,277,261,261,656,664,269,277,277,261,253,285,277,237,237,198,198,316,324,300,245,862,877,767,735,925,925,704,877,893,783,988,1130,1115,482,711,783,775,909,988,972,490,1146,1146,783,688,1091,1091,498,870,862,759,996,1012,696,751,1336,1336,593,909,909,719,561,822,838,822,846,846,751,822,862,838,506,1304,1320,1202,1051,1075,996,577,585,545,648,1043,1043,806,688,767,941,933,767,893,1534,1621,1605,751,688,1178,1178,893,593,1067,1067,514,909,917,783,909,909,672,577,909,909,632,1447,1731,1731,727,1043,1051,941,893,909,901,806,877,877,791,585,609,498,482,482,466,213,372,372,253,364,553,664,751,1178,1170,909,1004,1051,1051,964,972,949,711,933,933,783,625,1913,1937], kn = KS.length, kcum = [], ktot = 0;
 KS.forEach(function(v){ ktot += v; kcum.push(ktot); });
 (function(){
   var line = '', i;
@@ -1798,9 +1504,9 @@ function kcSet(p){
   var k = Math.round(p * (kn - 1));
   kcData.style.clipPath = 'inset(0 ' + ((1 - p) * 100).toFixed(2) + '% 0 0)';
   kcTip.style.left = (p * 100) + '%'; kcTip.style.top = ((380 - KS[k] * .15) / 4) + '%';
-  var v = p > .997 ? 304800 : 304800 * kcum[k] / ktot;
-  kcCount.textContent = v < 1000 ? String(Math.round(v)) : (v / 1000).toFixed(1) + 'K';
-  var dd = new Date(2024, 0, 1 + Math.round(k / (kn - 1) * 1071)); kcDate.textContent = MON[dd.getMonth()] + ' ' + dd.getFullYear();
+  var v = 208000 * kcum[k] / ktot;
+  kcCount.textContent = v < 1000 ? String(Math.round(v)) : Math.round(v / 1000) + 'K';
+  var dd = new Date(2024, 0, 1 + Math.round(k / (kn - 1) * 859)); kcDate.textContent = MON[dd.getMonth()] + ' ' + dd.getFullYear();
   var last = -1; kcNotes.forEach(function(n, i){ if (p >= parseFloat(n.dataset.at)) last = i; });
   kcNotes.forEach(function(n, i){ n.classList.toggle('on', flow ? i === last : i <= last); });
 }
@@ -1813,6 +1519,13 @@ function kcPlay(){
 if (reduce) root.classList.add('rm');
 kcSet(reduce || !('IntersectionObserver' in window) ? 1 : 0);
 
+/* ================= hero drawing: draws itself, lifts apart, leans with the pointer ================= */
+var xp = $('#xp');
+function xpPlay(){ xp.classList.add('go'); }
+if (matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce) $('#top').addEventListener('pointermove', function(e){
+  xp.style.setProperty('--mx', (e.clientX / innerWidth - .5).toFixed(3)); xp.style.setProperty('--my', (e.clientY / innerHeight - .5).toFixed(3));
+}, {passive:true});
+
 /* ================= sketch, layout, finished: plays once, then the three buttons work ================= */
 var mk = $('#mk'), mkT = [], mkUsed = false;
 function mkSet(s){ mk.dataset.s = s; $$('.mk-tabs button').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.s === String(s))); }); }
@@ -1822,19 +1535,6 @@ function mkPlay(){
   mkT = [setTimeout(function(){ mkSet(1); }, 3900), setTimeout(function(){ mkSet(2); }, 6400)];
 }
 if (!reduce && 'IntersectionObserver' in window){ mk.classList.add('wait'); mkSet(0); }
-
-/* ================= the offer video: loads only when someone presses play ================= */
-(function(){
-  var box = $('#vsl'), btn = $('.vsl-play', box), note = $('.vsl-note', box), d = box.dataset;
-  if (!d.src){ btn.disabled = true; btn.setAttribute('aria-label', 'Video coming soon'); return; }
-  note.remove(); if (d.poster) box.style.backgroundImage = 'url("' + d.poster + '")';
-  btn.addEventListener('click', function(){
-    var v = document.createElement('video'); v.controls = true; v.playsInline = true; v.src = d.src; if (d.poster) v.poster = d.poster;
-    if (d.captions){ var t = document.createElement('track'); t.kind = 'captions'; t.srclang = 'en'; t.label = 'English'; t.src = d.captions; t.default = true; v.appendChild(t); }
-    btn.replaceWith(v); v.focus({preventScroll:true}); v.play().catch(function(){});
-    if (window.owsTrack) owsTrack('video_start', {video_title:'offer'});
-  });
-})();
 
 /* ================= sideways rows in the flow layout: drag with a mouse (touch already swipes) ================= */
 [$('#msites'), tl].forEach(function(el){
@@ -1904,7 +1604,7 @@ function ready(){
   if (navE && navE.type === 'back_forward' && saved && saved.w === innerWidth){ backTo = saved; goBackTo(); setTimeout(backDone, 4000); } /* back from a demo site: same spot */
   else if (hashEl && scrollY < 5) goTo(hashEl, true);
   var p = $('#pre'); p.classList.add('out'); setTimeout(function(){ p.remove(); }, 800);
-  startReveals();
+  startReveals(); xpPlay();
 }
 /* also the sideways row of demos on phones; repeated once late fonts have changed the page height */
 /* the browser's own place-keeping is off meanwhile: it would add the height change of late fonts on top */

@@ -249,6 +249,7 @@ main{position:relative}
 .meter .commute{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--cool);box-shadow:0 0 10px var(--cool)}
 .meter .commute span{position:absolute;top:6px;left:8px;white-space:nowrap;font-size:9px;color:var(--cool)}
 .meter b{position:absolute;right:14px;top:50%;transform:translateY(-50%);font:700 22px var(--disp);color:var(--ink)}
+@media (max-width:600px){.meter .commute span{display:none}.evRead::after{content:"White line: a week of commuting, 250 km";display:block;margin-top:6px}}
 .meter__on{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--w,0%)) 0 0)}
 .meter .meter__on b,.meter .meter__on .commute span{color:var(--bg)}
 .meter .meter__on .commute{background:none;box-shadow:none}
@@ -608,6 +609,8 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
 @media (max-width:860px){.own{grid-template-columns:1fr}.own .ph.por{aspect-ratio:4/4.2;max-width:460px}}
 @media (max-width:420px){.crew{grid-template-columns:96px minmax(0,1fr);gap:14px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+/* the "want this" link is easy to tap */
+.concept>a{position:relative}.concept>a::after{content:"";position:absolute;inset:-15px -14px}
 </style>
 </head>
 <body>
@@ -615,7 +618,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
 
 <div class="concept" role="note" aria-label="Concept site notice">
   <p><span class="concept__dot" aria-hidden="true"></span><span class="concept__tag">Concept</span><span class="concept__long"><span class="cb1">A one-page website designed by Ottawa Web SEO for Ottawa electricians. </span>Brightwire Electric is not a real company.</span><span class="concept__short">Concept site by Ottawa Web SEO</span></p>
-  <a href="/preview-bkau8dt7/#top"><span class="concept__long">Want this for your business? →</span><span class="concept__short">Want this? →</span></a>
+  <a href="/preview-bkau8dt7/#start"><span class="concept__long">Want this for your business? →</span><span class="concept__short">Want this? →</span></a>
 </div>
 
 <header class="nav">
@@ -732,7 +735,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
         <h3 id="qqThanks">Got it.</h3>
         <ul class="qq__next" id="qqNext"></ul>
         <dl class="qq__recap" id="qqRecap"></dl>
-        <p class="qq__demo">This is a demo site by Ottawa Web SEO. Nothing was sent. <a href="/preview-bkau8dt7/#top">Want one like it for your business? →</a></p>
+        <p class="qq__demo">This is a demo site by Ottawa Web SEO. Nothing was sent. <a href="/preview-bkau8dt7/#start">Want one like it for your business? →</a></p>
         <button type="button" class="qq__again" id="qqAgain">Start another</button>
       </div>
     </div>
@@ -1273,7 +1276,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
     buildTraces();
     de.classList.add('loaded');
     if (!motion) { power(true, false); }
-    else setTimeout(() => { if (!on && !swUsed) power(true, false); }, 4500);
+    else setTimeout(() => { if (!on && !swUsed) power(true, false); }, 1600);
   });
   addEventListener('load', () => { rebuild(); fonts.then(rebuild); }, { once: true });
   let rz; const rebuild = () => { clearTimeout(rz); rz = setTimeout(buildTraces, 180); };

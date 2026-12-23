@@ -49,7 +49,9 @@ var css = '.ck{position:fixed;z-index:46;left:clamp(20px,4vw,72px);bottom:16px;w
  + '.ck button:hover,.ck button:focus-visible{background:#EDE6DA;border-color:#EDE6DA;color:#0D0C0B}.ck button:active{transform:scale(.97)}'
  + '.ck :focus-visible{outline:1.5px solid #C9A25B;outline-offset:3px}'
  + 'html[data-ck] .minimap{opacity:0}'
- + '@media(max-width:1180px){html[data-ck] .follow{bottom:calc(var(--ck) + 28px)}}'
+ + 'html[data-ck] .follow{bottom:calc(var(--ck) + 18px)}@media(max-width:640px){html[data-ck] .follow{bottom:calc(var(--ck) + 28px)}}'
+ /* anything wider than a phone: one slim line along the bottom, so it never sits on the headline or the price */
+ + '@media(min-width:641px){.ck{left:0;right:0;bottom:0;width:auto;display:flex;align-items:center;gap:8px 24px;padding:7px clamp(20px,4vw,72px);border-width:1px 0 0;border-radius:0}.ck h2{font-size:21px;margin:0;white-space:nowrap}.ck p{flex:1}.ck div{margin:0;flex:none}.ck button{white-space:nowrap}}'
  + '@media(max-width:640px){.ck{left:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:16px 18px 18px}.ck h2{font-size:22px;margin-bottom:4px}.ck p{font-size:13px}.ck div{margin-top:12px}}'
  + '@media(prefers-reduced-motion:reduce){.ck,.ck.on{transition:none;transform:none}}';
 
@@ -59,7 +61,7 @@ function build(){
   bar.innerHTML = '<h2 id="ckH">Can we count this visit?</h2><p><span></span> <a href="/preview-bkau8dt7/privacy/#cookies">Privacy</a></p><div><button type="button">No thanks</button><button type="button">Yes, that\'s fine</button></div>';
   var b = bar.querySelectorAll('button');
   b[0].addEventListener('click', function(){ choose(false); }); b[1].addEventListener('click', function(){ choose(true); });
-  doc.body.appendChild(bar);
+  var skip = doc.getElementById('skip'); if (skip) skip.after(bar); else doc.body.prepend(bar);
 }
 function ask(from){
   if (!bar) build();

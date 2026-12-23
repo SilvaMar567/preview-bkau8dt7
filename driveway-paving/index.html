@@ -250,7 +250,7 @@ input[type=range]::-moz-range-thumb{width:14px;height:28px;background:var(--yel)
 .out .area small{font:500 11px var(--mono);letter-spacing:.12em;margin-left:6px}
 .out .rng{font:800 clamp(34px,3.6vw,56px)/.9 var(--disp);text-align:right;font-variant-numeric:tabular-nums}
 .out .rng small{display:block;font:500 10px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-top:8px}
-.days{margin-top:14px;display:flex;justify-content:space-between;color:var(--mut)}
+.days{margin-top:14px;display:flex;flex-wrap:wrap;gap:4px 18px;justify-content:space-between;color:var(--mut)}
 .contact{margin-top:24px;padding-top:22px;border-top:6px solid var(--asph);display:grid;grid-template-columns:1fr 1fr auto;gap:14px;align-items:end}
 .field{display:grid;gap:6px;min-width:0}
 .field input{width:100%;min-width:0}
@@ -354,7 +354,7 @@ input[type=range]::-moz-range-thumb{width:14px;height:28px;background:var(--yel)
 
 /* ===== CTA ===== */
 .cta{background:var(--yel);color:var(--asph);padding:clamp(80px,12vw,180px) var(--pad);position:relative;overflow:hidden}
-.cta h2{font:800 clamp(72px,16vw,300px)/.8 var(--disp);text-transform:uppercase;letter-spacing:-.01em;padding-top:.08em}
+.cta h2{font:800 clamp(72px,16vw,300px)/.86 var(--disp);text-transform:uppercase;letter-spacing:-.01em;padding-top:.08em}
 .cta>.lbl{display:block;margin-bottom:22px}
 .cta__row{display:flex;flex-wrap:wrap;align-items:center;gap:24px 40px;margin-top:40px;border-top:2px solid var(--asph);padding-top:24px}
 .cta .tel{font:800 clamp(32px,4vw,64px)/1 var(--disp)}
@@ -362,7 +362,7 @@ input[type=range]::-moz-range-thumb{width:14px;height:28px;background:var(--yel)
 .cta .btn::before{background:var(--off)}
 .cta .btn:hover,.cta .btn:focus-visible{color:var(--asph)}
 .cta .stripe{position:absolute;right:0;top:0;bottom:0;width:clamp(40px,8vw,120px);background:repeating-linear-gradient(-45deg,var(--asph) 0 22px,var(--yel) 22px 44px)}
-@media (max-width:760px){.cta .stripe{width:28px}}
+@media (max-width:760px){.cta .stripe{left:0;right:0;top:0;bottom:auto;width:auto;height:18px}}
 
 footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size:14px}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
@@ -597,6 +597,8 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
 .sticky.show{transform:none}
 @media (max-width:767px){.hero__bot{bottom:calc(76px + env(safe-area-inset-bottom))}.sticky{display:grid}footer{padding-bottom:calc(94px + env(safe-area-inset-bottom))}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+/* the "want this" link is easy to tap */
+.concept>a{position:relative}.concept>a::after{content:"";position:absolute;inset:-15px -14px}
 </style>
 </head>
 <body>
@@ -604,7 +606,7 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
 
 <div class="concept" role="note" aria-label="Concept site notice">
   <p><span class="concept__dot" aria-hidden="true"></span><span class="concept__tag">Concept</span><span class="concept__long">A one-page website designed by Ottawa Web SEO for Ottawa driveway pavers. Blackline Paving is not a real company.</span><span class="concept__short">Concept site by Ottawa Web SEO</span></p>
-  <a href="/preview-bkau8dt7/#top"><span class="concept__long">Want this for your business? →</span><span class="concept__short">Want this? →</span></a>
+  <a href="/preview-bkau8dt7/#start"><span class="concept__long">Want this for your business? →</span><span class="concept__short">Want this? →</span></a>
 </div>
 
 <header class="nav">
@@ -706,7 +708,7 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
           <li>You get a written price the same day. That's the price on the bill.</li>
         </ol>
         <dl class="qq__recap" id="qRecap"></dl>
-        <p class="demo">This is a demo site by Ottawa Web SEO. Nothing was sent. Want one like it for your business? <a href="/preview-bkau8dt7/#top">See how →</a></p>
+        <p class="demo">This is a demo site by Ottawa Web SEO. Nothing was sent. Want one like it for your business? <a href="/preview-bkau8dt7/#start">See how →</a></p>
       </div>
     </div>
     <p class="qq__err" id="qErr" aria-live="polite"></p>
@@ -982,7 +984,7 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
         <p class="lbl" style="color:var(--yel)">Received · just now</p>
         <h4 id="sentH">Got it.</h4>
         <p id="sentP" style="color:rgba(244,244,240,.8);font-size:15px;margin-bottom:12px">Nick calls you within the hour from (613) 555-0167 to book the on-site measure.</p>
-        <p class="demo">This is a demo site by Ottawa Web SEO. Nothing was sent. Want one like it for your business? <a href="/preview-bkau8dt7/#top">See how →</a></p>
+        <p class="demo">This is a demo site by Ottawa Web SEO. Nothing was sent. Want one like it for your business? <a href="/preview-bkau8dt7/#start">See how →</a></p>
       </div>
     </div>
   </div>

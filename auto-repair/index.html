@@ -654,6 +654,8 @@ body{transition:none}
 .phm__t{font:700 22px/1 var(--f-d);letter-spacing:.02em}
 @media (max-width:620px){.nav .btn{display:none}}
 @media (max-width:1000px){.hd{position:sticky;top:0;z-index:45;padding-top:9px;padding-bottom:9px;transition:transform .45s var(--ease)}.hd.hide{transform:translateY(-101%)}}
+/* the "want this" link is easy to tap */
+.cbar>a{position:relative}.cbar>a::after{content:"";position:absolute;inset:-15px -14px}
 </style>
 </head>
 <body>
@@ -661,7 +663,7 @@ body{transition:none}
 
 <div class="cbar" role="note">
   <div class="cbar-l"><i class="cdot"></i><span class="clab">Concept</span><span class="cl">A one-page website designed by Ottawa Web SEO for Ottawa auto repair shops. Torque House is not a real company.</span><span class="cs">Concept site by Ottawa Web SEO</span></div>
-  <a href="/preview-bkau8dt7/#top"><span class="cl">Want this for your business? →</span><span class="cs">Want this? →</span></a>
+  <a href="/preview-bkau8dt7/#start"><span class="cl">Want this for your business? →</span><span class="cs">Want this? →</span></a>
 </div>
 
 <header class="hd">
@@ -756,7 +758,7 @@ body{transition:none}
           <div class="slots" id="qSlots"></div>
           <div class="qrec" id="qRec"></div>
           <div class="qdone"><a class="qmore" id="qBook" href="#book">Rather pick the day yourself? Book a bay →</a><button type="button" class="qedit" id="qEdit">Change my answers</button></div>
-          <p class="demo">This is a demo site by Ottawa Web SEO. Want one like it for your business? <a href="/preview-bkau8dt7/#top">See how →</a></p>
+          <p class="demo">This is a demo site by Ottawa Web SEO. Want one like it for your business? <a href="/preview-bkau8dt7/#start">See how →</a></p>
         </div>
       </div>
       <p class="qerr" id="qErr" role="alert"></p>

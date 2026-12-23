@@ -615,6 +615,8 @@ main{background:var(--page)}
   .js [data-ph] img{transform:none!important}
   [data-wipe]{clip-path:none!important}
 }
+/* the "want this" link is easy to tap */
+.cbar>a{position:relative}.cbar>a::after{content:"";position:absolute;inset:-15px -14px}
 </style>
 </head>
 <body>
@@ -622,7 +624,7 @@ main{background:var(--page)}
 
 <div class="cbar" role="note">
   <p><span class="cdot" aria-hidden="true"></span><span class="ctag">Concept</span><span class="cfull">A one-page website designed by Ottawa Web SEO for Ottawa plumbers. Copperline Plumbing is not a real company.</span><span class="cshort">Concept site by Ottawa Web SEO</span></p>
-  <a href="/preview-bkau8dt7/#top"><span class="cfull">Want this for your business? →</span><span class="cshort">Want this? →</span></a>
+  <a href="/preview-bkau8dt7/#start"><span class="cfull">Want this for your business? →</span><span class="cshort">Want this? →</span></a>
 </div>
 
 <header class="hdr" id="hdr">
@@ -728,7 +730,7 @@ main{background:var(--page)}
             <a class="qd-tel" href="tel:+16135550119">(613) 555-0119</a>
             <dl class="qd-recap" id="qdRecap"></dl>
             <button class="qc-back qd-again" type="button" id="qcAgain">← Change my answers</button>
-            <p class="qd-demo">This is a demo site by Ottawa Web SEO. <a href="/preview-bkau8dt7/#top">Want one like it for your business? →</a></p>
+            <p class="qd-demo">This is a demo site by Ottawa Web SEO. <a href="/preview-bkau8dt7/#start">Want one like it for your business? →</a></p>
           </div>
         </div>
         <p class="qc-err" id="qcErr" aria-live="polite"></p>
@@ -872,7 +874,7 @@ main{background:var(--page)}
           </form>
           <p class="qc-err" id="bkErr" aria-live="polite"></p>
           <p class="rate bk-rate" aria-label="Rated 4.9 out of 5 from 212 Google reviews (example)"><span class="st" aria-hidden="true">★★★★★</span><b>4.9</b><span>· 212 Google reviews</span><span class="tag">Example</span></p>
-          <div class="sent" id="bkSent" role="status" tabindex="-1"><span class="mono">Booked · we'll confirm by phone</span><b id="bkH">Got it.</b><span id="bkSum"></span><p class="qd-demo">This is a demo site by Ottawa Web SEO. <a href="/preview-bkau8dt7/#top">Want one like it for your business? →</a></p></div>
+          <div class="sent" id="bkSent" role="status" tabindex="-1"><span class="mono">Booked · we'll confirm by phone</span><b id="bkH">Got it.</b><span id="bkSum"></span><p class="qd-demo">This is a demo site by Ottawa Web SEO. <a href="/preview-bkau8dt7/#start">Want one like it for your business? →</a></p></div>
         </div>
       </div>
     </div>

@@ -27,7 +27,7 @@
 <link rel="preload" as="image" href="assets/hero.jpg" imagesrcset="assets/m/hero-1280.jpg 1280w, assets/m/hero-1800.jpg 1800w, assets/hero.jpg 2560w" imagesizes="(max-width:600px) 144vw, (max-width:1000px) 105vw, 107vw">
 <style>
 :root{
-  --bk:#050505; --b2:#0B0B0C; --b3:#121214; --ch:#E8E8E4; --mu:#7C7C78; --ac:#9FB8C8;
+  --bk:#050505; --b2:#0B0B0C; --b3:#121214; --ch:#E8E8E4; --mu:#9A9A95; --ac:#9FB8C8;
   --hair:rgba(232,232,228,.12); --hair2:rgba(232,232,228,.24);
   --f-d:'Syncopate',system-ui,sans-serif; --f-t:'Inter',system-ui,sans-serif; --f-m:'JetBrains Mono',ui-monospace,monospace;
   --s1:8px; --s2:16px; --s3:24px; --s4:40px; --s5:64px; --s6:104px; --s7:168px;
@@ -406,6 +406,7 @@ body{background-color:#050505}
 .chip:hover{border-color:var(--ch);color:#fff}
 .chip:active{background:rgba(232,232,228,.16)}
 .chip[aria-pressed="true"]{background:var(--ch);color:var(--bk);border-color:var(--ch)}
+.qprice{margin:0 0 14px;font-size:14px;line-height:1.45;color:rgba(232,232,228,.78)}.qprice b{color:var(--ac)}.qw{grid-column:1/-1}
 .qfs{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
 .qf{display:block;min-width:0}
 .qf .mono{display:block;font-size:9.5px;margin-bottom:2px}
@@ -503,6 +504,7 @@ body{background-color:#050505}
 .ba-cap b{font:700 12px/1.4 var(--f-d);letter-spacing:.12em;text-transform:uppercase;color:var(--ch);margin-right:10px}
 
 /* credentials strip */
+.bpick{display:flex;gap:10px;align-items:center;font-size:14px;color:rgba(232,232,228,.8);cursor:pointer}.bpick input{width:20px;height:20px;accent-color:var(--ac);flex:none}
 .creds-h{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:var(--s6)}
 .creds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:14px 0 0;padding:0;border-top:1px solid var(--hair2);border-bottom:1px solid var(--hair)}
 .creds li{list-style:none;padding:22px 18px 22px 0}
@@ -652,7 +654,7 @@ body{background-color:#050505}
   <div class="h-copy">
     <span class="mono" data-rv>Ottawa · Paint correction &amp; ceramic studio</span>
     <h1 id="h1"><span class="ln"><span>Showroom finish.</span></span><span class="ln"><span class="soft">Every time.</span></span></h1>
-    <p data-rv>Machine polishing that takes out the swirl marks a car wash put in, then a coating that keeps it that way through salt season. One car in the bay at a time.</p>
+    <p data-rv>Machine polishing that takes out the swirl marks a car wash put in, then a coating that keeps it that way through salt season. We clean interiors too, from $189, and pick up most cars for free.</p>
     <div class="h-stats" data-rv><span class="mono">Bay temp<b>18°C all year</b></span><span class="mono">Lighting<b>CRI 95+ tunnel</b></span><span class="mono">Cars a day<b>One</b></span></div>
     <div class="h-cta" data-rv><a class="btn" href="#correct">Polish the panel ↓</a></div>
   </div>
@@ -667,6 +669,9 @@ body{background-color:#050505}
           <button type="button" class="chip" aria-pressed="false">Ceramic coating</button>
           <button type="button" class="chip" aria-pressed="false">Gloss reset</button>
           <button type="button" class="chip" aria-pressed="false">Interior</button>
+          <button type="button" class="chip" aria-pressed="false">Sale prep</button>
+          <button type="button" class="chip" aria-pressed="false">Protection film</button>
+          <button type="button" class="chip" aria-pressed="false">Scratch or lease return</button>
           <button type="button" class="chip" aria-pressed="false">Not sure, advise me</button>
         </div>
       </fieldset>
@@ -683,15 +688,18 @@ body{background-color:#050505}
           <button type="button" class="chip" aria-pressed="false">Daily driver</button>
           <button type="button" class="chip" aria-pressed="false">Weekend car</button>
           <button type="button" class="chip" aria-pressed="false">New car</button>
+          <button type="button" class="chip" aria-pressed="false">Several cars</button>
         </div>
       </fieldset>
       <fieldset class="qs" data-step="3" hidden>
         <legend class="qq">Where do we send it?</legend>
+        <p class="qprice" id="qPrice"></p>
         <div class="qfs">
           <label class="qf"><span class="mono">First name</span><input class="qi" id="qName" name="given-name" autocomplete="given-name" placeholder="Alex" aria-describedby="qNameE"><span class="qe" id="qNameE" aria-live="polite"></span></label>
           <label class="qf"><span class="mono">Phone</span><input class="qi" id="qPhone" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="613 555 0100" aria-describedby="qPhoneE"><span class="qe" id="qPhoneE" aria-live="polite"></span></label>
           <label class="qf"><span class="mono">Postal code or area</span><input class="qi" id="qArea" name="postal-code" autocomplete="postal-code" placeholder="K2P or Westboro" aria-describedby="qAreaE"><span class="qe" id="qAreaE" aria-live="polite"></span></label>
           <label class="qf"><span class="mono">Email <em>· optional</em></span><input class="qi" id="qEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com" aria-describedby="qEmailE"><span class="qe" id="qEmailE" aria-live="polite"></span></label>
+          <label class="qf qw"><span class="mono">Anything else? <em>· optional</em></span><input class="qi" id="qNote" maxlength="300" placeholder="Dog hair, pick-up downtown"></label>
         </div>
       </fieldset>
       <p class="qerr" id="qErr" aria-live="polite"></p>
@@ -729,7 +737,7 @@ body{background-color:#050505}
   </div>
   <div class="wrap split">
     <p><span class="mono" style="display:block;margin-bottom:10px">How much paint we take</span>A typical clear coat is 35 to 50 microns, thinner than a sheet of paper. A full correction removes about 2 to 5 of them. We measure every panel with a paint-depth gauge before the polisher touches it.</p>
-    <p><span class="mono" style="display:block;margin-bottom:10px">What it can't fix</span>If a scratch catches your fingernail, it's through the clear coat. Polishing makes it less visible, not gone. We'll tell you that before we start, not after.</p>
+    <p><span class="mono" style="display:block;margin-bottom:10px">What it can't fix</span>If a scratch catches your fingernail, it's through the clear coat. Polishing makes it less visible, not gone. We'll tell you that before we start, not after. One door or panel polished on its own is $149. Rust, dents and repainting are work for a body shop.</p>
   </div>
 </section>
 
@@ -746,7 +754,7 @@ body{background-color:#050505}
       </div>
     </div>
     <div class="pk" id="pk"></div>
-    <div class="pk-foot"><span class="ex">Example pricing</span><span class="mono">Select a package, then pick a day below</span><div class="cta-r" style="align-items:flex-end"><a class="btn" href="#book">Book this <span class="ar">→</span></a><span class="rline"><b>4.9</b><span class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>186 Google reviews</span><span class="ex">Example</span></span></div></div>
+    <div class="pk-foot"><span class="ex">Example pricing</span><span class="mono">Select a package, then pick a day below. Company cars: monthly plan from $109 a car</span><div class="cta-r" style="align-items:flex-end"><a class="btn" href="#book">Book this <span class="ar">→</span></a><span class="rline"><b>4.9</b><span class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>186 Google reviews</span><span class="ex">Example</span></span></div></div>
   </div>
 </section>
 
@@ -764,7 +772,7 @@ body{background-color:#050505}
         <li>Resists bird droppings and sap etching for longer</li>
       </ul></div>
       <div class="no"><h4>What it doesn't</h4><ul>
-        <li>Stop rock chips or door dings (that's paint protection film)</li>
+        <li>Stop rock chips (that takes protection film, which we fit from $899)</li>
         <li>Make the car self-cleaning</li>
         <li>Survive automatic brush washes for long</li>
         <li>Hide swirls: the paint has to be corrected first</li>
@@ -817,7 +825,7 @@ body{background-color:#050505}
   <div class="wrap"><div class="sh"><div><span class="mono">06 — Recent work</span><h2 id="wk-h">Out of the bay.</h2></div><span class="mono">Scroll · or swipe →</span></div></div>
   <div class="reel-wrap" id="reelWrap" tabindex="0" role="region" aria-label="Recent work photos. Drag, or use the arrow keys.">
     <div class="reel" id="reel">
-      <figure class="slide w1"><div class="ph" data-cap="PHOTO · work-01.jpg"><div class="gl"></div><img src="assets/work-01.jpg" srcset="assets/m/work-01-640.jpg 640w, assets/m/work-01-960.jpg 960w, assets/m/work-01-1400.jpg 1400w, assets/work-01.jpg 1800w" sizes="(max-width:600px) 136vw, (max-width:1000px) 93vw, 75vw" alt="Black coupe hood reflecting overhead lights after correction" loading="lazy" onerror="this.remove()"></div><figcaption><span><b>Black coupe</b>Rockcliffe Park · Stage 2 + 7-yr ceramic</span><span class="mono">01</span></figcaption></figure>
+      <figure class="slide w1"><div class="ph" data-cap="PHOTO · work-01.jpg"><div class="gl"></div><img src="assets/work-01.jpg" srcset="assets/m/work-01-640.jpg 640w, assets/m/work-01-960.jpg 960w, assets/m/work-01-1400.jpg 1400w, assets/work-01.jpg 1800w" sizes="(max-width:600px) 136vw, (max-width:1000px) 93vw, 75vw" alt="Black coupe hood reflecting overhead lights after correction" loading="lazy" onerror="this.remove()"></div><figcaption><span><b>Black coupe</b>Rockcliffe Park · Stage 2, front film + 7-yr ceramic</span><span class="mono">01</span></figcaption></figure>
       <figure class="slide w2 lift"><div class="ph" data-cap="PHOTO · process-polish.jpg"><div class="gl"></div><img src="assets/process-polish.jpg" srcset="assets/m/process-polish-640.jpg 640w, assets/m/process-polish-960.jpg 960w, assets/process-polish.jpg 1200w" sizes="(max-width:600px) 61vw, (max-width:1000px) 41vw, 33vw" alt="Gloved hands running a dual-action polisher across a black door, half corrected and half swirled" loading="lazy" onerror="this.remove()"></div><figcaption><span><b>50/50 test</b>Westboro · Halfway through Stage 1</span><span class="mono">02</span></figcaption></figure>
       <figure class="slide w3"><div class="ph" data-cap="PHOTO · work-03.jpg"><div class="gl"></div><img src="assets/work-03.jpg" srcset="assets/m/work-03-640.jpg 640w, assets/m/work-03-960.jpg 960w, assets/m/work-03-1400.jpg 1400w, assets/work-03.jpg 1800w" sizes="(max-width:600px) 121vw, (max-width:1000px) 82vw, 45vw" alt="Grey SUV beading water after a ceramic coating" loading="lazy" onerror="this.remove()"></div><figcaption><span><b>Grey SUV</b>Kanata · Gloss Reset + 3-yr ceramic</span><span class="mono">03</span></figcaption></figure>
       <figure class="slide w2"><div class="ph" data-cap="PHOTO · work-04.jpg"><div class="gl"></div><img src="assets/work-04.jpg" srcset="assets/m/work-04-640.jpg 640w, assets/m/work-04-960.jpg 960w, assets/work-04.jpg 1200w" sizes="(max-width:600px) 61vw, (max-width:1000px) 41vw, 33vw" alt="Pickup truck tailgate glossy under studio lights" loading="lazy" onerror="this.remove()"></div><figcaption><span><b>Pickup</b>Greely · Stage 1, salt season prep</span><span class="mono">04</span></figcaption></figure>
@@ -863,6 +871,7 @@ body{background-color:#050505}
         <div><dt>Time in bay</dt><dd id="sD">1 day</dd></div>
         <div><dt>Drop-off</dt><dd id="sDay">Pick a day</dd></div>
         <div class="tot"><span class="mono">Total, before tax</span><b id="sT">$599</b></div>
+        <div><dt>With HST</dt><dd id="sH">$677</dd></div>
       </dl>
       <div>
         <div class="selrow">
@@ -877,6 +886,8 @@ body{background-color:#050505}
           <label class="sr" for="bn">Name</label><input class="inp" id="bn" placeholder="Name" autocomplete="name">
           <label class="sr" for="bp">Phone</label><input class="inp" id="bp" type="tel" placeholder="Phone" autocomplete="tel">
           <label class="sr" for="bc">Car</label><input class="inp full" id="bc" placeholder="Year, make, colour (e.g. 2021 black coupe)">
+          <label class="sr" for="bnote">Notes, optional</label><input class="inp full" id="bnote" maxlength="300" placeholder="Notes, optional (dog hair, pick-up address)">
+          <label class="full bpick"><input type="checkbox" id="bpick"> Pick up my car at 8:00 (free in the pickup zone)</label>
           <p class="bkerr" id="bkErr" role="alert"></p>
           <div class="cta-r full"><button class="btn fill" type="submit">Request this day <span class="ar">→</span></button><span class="rline"><b>4.9</b><span class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>186 Google reviews</span><span class="ex">Example</span></span></div>
         </div>
@@ -886,7 +897,7 @@ body{background-color:#050505}
     <div class="creds-h"><span class="mono">Covered, start to finish</span><span class="ex">Example</span></div>
     <ul class="creds">
       <li><b>Insured in our care</b><span>$2M garage liability, keys to keys</span></li>
-      <li><b>Certified coating installer</b><span>Manufacturer-trained, cert #0000000</span></li>
+      <li><b>Certified coating installer</b><span>Trained by the coating maker, certificate on request</span></li>
       <li><b>Coating warranty</b><span>Registered in your name</span></li>
       <li><b>Paint readings on paper</b><span>Every panel, before and after</span></li>
       <li><b>First-winter check</b><span>Free, booked at hand-over</span></li>
@@ -902,15 +913,23 @@ body{background-color:#050505}
       <details><summary>Will polishing remove every scratch?<i></i></summary><div class="a"><p>Swirls, haze and light scratches, yes. Anything deep enough to catch a fingernail is through the clear coat; we can soften it, but chasing it would thin the paint too much. We'll show you which is which at inspection.</p></div></details>
       <details><summary>Can you work on cars in January?<i></i></summary><div class="a"><p>Yes. The bay is heated and the car comes in to thaw and dry first. Winter is actually a good time for a Gloss Reset to get the salt film off.</p></div></details>
       <details><summary>How do I wash it afterwards?<i></i></summary><div class="a"><p>Two buckets, a pH-neutral soap, a clean mitt, and a soft drying towel. Touchless washes are fine in a pinch. We'll give you a one-page card at hand-over.</p></div></details>
-      <details><summary>Do you do paint protection film?<i></i></summary><div class="a"><p>Yes, front ends and high-impact areas. It's quoted separately after we see the car, since coverage varies so much.</p></div></details>
+      <details><summary>Do you do paint protection film?<i></i></summary><div class="a"><p>Yes, front ends and high-impact areas. A full front (bumper, hood, fenders, mirrors) usually runs $1,899 to $2,499. A partial front starts at $899. We confirm the price after we see the car, and we polish the paint before the film goes on.</p></div></details>
       <details><summary>Do I need to book far ahead?<i></i></summary><div class="a"><p>Spring fills first. The calendar above shows at least the next ten days; if nothing fits, call and we'll find a slot.</p></div></details>
+      <details><summary>Can you get dog hair, spills and smells out?<i></i></summary><div class="a"><p>Usually, yes. The Interior package covers hair, crumbs and most stains. Spilled milk often soaks under the carpet, so the $60 smell treatment goes there too. If a smell won't come out completely, we'll tell you when we see it.</p></div></details>
+      <details><summary>My car is brand new. Does it need polishing first?<i></i></summary><div class="a"><p>Often just a light pass. New cars pick up fine marks from transport and dealer washes. We look at it under the light, and if Stage 1 isn't needed, we take $200 off the ceramic price.</p></div></details>
+      <details><summary>Can you fix a deep scratch, a dent or rust?<i></i></summary><div class="a"><p>A touch-up on a deep scratch starts at $149 and makes it hard to spot, not invisible. Repainting a door, dents and rust are body shop work. Send a photo and we'll tell you honestly which one you need.</p></div></details>
+      <details><summary>I'm returning a leased car. What should I do?<i></i></summary><div class="a"><p>Come a week or two before the return. We check it against the usual wear rules: light scratches and stains are often worth fixing, and some marks don't matter. Most lease returns cost $250 to $450 here. The leasing company decides what it charges, so we can't promise the result.</p></div></details>
+      <details><summary>Do you pick up downtown, or come to my garage?<i></i></summary><div class="a"><p>We pick the car up and bring it back, free inside the pickup zone on the map, which includes downtown. We're insured to drive it, and we photograph it with you at hand-over. The work itself happens in our bay, because we need the light, the heat and clean air.</p></div></details>
+      <details><summary>Do you do company cars?<i></i></summary><div class="a"><p>Yes. For three cars or more, we set a regular day and send one invoice a month. An inside and outside clean starts at $109 a car. Choose “Several cars” in the form.</p></div></details>
+      <details><summary>Can I buy a gift card?<i></i></summary><div class="a"><p>Yes, for any amount or any package. Call or email and we send it the same working day, ready to print. It doesn't expire.</p></div></details>
+      <details><summary>How do I pay, and is there a deposit?<i></i></summary><div class="a"><p>You pay when you pick up the car, by card, e-Transfer or cash. Ceramic and film jobs need a $200 deposit, which you get back if you cancel two days ahead.</p></div></details>
     </div>
   </div>
 </section>
 
 <section id="area" class="sec" aria-labelledby="ar-h" data-bg="#0A0D11">
   <div class="wrap">
-    <div class="sh"><div><span class="mono">11 — Where we work</span><h2 id="ar-h">We'll come<br>get the car.</h2></div><p class="lede">Drop it at the bay, or we pick it up at 8:00 and bring it back cured. Each dot is a recent job: hover, tap or tab through them.</p></div>
+    <div class="sh"><div><span class="mono">11 — Where we work</span><h2 id="ar-h">We'll come<br>get the car.</h2></div><p class="lede">Drop it at the bay, or we pick it up at 8:00 and bring it back when it's done, free inside the dashed line. In a condo, meet us at the garage door or leave the key with the concierge. Each dot is a recent job: hover, tap or tab through them.</p></div>
     <div class="map-g">
       <div class="map pre" id="map">
         <svg viewBox="0 0 1000 640" role="group" aria-label="Map of Ottawa with recent Mirror Lab jobs">
@@ -981,7 +1000,7 @@ body{background-color:#050505}
   <div class="wrap">
     <span class="mono">13 — Book</span>
     <h2 id="cl-h" style="margin-top:24px">See yourself<br>in the hood.</h2>
-    <div class="row"><p style="max-width:420px;color:rgba(232,232,228,.7)">Three taps for a price, or call. We'll confirm by phone, usually within the hour.</p><div class="cta-r"><div class="h-cta"><a class="btn fill" href="#quote" data-quote>Get a quote <span class="ar">→</span></a><a class="btn" href="tel:+16135550117">(613) 555-0117</a></div><span class="rline"><b>4.9</b><span class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>186 Google reviews</span><span class="ex">Example</span></span></div></div>
+    <div class="row"><p style="max-width:420px;color:rgba(232,232,228,.7)">Three taps for a price, or call. We'll confirm by phone, Tuesday to Saturday, 8 to 6.</p><div class="cta-r"><div class="h-cta"><a class="btn fill" href="#quote" data-quote>Get a quote <span class="ar">→</span></a><a class="btn" href="tel:+16135550117">(613) 555-0117</a></div><span class="rline"><b>4.9</b><span class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>186 Google reviews</span><span class="ex">Example</span></span></div></div>
   </div>
 </section>
 </main>
@@ -1207,7 +1226,9 @@ var PK=[
   {n:'Correction · Stage 1',d:'One polishing step. Removes most light swirls and brings back depth.',t:'1 day',days:1,p:[549,599,679,729]},
   {n:'Correction · Stage 2',d:'Cut, then refine. Deeper swirls and haze gone; the mirror look.',t:'2 days',days:2,p:[899,979,1099,1179],tag:'Most booked'},
   {n:'Ceramic · 3-year',d:'Stage 1 correction plus a 3-year rated coating, cured overnight.',t:'2 days',days:2,p:[1149,1249,1399,1499]},
-  {n:'Ceramic · 7-year',d:'Stage 2 correction plus a 7-year rated coating, wheels and glass included.',t:'3 days',days:3,p:[1899,2049,2299,2449]}
+  {n:'Ceramic · 7-year',d:'Stage 2 correction plus a 7-year rated coating, wheels and glass included.',t:'3 days',days:3,p:[1899,2049,2299,2449]},
+  {n:'Interior',d:'Seats and carpets shampooed, stains, crumbs and pet hair out, every surface wiped. Smell treatment is $60 more.',t:'5 hours',days:1,p:[189,199,219,239]},
+  {n:'Sale prep',d:'Hand wash, wax, tires, glass, and a vacuum and wipe inside. Ready for photos.',t:'3 hours',days:1,p:[189,199,229,259]}
 ];
 var sel={size:1,pkg:1,day:null};
 var pkEl=$('#pk');
@@ -1231,7 +1252,7 @@ function syncAll(){
   $('#bSize').value=sel.size; $('#bPkg').value=sel.pkg;
   var p=PK[sel.pkg];
   $('#sV').textContent=SIZES[sel.size]; $('#sP').textContent=p.n;
-  animTotal(p.p[sel.size]); movePill(); reopenBooking(); buildDays();
+  $('#sH').textContent='$'+Math.round(p.p[sel.size]*1.13).toLocaleString('en-CA');animTotal(p.p[sel.size]); movePill(); reopenBooking(); buildDays();
 }
 var totShown=0,totRaf=null;
 function animTotal(to){cancelAnimationFrame(totRaf);var from=totShown||to,st=performance.now(),d=RM?1:600;
@@ -1241,7 +1262,8 @@ $$('#pk .prow').forEach(function(b){b.addEventListener('click',function(){sel.pk
 $('#bSize').addEventListener('change',function(){sel.size=+this.value;animPrices();syncAll()});
 $('#bPkg').addEventListener('change',function(){sel.pkg=+this.value;syncAll()});
 var DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-function isTaken(d){var h=(d.getDate()*7+d.getMonth()*3)%10;return d.getDay()===0||d.getDay()===1||h<3}
+function isHol(d){var m=d.getMonth()+1,n=d.getDate();return (m===12&&(n===25||n===26))||(m===1&&n===1)||(m===7&&n===1)}
+function isTaken(d){if(isHol(d))return true;var h=(d.getDate()*7+d.getMonth()*3)%10;return d.getDay()===0||d.getDay()===1||h<3}
 // multi-day jobs need the following open days too (closed Sun/Mon count as curing days)
 function canDrop(d,need){if(isTaken(d))return false;for(var k=1;k<need;k++){var n=new Date(d.getFullYear(),d.getMonth(),d.getDate()+k);if(isTaken(n)&&n.getDay()>1)return false}return true}
 function dLabel(d){return DN[d.getDay()]+' '+MN[d.getMonth()]+' '+d.getDate()}
@@ -1255,7 +1277,7 @@ function buildDays(){
   var had=document.activeElement&&document.activeElement.classList.contains('day')?document.activeElement.dataset.k:null;
   list.forEach(function(d,i){
     var free=canDrop(d,need);
-    var key=d.toDateString(), on=sel.day===key&&free, closed=d.getDay()===0||d.getDay()===1;
+    var key=d.toDateString(), on=sel.day===key&&free, closed=d.getDay()===0||d.getDay()===1||isHol(d);
     out+='<button type="button" class="day" data-k="'+key+'" data-l="'+DN[d.getDay()]+' '+MN[d.getMonth()]+' '+d.getDate()+'" aria-pressed="'+on+'"'+(free?'':' disabled')+' aria-label="'+DN[d.getDay()]+' '+MN[d.getMonth()]+' '+d.getDate()+(free?'':(closed?', closed':', booked'))+'"><span class="w">'+DN[d.getDay()]+'</span><span class="dn">'+d.getDate()+'</span><span class="st">'+(free?(on?'Selected':'Open'):(closed?'Closed':'Booked'))+'</span></button>';
   });
   $('#days').innerHTML=out;
@@ -1314,7 +1336,7 @@ function curTick(){if(!FINE||RM)return;cx=lerp(cx,tx,.2);cy=lerp(cy,ty,.2);cur.s
 
 /* ================= QUICK QUOTE (hero bay ticket) ================= */
 var qc=$('#quote'), qStep=1, qDone=false, Q={job:null,veh:null,cond:null};
-var NEED={'Paint correction':2,'Ceramic coating':3,'Gloss reset':1,'Interior':1,'Not sure, advise me':1};
+var NEED={'Paint correction':2,'Ceramic coating':3,'Gloss reset':1,'Interior':1,'Sale prep':1,'Protection film':3,'Scratch or lease return':1,'Not sure, advise me':1};
 var esc=function(t){return String(t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
 function cardY(){return qc.getBoundingClientRect().top+window.scrollY-(innerWidth<768?20:130)}
 function fitCard(){ // a tall step or thank-you must never be cut off by the hero, and its first line must be on screen
@@ -1348,6 +1370,13 @@ Object.keys(QF).forEach(function(id){var el=$('#'+id);
   el.addEventListener('blur',function(){afterPress(function(){if(el.value.trim()||id==='qEmail')checkField(id,!!el.value.trim())})});
   el.addEventListener('input',function(){if(el.getAttribute('aria-invalid')==='true')checkField(id,true)});
 });
+var QP={'Paint correction':1,'Ceramic coating':3,'Gloss reset':0,'Interior':5,'Sale prep':6};
+function priceLine(){var i=QP[Q.job],s={'SUV':2,'Truck':3}[Q.veh]||1,h;
+  if(i!=null){var v=PK[i].p[s];h='From <b>$'+v.toLocaleString('en-CA')+'</b> for yours, about $'+Math.round(v*1.13).toLocaleString('en-CA')+' with HST.'}
+  else if(Q.job==='Protection film')h='A full front starts at <b>$1,899</b>, before HST.';
+  else if(Q.job==='Not sure, advise me')h='Looking at the car with you is free.';
+  else h='Looking at it is free. Small repairs start at <b>$149</b>, before HST.';
+  $('#qPrice').innerHTML=h+' We call back Tuesday to Saturday, 8 to 6.'}
 function firstOpen(need){
   var t=new Date();
   for(var i=1;i<40;i++){var d=new Date(t.getFullYear(),t.getMonth(),t.getDate()+i); if(canDrop(d,need))return d}
@@ -1357,7 +1386,7 @@ qc.addEventListener('submit',function(e){
   /* a quick double-click on Continue must never send a form the visitor has not seen yet */ 
   if(qStep===3&&performance.now()-q3At<600)return;
   if(qStep===1){if(!Q.job){$('#qErr').textContent='Pick the closest one. “Not sure” is fine too.';return}qGo(2,true);return}
-  if(qStep===2){if(!Q.veh||!Q.cond){$('#qErr').textContent=!Q.veh&&!Q.cond?'Pick a vehicle and how it’s used.':(!Q.veh?'Pick the vehicle type too.':'And how the car is used.');return}qGo(3,true);return}
+  if(qStep===2){if(!Q.veh||!Q.cond){$('#qErr').textContent=!Q.veh&&!Q.cond?'Pick a vehicle and how it’s used.':(!Q.veh?'Pick the vehicle type too.':'And how the car is used.');return}priceLine();qGo(3,true);return}
   var bad=null;['qName','qPhone','qArea','qEmail'].forEach(function(id){if(!checkField(id,true)&&!bad)bad=id});
   if(bad){$('#'+bad).focus();return}
   var name=$('#qName').value.trim().split(/\s+/)[0], area=$('#qArea').value.trim();
@@ -1365,10 +1394,10 @@ qc.addEventListener('submit',function(e){
   var what=Q.job==='Not sure, advise me'?'an inspection':Q.job.toLowerCase();
   var days=NEED[Q.job]||1;
   $('#qThanks').innerHTML='<h3 tabindex="-1">Got it, '+esc(name)+'.</h3>'+
-    '<p>We’ll call you today from <b>(613) 555-0117</b>, usually within the hour, with a firm price.</p>'+
+    '<p>We’ll call you from <b>(613) 555-0117</b> within one working hour, Tuesday to Saturday, 8 to 6, with a firm price.</p>'+
     '<p>Earliest drop-off for '+esc(what)+': <b>'+dl+', 8:00</b>'+(days>1?' ('+days+' days in the bay)':'')+'. We’ll hold it until we talk.</p>'+
     '<p>If you can, text two daylight photos of the paint to the same number.</p>'+
-    '<dl><div><dt>Job</dt><dd>'+esc(Q.job)+'</dd></div><div><dt>Car</dt><dd>'+esc(Q.veh)+' · '+esc(Q.cond)+'</dd></div><div><dt>Area</dt><dd>'+esc(area)+'</dd></div></dl>'+
+    '<dl><div><dt>Job</dt><dd>'+esc(Q.job)+'</dd></div><div><dt>Car</dt><dd>'+esc(Q.veh)+' · '+esc(Q.cond)+'</dd></div><div><dt>Area</dt><dd>'+esc(area)+'</dd></div>'+($('#qNote').value.trim()?'<div><dt>Notes</dt><dd>'+esc($('#qNote').value.trim())+'</dd></div>':'')+'</dl>'+
     '<p class="qdemo">This is a demo site by Ottawa Web SEO. Nothing was sent. Want one like it for your business? <a href="/preview-bkau8dt7/#start">See how →</a></p><button type="button" class="qback" id="qAgain">← Change my answers</button>';
   $('#qSteps').hidden=true; $('#qThanks').hidden=false; qDone=true;
   $('#qCount').textContent='03'; $('#qBar').style.transform='scaleX(1)';

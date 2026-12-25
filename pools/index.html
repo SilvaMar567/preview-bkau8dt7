@@ -272,6 +272,7 @@ a,button,label{-webkit-tap-highlight-color:transparent}
 .stars{color:#B39463;letter-spacing:3px;font-size:13px}
 
 /* ============ MAINTENANCE ============ */
+.quote dl dd{text-align:right}.cfg__n{margin:0 0 18px;font-size:13.5px;line-height:1.5;opacity:.75}.plans__b{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px}
 .plans{border-top:1px solid var(--on-d)}
 .plan{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) auto;gap:20px clamp(24px,4vw,64px);align-items:baseline;padding:clamp(24px,3vw,40px) 0;border-bottom:1px solid var(--hair-d);position:relative}
 .plan::before{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--aqua);transform:scaleX(0);transform-origin:left;transition:transform .9s var(--ease)}
@@ -374,7 +375,8 @@ a,button,label{-webkit-tap-highlight-color:transparent}
 .qc__ch input:focus-visible+span{outline:2px solid var(--aqua);outline-offset:2px}
 .qc__g3 .qc__ch span{justify-content:center;text-align:center;padding:7px 6px;font-size:13px}
 .qc__g3 .qc__ch span::before{display:none}
-.qc__f{display:block;position:relative}
+@media (max-width:350px){.lw{max-width:calc(100vw - 32px);overflow:hidden}#qcGo{padding-inline:18px}*:has(>.map__txt){grid-template-columns:minmax(0,1fr)!important}.chk__row input{min-width:0;width:100%}.quote,.cfg__g>*{min-width:0}}
+.qc__f{display:block;position:relative}.qc__w{grid-column:1/-1}.qc__when{margin:0;font-size:12.5px;opacity:.75}
 .qc__f>span{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut-d);margin-bottom:2px}
 .qc__f>span i{font-style:normal;opacity:.7;text-transform:none;letter-spacing:.04em}
 .qc__f input{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(234,228,216,.24);padding:7px 0 6px;font-size:16px;border-radius:0;transition:border-color .3s}
@@ -609,7 +611,7 @@ main>section::after{content:"";position:absolute;inset:0;border-radius:inherit;b
 
 <header class="hdr" id="hdr">
   <div class="wrap hdr__in">
-    <nav aria-label="Sections"><a class="l" href="#season">Season</a><a class="l" href="#design">Design</a><a class="l" href="#build">Build</a></nav>
+    <nav aria-label="Sections"><a class="l" href="#season">Season</a><a class="l" href="#design">Prices</a><a class="l" href="#build">Build</a></nav>
     <a class="brand" href="#top" aria-label="Stillwater Pools, back to top"><b>Stillwater</b><span>Pools · Ottawa</span></a>
     <nav aria-label="Contact"><a class="l" href="#care">Care</a><a class="tel" href="tel:+16135550163" aria-label="Call (613) 555-0163"><span class="tn">(613) 555-0163</span><span class="tc">Call</span></a><a class="btn btn--sm" href="#quote" data-quote>Get a quote <span class="ar">→</span></a><button type="button" class="phm-btn" id="pmBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="phm">Menu</button></nav>
   </div>
@@ -620,7 +622,7 @@ main>section::after{content:"";position:absolute;inset:0;border-radius:inherit;b
   <button type="button" class="phm-btn phm__x" id="pmX">Close</button>
   <nav aria-label="Menu">
     <a href="#season" style="--i:0"><b>Season</b></a>
-    <a href="#design" style="--i:1"><b>Design</b></a>
+    <a href="#design" style="--i:1"><b>Prices</b></a>
     <a href="#build" style="--i:2"><b>Build</b></a>
     <a href="#work" style="--i:3"><b>Work</b></a>
     <a href="#care" style="--i:4"><b>Care</b></a>
@@ -654,7 +656,7 @@ main>section::after{content:"";position:absolute;inset:0;border-radius:inherit;b
   </div>
   <div class="hero__copy">
     <h1 class="serif" id="h-hero"><span class="ln"><span>Your backyard,</span></span><span class="ln" style="--d:.12s"><span><em>finished.</em></span></span></h1>
-    <p class="hero__sub" data-r="rise" style="--d:.35s">We design and build inground pools for Ottawa yards, with the heater, cover and deck that make a short season feel long.</p>
+    <p class="hero__sub" data-r="rise" style="--d:.35s">We design and build inground pools for Ottawa yards, with the heater, cover and deck that make a short season feel long. From $36k, on the Ontario side. We also reline and look after existing pools.</p>
     <div class="hero__cta" data-r="rise" style="--d:.45s"><a class="btn hero__qbtn" href="#quote" data-quote>Get a free quote <span class="ar">↓</span></a><a class="hero__alt" href="#design">Or draw your pool first <span class="ar">→</span></a></div>
   </div>
   </div>
@@ -671,12 +673,13 @@ main>section::after{content:"";position:absolute;inset:0;border-radius:inherit;b
             <label class="qc__ch"><input type="radio" name="job" value="New inground pool"><span>New inground pool</span></label>
             <label class="qc__ch"><input type="radio" name="job" value="Pool + landscaping"><span>Pool + landscaping</span></label>
             <label class="qc__ch"><input type="radio" name="job" value="Spa or plunge"><span>Spa or plunge</span></label>
-            <label class="qc__ch"><input type="radio" name="job" value="Renovate a pool"><span>Renovate a pool</span></label>
+            <label class="qc__ch"><input type="radio" name="job" value="Liner or renovation"><span>Liner or renovation</span></label>
+            <label class="qc__ch"><input type="radio" name="job" value="Pool care"><span>Pool care</span></label>
             <label class="qc__ch"><input type="radio" name="job" value="Just exploring"><span>Just exploring</span></label>
           </div>
         </fieldset>
         <fieldset class="qc__st" data-s="1" hidden>
-          <legend>Your yard, and <em>when.</em></legend>
+          <legend><span id="qcL">Your yard</span>, and <em>when.</em></legend>
           <div role="radiogroup" aria-labelledby="qcY"><span class="qc__sub mono" id="qcY">Yard size</span>
           <div class="qc__g3">
             <label class="qc__ch"><input type="radio" name="yard" value="Small yard"><span>Small</span></label>
@@ -697,6 +700,8 @@ main>section::after{content:"";position:absolute;inset:0;border-radius:inherit;b
             <label class="qc__f"><span>Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="ePhone"><small id="ePhone"></small></label>
             <label class="qc__f"><span>Postal code or area</span><input name="place" autocomplete="postal-code" aria-describedby="ePlace"><small id="ePlace"></small></label>
             <label class="qc__f"><span>Email <i>(optional)</i></span><input name="email" type="email" inputmode="email" autocomplete="email" aria-describedby="eEmail"><small id="eEmail"></small></label>
+            <label class="qc__f qc__w"><span>Anything else? <i>(optional)</i></span><input name="note" maxlength="300" placeholder="Torn liner, on a well"></label>
+            <p class="qc__w qc__when">Elise calls within one business day.</p>
           </div>
         </fieldset>
         <p class="qc__msg" id="qcMsg" role="status"></p>
@@ -710,7 +715,7 @@ main>section::after{content:"";position:absolute;inset:0;border-radius:inherit;b
         <div class="qc__prog" aria-hidden="true" style="--p:1"><i></i></div>
         <h3 id="qcDoneT">Got it.</h3>
         <ol>
-          <li>Elise calls you today from (613)&nbsp;555-0163.</li>
+          <li>Elise calls you within one business day from (613)&nbsp;555-0163.</li>
           <li>We book a free backyard visit. A yard photo helps.</li>
           <li>A drawing and a real number, within a week.</li>
         </ol>
@@ -802,13 +807,18 @@ main>section::after{content:"";position:absolute;inset:0;border-radius:inherit;b
           </div></div>
         </form>
         <div class="quote"><p class="sr" role="status" id="qSay"></p>
-          <div class="mono">Ballpark, installed · tax extra</div>
+          <div class="mono">Ballpark, installed, before HST</div>
           <div class="quote__n" id="qNum">$77k <span>–</span> $98k</div>
           <dl>
             <dt>Build time</dt><dd id="qWk">8–10 weeks</dd>
             <dt>Swim season</dt><dd id="qSeason">~17 weeks</dd>
-            <dt>Fence &amp; permit</dt><dd>Included</dd>
+            <dt>With HST</dt><dd id="qTax"></dd>
+            <dt>Or monthly</dt><dd id="qMo"></dd>
+            <dt>Pool type</dt><dd>Vinyl liner at the low end, concrete at the high end</dd>
+            <dt>Fence &amp; permit</dt><dd>Included, up to 120 ft with a self-closing gate</dd>
+            <dt>Landscaping</dt><dd>Priced after the visit</dd>
           </dl>
+          <p class="cfg__n">Monthly is an example over 15 years at 8.99%, if a lender approves it. An automatic cover also locks over the water when nobody's swimming, which matters with small children.</p>
           <button class="btn" type="button" id="qGo" style="width:100%;justify-content:center">Book a backyard visit <span class="ar">→</span></button>
           <p class="rate"><b>4.9</b><span class="stars" aria-hidden="true">★★★★★</span><span>212 Google reviews</span><span class="pill">Example</span></p>
           <form class="contact" id="contact" novalidate>
@@ -817,7 +827,7 @@ main>section::after{content:"";position:absolute;inset:0;border-radius:inherit;b
             <label class="fld"><span class="mono">Neighbourhood</span><select name="hood" id="hoodSel"></select></label>
             <button class="btn" type="submit" style="width:100%;justify-content:center">Send <span class="ar">→</span></button>
           </form>
-          <div class="sent" id="sent" role="status" tabindex="-1"><b>Got it. We'll call you today to book the visit.</b><span class="mono">Your drawing travels with the request</span><p class="qc__demo" style="margin-top:12px">This is a demo site by Ottawa Web SEO. Want one like it for your business? <a href="/preview-bkau8dt7/#start">See how →</a></p></div>
+          <div class="sent" id="sent" role="status" tabindex="-1"><b>Got it. We'll call you within one business day to book the visit.</b><span class="mono">Your drawing travels with the request</span><p class="qc__demo" style="margin-top:12px">This is a demo site by Ottawa Web SEO. Want one like it for your business? <a href="/preview-bkau8dt7/#start">See how →</a></p></div>
         </div>
       </div>
     </div>
@@ -852,7 +862,7 @@ main>section::after{content:"";position:absolute;inset:0;border-radius:inherit;b
         <li class="bstep"><span class="mono">Week 2 · Steel</span><h3 class="serif">A cage of rebar.</h3><p>Steel tied on a tight grid, plumbing and light niches set in place, and a City inspection before anything gets covered.</p></li>
         <li class="bstep"><span class="mono">Week 3 · Shell</span><h3 class="serif">Shotcrete or liner.</h3><p>Concrete sprayed and cured for a shell that lasts, or a steel-wall liner pool when budget matters more. Both built for −30°C winters.</p><div class="bstep__fr" data-r="photo"><img class="bstep__ph" src="assets/crew-shotcrete.jpg" srcset="assets/m/crew-shotcrete-640.jpg 640w, assets/m/crew-shotcrete-960.jpg 960w, assets/m/crew-shotcrete-1400.jpg 1400w, assets/crew-shotcrete.jpg 1800w" sizes="(max-width:600px) 65vw, (max-width:1000px) 51vw, 33vw" alt="A crew spraying shotcrete over a rebar cage inside an excavated backyard pool" loading="lazy" onerror="this.parentNode.remove()"></div></li>
         <li class="bstep"><span class="mono">Weeks 4–6 · Coping &amp; deck</span><h3 class="serif">The edge you'll sit on.</h3><p>Natural stone coping, then the interlock deck, set on a compacted base so it doesn't heave after the first thaw.</p><div class="bstep__fr" data-r="photo"><img class="bstep__ph" src="assets/crew-coping.jpg" srcset="assets/m/crew-coping-640.jpg 640w, assets/m/crew-coping-960.jpg 960w, assets/m/crew-coping-1400.jpg 1400w, assets/crew-coping.jpg 1800w" sizes="(max-width:600px) 65vw, (max-width:1000px) 83vw, 32vw" alt="Two builders setting limestone coping stones along the edge of a new concrete pool shell" loading="lazy" onerror="this.parentNode.remove()"></div></li>
-        <li class="bstep"><span class="mono">Weeks 7–8 · Water</span><h3 class="serif">Fill, balance, swim.</h3><p>We fill, balance the water, start the equipment and walk you through every valve. Then you swim.</p></li>
+        <li class="bstep"><span class="mono">Weeks 7–8 · Water</span><h3 class="serif">Fill, balance, swim.</h3><p>We bring the water in by truck if you're on a well, balance it, start the equipment and walk you through every valve. Then you swim.</p></li>
       </ol>
     </div>
   </div>
@@ -865,9 +875,9 @@ main>section::after{content:"";position:absolute;inset:0;border-radius:inherit;b
     <h2 class="serif h2" id="h-work" data-r="rise" style="margin-bottom:clamp(40px,5vw,80px)">Three yards, <em>three</em> kinds of quiet.</h2>
     <div class="pj__g">
       <ul class="pj__list" id="pjList" role="tablist" aria-label="Projects">
-        <li><button role="tab" aria-selected="true" data-i="0"><span class="n">01</span><span class="t">The Kanata lap pool</span><span class="m">Rectangle · 14 × 40 ft · heat pump, auto cover</span></button><div class="ph pj__mob" data-r="photo"><span class="ph__cap">Photo · project-kanata.jpg</span><img src="assets/project-kanata.jpg" srcset="assets/m/project-kanata-640.jpg 640w, assets/m/project-kanata-960.jpg 960w, assets/m/project-kanata-1400.jpg 1400w, assets/project-kanata.jpg 1800w" sizes="(max-width:600px) 74vw, (max-width:1000px) 93vw, 92vw" alt="Long rectangular lap pool in a Kanata backyard at dusk" loading="lazy" onerror="this.remove()"></div></li>
-        <li><button role="tab" aria-selected="false" data-i="1"><span class="n">02</span><span class="t">A Greely freeform</span><span class="m">Freeform · attached spa · natural stone</span></button><div class="ph pj__mob" data-r="photo"><span class="ph__cap">Photo · project-greely.jpg</span><img src="assets/project-greely.jpg" srcset="assets/m/project-greely-640.jpg 640w, assets/m/project-greely-960.jpg 960w, assets/m/project-greely-1400.jpg 1400w, assets/project-greely.jpg 1800w" sizes="(max-width:600px) 65vw, (max-width:1000px) 83vw, 52vw" alt="Freeform pool with attached spa surrounded by natural stone in Greely" loading="lazy" onerror="this.remove()"></div></li>
-        <li><button role="tab" aria-selected="false" data-i="2"><span class="n">03</span><span class="t">Rockcliffe plunge</span><span class="m">Plunge · 10 × 16 ft · in a heritage garden</span></button><div class="ph pj__mob" data-r="photo"><span class="ph__cap">Photo · project-rockcliffe.jpg</span><img src="assets/project-rockcliffe.jpg" srcset="assets/m/project-rockcliffe-640.jpg 640w, assets/m/project-rockcliffe-960.jpg 960w, assets/m/project-rockcliffe-1400.jpg 1400w, assets/project-rockcliffe.jpg 1800w" sizes="(max-width:600px) 65vw, (max-width:1000px) 83vw, 52vw" alt="Small plunge pool in a walled heritage garden in Rockcliffe Park" loading="lazy" onerror="this.remove()"></div></li>
+        <li><button role="tab" aria-selected="true" data-i="0"><span class="n">01</span><span class="t">The Kanata lap pool</span><span class="m">Rectangle · 14 × 40 ft · heat pump, auto cover · about $115k</span></button><div class="ph pj__mob" data-r="photo"><span class="ph__cap">Photo · project-kanata.jpg</span><img src="assets/project-kanata.jpg" srcset="assets/m/project-kanata-640.jpg 640w, assets/m/project-kanata-960.jpg 960w, assets/m/project-kanata-1400.jpg 1400w, assets/project-kanata.jpg 1800w" sizes="(max-width:600px) 74vw, (max-width:1000px) 93vw, 92vw" alt="Long rectangular lap pool in a Kanata backyard at dusk" loading="lazy" onerror="this.remove()"></div></li>
+        <li><button role="tab" aria-selected="false" data-i="1"><span class="n">02</span><span class="t">A Greely freeform</span><span class="m">Freeform · attached spa · natural stone · about $165k</span></button><div class="ph pj__mob" data-r="photo"><span class="ph__cap">Photo · project-greely.jpg</span><img src="assets/project-greely.jpg" srcset="assets/m/project-greely-640.jpg 640w, assets/m/project-greely-960.jpg 960w, assets/m/project-greely-1400.jpg 1400w, assets/project-greely.jpg 1800w" sizes="(max-width:600px) 65vw, (max-width:1000px) 83vw, 52vw" alt="Freeform pool with attached spa surrounded by natural stone in Greely" loading="lazy" onerror="this.remove()"></div></li>
+        <li><button role="tab" aria-selected="false" data-i="2"><span class="n">03</span><span class="t">Rockcliffe plunge</span><span class="m">Plunge · 10 × 16 ft · in a heritage garden · about $58k</span></button><div class="ph pj__mob" data-r="photo"><span class="ph__cap">Photo · project-rockcliffe.jpg</span><img src="assets/project-rockcliffe.jpg" srcset="assets/m/project-rockcliffe-640.jpg 640w, assets/m/project-rockcliffe-960.jpg 960w, assets/m/project-rockcliffe-1400.jpg 1400w, assets/project-rockcliffe.jpg 1800w" sizes="(max-width:600px) 65vw, (max-width:1000px) 83vw, 52vw" alt="Small plunge pool in a walled heritage garden in Rockcliffe Park" loading="lazy" onerror="this.remove()"></div></li>
       </ul>
       <div class="pj__view" id="pjView" data-r="blur">
         <div class="ph on"><span class="ph__cap">Photo · project-kanata.jpg</span><img src="assets/project-kanata.jpg" srcset="assets/m/project-kanata-640.jpg 640w, assets/m/project-kanata-960.jpg 960w, assets/m/project-kanata-1400.jpg 1400w, assets/project-kanata.jpg 1800w" sizes="(max-width:600px) 74vw, (max-width:1000px) 93vw, 92vw" alt="" loading="lazy" onerror="this.remove()"></div>
@@ -907,13 +917,17 @@ main>section::after{content:"";position:absolute;inset:0;border-radius:inherit;b
 <!-- 07 MAINTENANCE -->
 <section class="sec dark" id="care" aria-labelledby="h-care">
   <div class="wrap">
-    <div class="mono" style="margin-bottom:22px">07 · Care plans</div>
+    <div class="mono" style="margin-bottom:22px">07 · Care, liners and repairs</div>
     <h2 class="serif h2" id="h-care" data-r="rise" style="margin-bottom:clamp(40px,5vw,80px)">You swim. <em>We</em> keep the water.</h2>
     <div class="plans">
       <div class="plan" data-r="rise"><h3>Open &amp; close<small>Spring and fall</small></h3><ul><li>Spring opening</li><li>Water balance</li><li>Equipment start-up</li><li>Fall winterizing</li><li>Blow out lines</li><li>Cover on</li></ul><div class="pr">$950 – $1,300<small>per year</small></div></div>
       <div class="plan" data-r="rise" style="--d:.08s"><h3>Weekly<small>June to September</small></h3><ul><li>Everything above</li><li>Weekly visit</li><li>Chemistry</li><li>Skim, brush, vacuum</li><li>Filter cleans</li></ul><div class="pr">$2,400 – $3,200<small>per season</small></div></div>
       <div class="plan" data-r="rise" style="--d:.16s"><h3>Full care<small>May to October</small></h3><ul><li>Everything above</li><li>Heater &amp; cover service</li><li>Priority repairs</li><li>Freeze-watch in October</li></ul><div class="pr">$3,800 – $5,200<small>per season</small></div></div>
+      <div class="plan" data-r="rise"><h3>New liner<small>For pools you already have</small></h3><ul><li>Old liner out</li><li>Walls and floor repaired</li><li>New vinyl liner</li><li>Refill and balance</li></ul><div class="pr">$6,500 – $9,500<small>installed</small></div></div>
+      <div class="plan" data-r="rise"><h3>Renovation<small>Liner, coping and equipment</small></h3><ul><li>Everything above</li><li>New coping</li><li>Pipes pressure-tested</li><li>Pump and filter checked</li></ul><div class="pr">$13,000 – $24,000<small>before HST</small></div></div>
     </div>
+    <p style="margin-top:28px;max-width:56ch">We look after any inground pool, including ones built by someone else. The first visit is free.</p>
+    <div class="plans__b"><a class="btn" href="#quote" data-quote data-job="Pool care">Ask about pool care <span class="ar">→</span></a><a class="btn btn--line" href="#quote" data-quote data-job="Liner or renovation">Price a new liner</a></div>
   </div>
 </section>
 
@@ -925,9 +939,18 @@ main>section::after{content:"";position:absolute;inset:0;border-radius:inherit;b
       <div class="qa"><button aria-expanded="false">How do you winterize a pool in Ottawa?<i></i></button><div class="qa__a"><div><p>We lower the water below the skimmers, blow out and plug every line, add winter chemistry, drain the heater and pump, and put the safety cover on. Done right, nothing freezes and cracks at −30°C.</p></div></div></div>
       <div class="qa"><button aria-expanded="false">Do I need a permit?<i></i></button><div class="qa__a"><div><p>Yes. Ottawa requires a pool enclosure permit, and the fence and gates must meet the bylaw before the pool is filled. We prepare the drawings, apply, and book the inspection for you.</p></div></div></div>
       <div class="qa"><button aria-expanded="false">What does the fencing bylaw ask for?<i></i></button><div class="qa__a"><div><p>In short: a fence of the required height around the pool area, with self-closing, self-latching gates and no easy footholds. The exact rules can change, so we check the current bylaw for your address before we design.</p></div></div></div>
-      <div class="qa"><button aria-expanded="false">Concrete or liner?<i></i></button><div class="qa__a"><div><p>Concrete (shotcrete) costs more and lasts longest, in any shape you can draw. A steel-wall vinyl liner pool costs less and needs a new liner every 10 to 15 years. We'll price both if you're unsure.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Concrete or liner?<i></i></button><div class="qa__a"><div><p>Concrete (shotcrete) costs more and lasts longest, in any shape you can draw. A steel-wall vinyl liner pool costs less and needs a new liner every 10 to 15 years. For a 16 × 32 foot pool, concrete usually costs $15,000 to $20,000 more, and a new liner later costs $6,500 to $9,500. We'll price both if you're unsure.</p></div></div></div>
       <div class="qa"><button aria-expanded="false">When should we start?<i></i></button><div class="qa__a"><div><p>Design in winter, dig as soon as the ground thaws. Book by February and you're usually swimming by early July.</p></div></div></div>
       <div class="qa"><button aria-expanded="false">Will a heat pump work here?<i></i></button><div class="qa__a"><div><p>Yes, from May to October. Below about 10°C outside they slow down, which is where a cover does the heavy lifting by holding the heat in overnight.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Is my yard big enough?<i></i></button><div class="qa__a"><div><p>A plunge pool starts at 8 × 12 feet and needs a yard of about 20 × 25 feet, because the pool has to sit back from the house and the lot lines. We need a gap about 5 feet wide to get a small digger in. If yours is tighter, send a photo and we'll check before you spend anything.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Is a pool safe with small children?<i></i></button><div class="qa__a"><div><p>The fence has self-closing, self-latching gates, as the bylaw requires. We suggest an automatic cover you can walk on, which locks with a key, and a gate alarm. None of it replaces an adult watching.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Can I pay monthly?<i></i></button><div class="qa__a"><div><p>Yes. We work with a lender, and you can find out if you're approved before we draw anything. As a guide, $50,000 over 15 years at 8.99% is about $507 a month. If you're not approved, you owe us nothing.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">How do deposits and payments work?<i></i></button><div class="qa__a"><div><p>10% to book your place, 30% when we dig, 30% when the shell is in, 25% when the deck is done and 5% after your first swim. Each payment follows work you can see.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">We're on a well and septic. Is that a problem?<i></i></button><div class="qa__a"><div><p>No, but we plan for it. We bring the water by truck so your well doesn't run dry, keep the pool and the digger away from the septic tank and bed, and choose the truck route with you before the first day.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Can you finish a pool another builder left?<i></i></button><div class="qa__a"><div><p>On the Ontario side, yes. We inspect the hole, the steel and the pipes first, tell you in writing what can stay, and give you one price to finish. The inspection is $450, and it comes off the price if we do the work. A pool in Quebec needs a builder licensed there.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Can I swim all year?<i></i></button><div class="qa__a"><div><p>Not in an outdoor pool here. With a heat pump and a cover, you can swim about 22 weeks, from May to October. If you need to swim in winter too, ask about a swim spa: a small heated pool with a current you swim against, from about $35,000 installed.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">What does a pool cost to run?<i></i></button><div class="qa__a"><div><p>For a 16 × 32 foot pool with a heat pump and a cover, plan on about $1,200 to $1,800 a season for power, water and chemicals. Salt costs about $2,000 more to install than chlorine, needs less handling, and the salt cell is replaced every 5 years or so.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Do you build fibreglass or above-ground pools?<i></i></button><div class="qa__a"><div><p>No. We build concrete and vinyl liner pools, in the ground. For a fibreglass shell or an above-ground kit, a store that sells them will serve you better.</p></div></div></div>
     </div>
   </div>
 </section>
@@ -1066,7 +1089,7 @@ var lenis=null;
 window.addEventListener('load',function(){if(!RM&&window.Lenis)lenis=new Lenis({lerp:.075,smoothWheel:true})});
 // a press stops the glide, so the button under the pointer stays there until release
 window.addEventListener('pointerdown',function(){if(lenis&&lenis.isScrolling==='smooth')lenis.scrollTo(window.scrollY,{immediate:true,force:true})},true);
-document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;if(a.hasAttribute('data-quote')){e.preventDefault();goQuote();return}var id=a.getAttribute('href');if(id.length<2)return;var t=document.querySelector(id);if(!t)return;e.preventDefault();var y=id==='#top'?0:t.getBoundingClientRect().top+window.scrollY-40;if(lenis)lenis.scrollTo(y,{duration:1.6});else window.scrollTo({top:y,behavior:RM?'auto':'smooth'})});
+document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;if(a.hasAttribute('data-quote')){e.preventDefault();var jb=a.dataset.job&&!qDone&&qf.querySelector('input[name=job][value="'+a.dataset.job+'"]');if(jb){jb.checked=true;jb.dispatchEvent(new Event('change',{bubbles:true}));qShow(0)}goQuote();return}var id=a.getAttribute('href');if(id.length<2)return;var t=document.querySelector(id);if(!t)return;e.preventDefault();var y=id==='#top'?0:t.getBoundingClientRect().top+window.scrollY-40;if(lenis)lenis.scrollTo(y,{duration:1.6});else window.scrollTo({top:y,behavior:RM?'auto':'smooth'})});
 
 /* ---------- phone + tablet menu ---------- */
 (function(){
@@ -1214,6 +1237,7 @@ function cfgCalc(){var f=new FormData($('#cfgForm'));shapeKey=f.get('shape');siz
   var lo=PRICE[shapeKey][0]*(shapeKey==='plunge'?[.85,1,1.2][sizeI]:SZ[sizeI]),hi=PRICE[shapeKey][1]*(shapeKey==='plunge'?[.85,1,1.2][sizeI]:SZ[sizeI]);
   adds.forEach(function(a){var m=a==='deck'||a==='cover'?SZ[sizeI]:1;lo+=ADD[a][0]*m;hi+=ADD[a][1]*m});
   qLo.t=Math.round(lo);qHi.t=Math.round(hi);
+  $('#qTax').textContent='$'+Math.round(lo*1.13)+'k – $'+Math.round(hi*1.13)+'k';$('#qMo').textContent='about $'+Math.round(lo*1.13*1000*.01014/10)*10+' – $'+Math.round(hi*1.13*1000*.01014/10)*10;
   var wk=shapeKey==='plunge'?5:7+sizeI+(adds.indexOf('spa')>-1?1:0);$('#qWk').textContent=wk+'–'+(wk+2)+' weeks';
   var h=adds.indexOf('heat')>-1,cvr=adds.indexOf('cover')>-1;$('#qSeason').textContent='~'+(h&&cvr?22:h?17:cvr?13:10)+' weeks';
   $('#dimTxt').textContent=DIMS[shapeKey][sizeI]+' ft · '+NAMES[shapeKey]+(adds.indexOf('spa')>-1?' + spa':'');
@@ -1342,7 +1366,8 @@ function vPhone(){return fErr(qf.phone,phoneMsg(qf.phone.value))}
 function vPlace(){var v=qf.place.value.trim();return fErr(qf.place,v.length>=2?'':'Postal code or area, please.')}
 function vEmail(){var v=qf.email.value.trim();return fErr(qf.email,!v||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)?'':'Check it, or leave it blank.')}
 [['name',vName],['phone',vPhone],['place',vPlace],['email',vEmail]].forEach(function(p){var inp=qf[p[0]];inp.addEventListener('blur',function(){if(inp.value||inp.hasAttribute('aria-invalid'))p[1]()});inp.addEventListener('input',function(){if(inp.hasAttribute('aria-invalid'))p[1]()})});
-qf.addEventListener('change',function(e){if(e.target.type==='radio')qMsg.textContent=''});
+function qOld(){return /Liner|care/.test(qf.job.value)}
+qf.addEventListener('change',function(e){if(e.target.type==='radio')qMsg.textContent='';if(e.target.name==='job'){var o=qOld();$('#qcL').textContent=o?'Your pool':'Your yard';$('#qcY').textContent=o?'Pool size':'Yard size';$('#qcW').textContent=o?'When':'First swim'}});
 qBack.addEventListener('click',function(){if(qStep>0)qShow(qStep-1,true);qAt=-1e4});
 var q3At=-1e4;
 qf.addEventListener('submit',function(e){e.preventDefault();
@@ -1353,7 +1378,7 @@ qf.addEventListener('submit',function(e){e.preventDefault();
   var ok=[vName(),vPhone(),vPlace(),vEmail()];if(ok.indexOf(false)>-1){var bad=qf.querySelector('[aria-invalid="true"]');if(bad)bad.focus();return}
   var name=qf.name.value.trim().split(/\s+/)[0];name=name.charAt(0).toUpperCase()+name.slice(1);
   var t=$('#qcDoneT');t.textContent='Got it, ';var em=document.createElement('em');em.textContent=name+'.';t.appendChild(em);
-  var rc=$('#qcRecap');rc.textContent='';[qf.job.value,qf.yard.value,'First swim: '+(qf.when.value==='No date yet'?'just exploring':qf.when.value.toLowerCase()),qf.place.value.trim().toUpperCase().length<=7&&/\d/.test(qf.place.value)?qf.place.value.trim().toUpperCase():qf.place.value.trim()].forEach(function(v){var s=document.createElement('span');s.textContent=v;rc.appendChild(s)});
+  var rc=$('#qcRecap');rc.textContent='';[qf.job.value,qOld()?qf.yard.value.replace('yard','pool'):qf.yard.value,(qOld()?'When: ':'First swim: ')+(qf.when.value==='No date yet'?'just exploring':qf.when.value.toLowerCase()),qf.place.value.trim().toUpperCase().length<=7&&/\d/.test(qf.place.value)?qf.place.value.trim().toUpperCase():qf.place.value.trim(),qf.note.value.trim()].filter(Boolean).forEach(function(v){var s=document.createElement('span');s.textContent=v;rc.appendChild(s)});
   qf.hidden=true;var d=$('#qcDone');d.hidden=false;d.classList.add('qc__st','on');qcEl.classList.add('is-done');qDone=true;$('#sbar').classList.add('done');d.focus({preventScroll:true});var top=qcEl.getBoundingClientRect().top;if(top<70){if(lenis)lenis.scrollTo(window.scrollY+top-84,{duration:.8});else window.scrollTo(0,window.scrollY+top-84)}});
 function goQuote(){var DESKQ=window.matchMedia('(min-width: 1025px)').matches;
   var y=DESKQ?0:qcEl.getBoundingClientRect().top+window.scrollY-84;

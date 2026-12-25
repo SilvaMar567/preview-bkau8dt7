@@ -79,6 +79,8 @@ p{margin:0}
 .nav a.l::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
 .nav a.l:hover::after{transform:scaleX(1)}
 .open{display:flex;align-items:center;gap:8px;font:500 11px/1 var(--f-m);letter-spacing:.1em;text-transform:uppercase;color:var(--mu);white-space:nowrap}
+.hd .btn{white-space:nowrap}
+@media (max-width:340px){.sheet-wrap{overflow-x:clip}}
 .open i{width:8px;height:8px;border-radius:50%;background:var(--grn)}
 .btn{--c:var(--red);display:inline-flex;align-items:center;gap:12px;padding:16px 22px;background:var(--c);color:#fff;text-decoration:none;font:700 17px/1 var(--f-d);letter-spacing:.08em;text-transform:uppercase;border:0;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;border-radius:3px;transition:transform .15s,box-shadow .25s;box-shadow:0 2px 0 rgba(0,0,0,.35)}
 .btn::after{content:"";position:absolute;inset:0;background:var(--pink);transform:translateX(-101%);transition:transform .45s var(--ease);z-index:-1}
@@ -425,6 +427,7 @@ body{transition:none}
 .qnote{font-size:14px;line-height:1.4;color:#4a453e;margin-top:12px;min-height:0}
 .qf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 16px}
 .qfl label{display:block}
+.qf .wide{grid-column:1/-1}.qwhen{margin:0;font-size:13px;line-height:1.4;color:var(--mu2)}.qnote a{white-space:nowrap}
 .qfl .inp{padding:9px 0 7px;font-size:16px}
 .qfl .inp[aria-invalid="true"]{border-color:var(--red)}
 .qmsg{display:block;font:500 11px/1.35 var(--f-m);letter-spacing:.02em;color:#A33A2D;min-height:15px;margin-top:4px}
@@ -645,7 +648,7 @@ body{transition:none}
 .phm.phm-on::before{transform:none}
 .phm__k{font:500 11px/1 var(--f-m);letter-spacing:.12em;text-transform:uppercase;color:var(--mu2)}
 .phm nav{border-top:2px solid var(--pink)}
-.phm nav a{gap:18px;padding:.2em 0;border-bottom:1px solid var(--hp2);font:700 40px/1 var(--f-d);text-transform:uppercase;font-size:min(clamp(54px,9.5vw,88px),max(26px,calc((100vh - 270px)/9.00)));font-size:min(clamp(54px,9.5vw,88px),max(26px,calc((100svh - 270px)/9.00)))}
+.phm nav a{gap:18px;padding:.2em 0;border-bottom:1px solid var(--hp2);font:700 40px/1 var(--f-d);text-transform:uppercase;font-size:min(clamp(54px,9.5vw,88px),max(24px,calc((100vh - 270px)/10.5)));font-size:min(clamp(54px,9.5vw,88px),max(24px,calc((100svh - 270px)/10.5)))}
 .phm nav b{font-weight:700}
 .phm nav i{flex:none;width:22px;height:22px;border:2px solid var(--pink);border-radius:2px;background:linear-gradient(var(--red),var(--red)) center/0 0 no-repeat;transition:background-size .25s}
 .phm nav a:hover i,.phm nav a:active i,.phm nav a[aria-current] i{background-size:12px 12px}
@@ -676,7 +679,8 @@ body{transition:none}
     <a class="l" href="#noise">Noises</a>
     <a class="l" href="#prices">Prices</a>
     <a class="l" href="#map">Area</a>
-    <span class="open"><i></i>Mon–Fri 7:30–6 · Sat 8–2</span>
+    <a class="l" href="#book">Book</a>
+    <span class="open"><i></i><span id="openT">Mon–Fri 7:30–6 · Sat 8–2</span></span>
     <a class="btn" href="#quote" data-q>Get a quote <span class="ar">→</span></a>
   <button type="button" class="phm-btn" id="pmBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="phm">Menu</button></nav>
 </header>
@@ -691,6 +695,7 @@ body{transition:none}
     <a href="#reviews" style="--i:3"><i aria-hidden="true"></i><b>Reviews</b></a>
     <a href="#faq" style="--i:4"><i aria-hidden="true"></i><b>Questions</b></a>
     <a href="#map" style="--i:5"><i aria-hidden="true"></i><b>Area</b></a>
+    <a href="#book" style="--i:6"><i aria-hidden="true"></i><b>Book a day</b></a>
   </nav>
   <div class="phm__f"><a class="phm__t" href="tel:+16135550163">(613) 555-0163</a><a class="btn" href="#quote" data-q>Get a quote <span class="ar">→</span></a></div>
 </div>
@@ -724,6 +729,8 @@ body{transition:none}
             <input type="radio" name="job" id="qj4" value="Oil &amp; maintenance"><label for="qj4">Oil &amp; maintenance</label>
             <input type="radio" name="job" id="qj5" value="Tires &amp; storage"><label for="qj5">Tires &amp; storage</label>
             <input type="radio" name="job" id="qj6" value="Pre-purchase inspection"><label for="qj6">Pre-purchase check</label>
+            <input type="radio" name="job" id="qj7" value="Won't start"><label for="qj7">Won't start / tow</label>
+            <input type="radio" name="job" id="qj8" value="Second opinion"><label for="qj8">Second opinion / other</label>
           </div>
         </fieldset>
         <fieldset class="qs" data-s="2" hidden>
@@ -733,13 +740,16 @@ body{transition:none}
             <input type="radio" name="veh" id="qv1" value="Car"><label for="qv1">Car</label>
             <input type="radio" name="veh" id="qv2" value="SUV / van"><label for="qv2">SUV / van</label>
             <input type="radio" name="veh" id="qv3" value="Truck"><label for="qv3">Truck</label>
+            <input type="radio" name="veh" id="qv4" value="Hybrid"><label for="qv4">Hybrid</label>
+            <input type="radio" name="veh" id="qv5" value="Electric"><label for="qv5">Electric</label>
+            <input type="radio" name="veh" id="qv6" value="Several vehicles"><label for="qv6">Several</label>
           </div>
           <span class="qsub mono" id="qDrvL">Can it be driven?</span>
           <div class="qo" role="radiogroup" aria-labelledby="qDrvL">
             <input type="radio" name="drv" id="qd1" value="Yes"><label for="qd1">Yes</label>
             <input type="radio" name="drv" id="qd2" value="Not safely"><label for="qd2">Not safely</label>
           </div>
-          <p class="qnote" id="qTow" hidden>Leave it where it is. We'll sort out a tow when we call.</p>
+          <p class="qnote" id="qTow" hidden>Leave it where it is. We'll arrange a tow when we call. In a hurry? <a href="tel:+16135550163">(613) 555-0163</a></p>
         </fieldset>
         <fieldset class="qs" data-s="3" hidden>
           <legend class="qq">Where do we text it?</legend>
@@ -748,6 +758,8 @@ body{transition:none}
             <div class="qfl"><label class="mono" for="qTel">Mobile</label><input class="inp" id="qTel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(613) 555-01__" aria-describedby="qTelM"><span class="qmsg" id="qTelM"></span></div>
             <div class="qfl"><label class="mono" for="qArea">Postal code or area</label><input class="inp" id="qArea" name="area" autocomplete="postal-code" placeholder="K1S or Glebe" aria-describedby="qAreaM"><span class="qmsg" id="qAreaM"></span></div>
             <div class="qfl"><label class="mono" for="qMail">Email <span style="opacity:.6">· optional</span></label><input class="inp" id="qMail" name="email" type="email" inputmode="email" autocomplete="email" aria-describedby="qMailM"><span class="qmsg" id="qMailM"></span></div>
+            <div class="qfl wide"><label class="mono" for="qNote">Anything else? <span style="opacity:.6">· optional</span></label><input class="inp" id="qNote" name="note" maxlength="300" placeholder="Need it by Sunday. Dealer quoted $2,800."></div>
+            <p class="wide qwhen" id="qWhen"></p>
           </div>
         </fieldset>
         <div class="qty" id="qty" tabindex="-1" hidden>
@@ -772,7 +784,7 @@ body{transition:none}
   <div class="wrap">
     <div class="cred"><span class="mono">Technicians</span><b>310S <i>licensed</i></b></div>
     <div class="cred"><span class="mono">Parts + labour</span><b>12 mo / 20,000 km</b></div>
-    <div class="cred"><span class="mono">Insurance</span><b>$2M garage liability</b></div>
+    <div class="cred"><span class="mono">Insurance</span><b>$2M for your car in our care</b></div>
     <div class="cred"><span class="mono">Safety</span><b>WSIB cleared</b></div>
     <div class="cred"><span class="mono">Before any work</span><b>Written estimate</b></div>
     <span class="ex">Example</span>
@@ -873,7 +885,7 @@ body{transition:none}
       <div class="swap"><span class="mono">Likely cause · <span id="dxWhere">Front brakes</span></span><h3 id="dxH">Worn brake pads</h3><p id="dxP"></p></div>
       <div class="swap"><span class="mono">Safe to drive?</span><span class="safe" id="dxS">Not far</span><p id="dxSafe"></p></div>
       <div class="swap"><span class="mono">Ballpark</span><span class="bp" id="dxPr">$389–$650</span><span class="mono" id="dxPn">Parts + labour, plus HST</span><span class="ex" style="align-self:flex-start">Example prices</span></div>
-      <div class="act"><a class="btn" href="#quote" id="dxQ" data-q="Strange noise">Quote this <span class="ar">→</span></a><div class="rl"><span class="st" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>4.8</b><span>· 212 Google reviews</span><span class="ex">Example</span></div></div>
+      <div class="act"><a class="btn" href="#quote" id="dxQ" data-q="Strange noise">Quote this <span class="ar">→</span></a><a class="qmore" href="#book">Or pick a day →</a><div class="rl"><span class="st" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>4.8</b><span>· 212 Google reviews</span><span class="ex">Example</span></div></div>
     </div>
   </div>
 </section>
@@ -913,10 +925,12 @@ body{transition:none}
       <h2 id="pb-h" style="margin-top:16px">On the wall, before you ask.</h2>
       <p>The common jobs have one price, parts and labour included, for most cars. If yours is different (a V8, a seized bolt, European parts), we say so before we start.</p>
       <ul>
-        <li><b>01</b>Diagnostic fee credited if we do the repair</li>
+        <li><b>01</b>Diagnostic fee credited if we do the repair within 60 days</li>
         <li><b>02</b>Quality parts, 12-month / 20,000 km parts and labour warranty</li>
         <li><b>03</b>Old parts returned, every time</li>
+        <li><b>04</b>Same prices for hybrids. Electric cars: tires, brakes and suspension</li>
       </ul>
+      <a class="btn" style="margin-top:26px" href="#book">Pick a day <span class="ar">→</span></a>
     </div>
     <div class="board" aria-label="Price board">
       <h3>Maintenance</h3>
@@ -925,13 +939,15 @@ body{transition:none}
       <div class="bi"><span>Cabin + engine air filters</span><i class="dots"></i><span class="pr">$69</span></div>
       <h3>Brakes</h3>
       <div class="bi"><span>Pads + rotors, one axle<small>Most cars and small SUVs</small></span><i class="dots"></i><span class="pr">$389</span></div>
+      <div class="bi"><span>Brake check<small>All four wheels, with photos</small></span><i class="dots"></i><span class="pr">$49</span></div>
       <div class="bi"><span>Brake fluid flush</span><i class="dots"></i><span class="pr">$119</span></div>
       <h3>Tires</h3>
       <div class="bi"><span>Seasonal swap, on rims</span><i class="dots"></i><span class="pr">$69</span></div>
       <div class="bi"><span>Tire storage, per season</span><i class="dots"></i><span class="pr">$99</span></div>
       <h3>Inspections</h3>
-      <div class="bi"><span>Diagnostic, check engine light<small>Credited if we do the repair</small></span><i class="dots"></i><span class="pr">$129</span></div>
-      <div class="bi"><span>Pre-purchase inspection</span><i class="dots"></i><span class="pr">$179</span></div>
+      <div class="bi"><span>Diagnostic, check engine light<small>Credited if we do the repair within 60 days</small></span><i class="dots"></i><span class="pr">$129</span></div>
+      <div class="bi"><span>Second opinion<small>Bring the other quote. Credited if we do the repair</small></span><i class="dots"></i><span class="pr">$49</span></div>
+      <div class="bi"><span>Pre-purchase inspection<small>Lift, road test, computer scan, written report with photos</small></span><i class="dots"></i><span class="pr">$179</span></div>
       <div class="bfoot mono"><span class="ex">Example prices</span><span>Plus HST · most cars</span></div>
     </div>
   </div>
@@ -1011,6 +1027,7 @@ body{transition:none}
             <input type="radio" name="svc" id="v3" value="Winter tire swap + storage" data-t="40 min"><label for="v3">Tire swap + storage<small>$168 · 40 min</small></label>
             <input type="radio" name="svc" id="v4" value="Diagnostic" data-t="1 hr"><label for="v4">Diagnostic<small>$129 · 1 hr</small></label>
             <input type="radio" name="svc" id="v5" value="Pre-purchase inspection" data-t="90 min"><label for="v5">Pre-purchase<small>$179 · 90 min</small></label>
+            <input type="radio" name="svc" id="v6" value="Check or second opinion" data-t="45 min"><label for="v6">Check or second opinion<small>$49 · 45 min</small></label>
           </div>
         </fieldset>
         <div class="fl two">
@@ -1030,6 +1047,7 @@ body{transition:none}
           <div><label class="mono" for="nm">Name</label><input class="inp" id="nm" autocomplete="name" placeholder="First name" aria-describedby="nmM"><span class="qmsg" id="nmM"></span></div>
           <div><label class="mono" for="tel">Mobile (for the photos)</label><input class="inp" id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(613) 555-01__" aria-describedby="telM"><span class="qmsg" id="telM"></span></div>
         </div>
+        <div class="fl"><label class="mono" for="bkN">Anything else to look at? (optional)</label><input class="inp" id="bkN" maxlength="300" placeholder="Two jobs, a deadline, more than one car"></div>
         <button class="btn" type="submit">Book it <span class="ar">→</span></button><div class="rl"><span class="st" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>4.8</b><span>· 212 Google reviews</span><span class="ex">Example</span></div>
       </div>
       <div class="conf" aria-live="polite">
@@ -1041,7 +1059,7 @@ body{transition:none}
         <div class="crow"><span>Drop-off</span><span id="cTm">7:30</span></div>
         <div class="crow"><span>Time in bay</span><span id="cLen">45 min</span></div>
         <div class="crow"><span>Updates</span><span>By text, with photos</span></div>
-        <div class="sent" id="sent"><b>Sent: we'll call within 1 business hour.</b><span class="mono">Concept site: nothing was actually sent.</span></div>
+        <div class="sent" id="sent"><b>Sent: we'll text to confirm within 1 business hour.</b><span class="mono">Concept site: nothing was actually sent.</span></div>
       </div>
     </form>
   </div></div>
@@ -1051,12 +1069,18 @@ body{transition:none}
   <div class="wrap faqg">
     <div><span class="mono">09 · Questions</span><h2 id="fq-h" style="margin-top:16px">Straight answers.</h2></div>
     <div class="faq">
-      <details open><summary>Will you do work I didn't approve?<i></i></summary><div class="a"><p>No. If we find something mid-job, you get a photo and a price by text and the work stops until you reply. If you can't be reached, we finish only what you approved and put the car back together.</p></div></details>
+      <details open><summary>Will you do work I didn't approve?<i></i></summary><div class="a"><p>No. If we find something mid-job, you get a photo and a price by text and the work stops until you reply. If you can't be reached, we finish only what you approved and put the car back together. Rather talk than text? Say so, and we phone you with each price.</p></div></details>
+      <details><summary>My car won't start. Can you get it here?<i></i></summary><div class="a"><p>Yes. Call (613) 555-0163 while we're open and we'll arrange a tow, usually $95 to $140 inside the city. After closing, send the quote form and we'll call when we open. If you're stuck somewhere unsafe, call your auto club or your insurer's roadside line first.</p></div></details>
       <details><summary>Do I have to go to the dealer to keep my warranty?<i></i></summary><div class="a"><p>No. Regular maintenance at an independent shop doesn't void a new-car warranty in Canada, as long as it's done on schedule with proper parts. We stamp your book and keep records.</p></div></details>
       <details><summary>Can I bring my own parts?<i></i></summary><div class="a"><p>Sometimes. We'll install them, but we can't warranty the part itself, only our labour. We'll tell you up front.</p></div></details>
       <details><summary>When should winter tires go on?<i></i></summary><div class="a"><p>When daytime highs stay under 7°C, usually early to mid-November in Ottawa. Book in October; the first snow week is always packed.</p></div></details>
-      <details><summary>My check engine light is on. Is it safe to drive?<i></i></summary><div class="a"><p>If it's steady, usually yes, for a short while; book a diagnostic. If it's flashing, the engine is misfiring: pull over safely and call us before you drive further.</p></div></details>
+      <details><summary>My check engine light is on. Is it safe to drive?<i></i></summary><div class="a"><p>If it's steady and the car drives normally, usually yes, for a week or two. Keep trips short and book a diagnostic. If it's losing power or running hot, don't wait. If it's flashing, the engine is misfiring: pull over safely and call us before you drive further.</p></div></details>
       <details><summary>Do you have a loaner or a shuttle?<i></i></summary><div class="a"><p>We drive you within 5 km on longer jobs, or there's a coffee shop two minutes away for short ones.</p></div></details>
+      <details><summary>I'm buying a used car. How does the check work?<i></i></summary><div class="a"><p>You or the seller drives it here. It takes 90 minutes. We lift it, road test it and scan the computer, then text the photos and a written report to you, not to the seller. It tells you what's wrong now, what's coming and what each repair costs.</p></div></details>
+      <details><summary>Do you work on hybrids and electric cars?<i></i></summary><div class="a"><p>Hybrids, yes, at the same prices. On electric cars we do tires, storage, brakes, suspension and alignment. We don't open high-voltage batteries or motors.</p></div></details>
+      <details><summary>Do you look after company vehicles?<i></i></summary><div class="a"><p>Yes. We keep a service schedule for each vehicle, book them one at a time so the others stay on the road, and send one invoice at the end of the month.</p></div></details>
+      <details><summary>Can I pay later or fix things in stages?<i></i></summary><div class="a"><p>Yes. We mark each repair urgent, soon or fine, so you can do the urgent one now and the rest after payday. For repairs over $300, you can pay half now and half within 30 days.</p></div></details>
+      <details><summary>Do you do body work or paint?<i></i></summary><div class="a"><p>No, only mechanical work. For a dent, a bumper or an insurance claim, you want a collision shop.</p></div></details>
     </div>
   </div>
 </section>
@@ -1102,6 +1126,7 @@ body{transition:none}
       <h2 id="ow-h" style="margin:16px 0 var(--s4)">It's usually me.</h2>
       <blockquote>
         <p>I spent twelve years behind a dealership service desk, watching people sign repair lists they didn't understand. Here you see the photo before you see the price, and "not now" is a fine answer.</p>
+        <p>Vous préférez parler français? Moi aussi.</p>
         <p>Ottawa salt and potholes give us plenty of honest work. We don't need to invent any.</p>
       </blockquote>
       <div class="sign"><svg viewBox="0 0 140 44" aria-hidden="true"><path d="M6 30c6-16 10-22 12-14s-2 16 4 10 8-18 12-12-2 14 6 8 10-14 16-8 2 10 10 6 12-10 18-6 6 6 14 2 16-8 26-10" fill="none" stroke="#EDE9E1" stroke-width="1.7" stroke-linecap="round"/></svg><span class="mono">Luc B. · Owner, Torque House</span></div>
@@ -1125,6 +1150,7 @@ body{transition:none}
       <span class="mono">The shop</span>
       <div style="margin-top:12px"><span>Mon–Fri</span><span>7:30 am – 6 pm</span></div>
       <div><span>Saturday</span><span>8 am – 2 pm</span></div>
+      <div><span>Closed</span><span>Sundays, Dec 25, 26, Jan 1</span></div>
       <div><span>Text us</span><span>(613) 555-0163</span></div>
       <div><span>Alta Vista</span><span>Street address · Example</span></div>
     </div>
@@ -1262,7 +1288,7 @@ function tiltTick(){tilt.x=lerp(tilt.x,tilt.tx,.08);tilt.y=lerp(tilt.y,tilt.ty,.
 /* ============ BOOKING ============ */
 var DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 (function(){var out='',d=new Date(),n=0,i=1;
-  while(n<6){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i++);if(x.getDay()===0)continue;
+  while(n<6){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i++);if(x.getDay()===0||hol(x))continue;
     var full=((x.getDate()*5+x.getMonth())%7)===0, lab=DN[x.getDay()]+' '+MN[x.getMonth()]+' '+x.getDate();
     out+='<input type="radio" name="day" id="d'+n+'" value="'+lab+'"'+(full?' disabled':'')+'><label for="d'+n+'">'+DN[x.getDay()]+' '+x.getDate()+'<small>'+(full?'Full':MN[x.getMonth()])+'</small></label>';n++}
   $('#dayOpts').innerHTML=out;
@@ -1338,6 +1364,7 @@ function vMail(){var v=$('#qMail').value.trim();return setMsg('qMail',!v||/^[^\s
 ['qName','qTel','qArea','qMail'].forEach(function(id){var f={qName:vName,qTel:vTel,qArea:vArea,qMail:vMail}[id];var el=$('#'+id);
   el.addEventListener('blur',function(){if(el.value)f()});el.addEventListener('input',function(){if(el.getAttribute('aria-invalid')==='true')f()})});
 qf.addEventListener('change',function(e){
+  if(e.target.name==='job'&&e.target.value==='Won\'t start'){$('#qd2').checked=true;$('#qTow').hidden=false}
   if(e.target.name==='drv')$('#qTow').hidden=e.target.value!=='Not safely';
   if(e.target.type==='radio')$('#qErr').textContent='';
 });
@@ -1354,14 +1381,22 @@ $('#qEdit').addEventListener('click',function(){qReopen();qFocusStep();qKeep()})
 // booking picks up what they already told us
 var qPre={};
 $('#qBook').addEventListener('click',function(){
-  var v={'Brakes':'v2','Oil & maintenance':'v1','Tires & storage':'v3','Pre-purchase inspection':'v5'}[qVal('job')]||'v4';
+  var v={'Brakes':'v2','Oil & maintenance':'v1','Tires & storage':'v3','Pre-purchase inspection':'v5','Second opinion':'v6'}[qVal('job')]||'v4';
   $('#'+v).checked=true; [['nm','qName'],['tel','qTel']].forEach(function(p){var el=$('#'+p[0]),nv=$('#'+p[1]).value.trim();
     if(!el.value.trim()||el.value===qPre[p[0]]){el.value=qPre[p[0]]=nv;setMsg(p[0],'')}}); // refresh what we filled in, never what they typed
   bkEdit({target:$('#'+v)});
 });
+function hol(x){return [1225,1226,101].indexOf((x.getMonth()+1)*100+x.getDate())>-1}
+function hrsOf(x){var g=x.getDay();return g===0||hol(x)?null:g===6?[8,14]:[7.5,18]}
+function isOpen(x){var h=hrsOf(x),t=x.getHours()+x.getMinutes()/60;return !!h&&t>=h[0]&&t<h[1]}
+function nextOpen(){var n=new Date(),h=hrsOf(n);if(h&&n.getHours()+n.getMinutes()/60<h[0])return 'today at '+(h[0]===8?'8:00':'7:30');
+  for(var i=1;i<9;i++){var x=new Date(n.getFullYear(),n.getMonth(),n.getDate()+i);h=hrsOf(x);if(h)return DN[x.getDay()]+' '+MN[x.getMonth()]+' '+x.getDate()+' at '+(h[0]===8?'8:00':'7:30')}}
+(function(){if(isOpen(new Date())){$('#qWhen').textContent='Sam texts you back within the hour.';return}
+  $('#openT').textContent='Closed now · opens '+nextOpen().replace(/ [A-Z][a-z]{2} \d+ at| at/,'');$('#openT').previousElementSibling.style.background='var(--mu)';
+  $('#qWhen').textContent='We\'re closed right now. Sam texts you back '+nextOpen()+'.'})();
 function isFull(x){return ((x.getDate()*5+x.getMonth())%7)===0}
 function nextSlots(){var out=[],d=new Date(),i=1,times=['9:00','7:30'];
-  while(out.length<2&&i<20){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i++);if(x.getDay()===0||isFull(x))continue;
+  while(out.length<2&&i<20){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i++);if(x.getDay()===0||hol(x)||isFull(x))continue;
     out.push({d:DN[x.getDay()]+' '+MN[x.getMonth()]+' '+x.getDate(),t:x.getDay()===6?'9:00':times[out.length],tm:i===2?'Tomorrow':(out.length?'Next':'Earliest')})}
   return out}
 function esc(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML}
@@ -1373,9 +1408,10 @@ function qFinish(){
   $('#qcStep').textContent='RO #24-0194'; $('#qcBar').style.transform='scaleX(1)';
   $('#qcH').textContent='Repair order';
   $('#qtyH').textContent='Got it, '+name+'.';
-  $('#qtyP').innerHTML='Sam will text you from (613) 555-0163 within the hour, usually sooner. '+(drv==='Not safely'?'Leave the car where it is; we\'ll sort out a tow on that call.':(job==='Strange noise'?'A 10-second video of the noise helps a lot.':'A photo of the dash or the problem helps if you have one.'));
+  $('#qtyP').innerHTML=''+(isOpen(new Date())?'Sam will text you from (613) 555-0163 within the hour. ':'We\'re closed right now. Sam will text you from (613) 555-0163 when we open, '+nextOpen()+'. ')+(drv==='Not safely'?'Leave the car where it is; we\'ll sort out a tow on that call.':(job==='Strange noise'?'A 10-second video of the noise helps a lot.':'A photo of the dash or the problem helps if you have one.'));
   $('#qSlots').innerHTML=nextSlots().map(function(s){return '<span><small>'+esc(s.tm)+'</small>'+esc(s.d)+' · '+s.t+'</span>'}).join('');
   var rows=[['Job',job],['Vehicle',qVal('veh')+(drv==='Not safely'?' · needs a tow':' · drivable')],['Area',$('#qArea').value.trim()],['Mobile',$('#qTel').value.trim()]];
+  if($('#qNote').value.trim())rows.push(['Note',$('#qNote').value.trim()]);
   if($('#qMail').value.trim())rows.push(['Email',$('#qMail').value.trim()]);
   $('#qRec').innerHTML=rows.map(function(r){return '<div class="trow"><span>'+r[0]+'</span><span>'+esc(r[1])+'</span></div>'}).join('');
   $('#qRl').hidden=true; var ty=$('#qty'); ty.hidden=false; if(!RM){ty.classList.add('qanim')}

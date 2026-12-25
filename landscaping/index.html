@@ -256,6 +256,7 @@ input[type=range]:disabled{cursor:not-allowed}
 .result{position:sticky;top:96px;background:var(--deep);color:#EEF0E2;padding:clamp(24px,3vw,40px);border-radius:2px}
 .result .mono{color:#AEB8A0}
 .res-price{display:block;margin:10px 0 4px;font:400 clamp(44px,4.6vw,72px)/1 var(--disp);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.pl-note{margin:0 0 12px;font-size:13.5px;line-height:1.45;color:#AEB8A0}
 .res-rows{margin:14px 0 26px;border-top:1px solid rgba(238,240,226,.18)}
 .res-rows div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(238,240,226,.12);font-size:14px}
 .res-rows dt{color:#AEB8A0}
@@ -363,6 +364,8 @@ body{transition:none}
 .qc-msg{margin:10px 0 0;min-height:1.3em;font-size:12.5px;color:#8B5A2B}
 .qf{clear:both;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
 .qf .f{display:grid;gap:3px;min-width:0;align-content:start}
+@media (max-width:350px){html,body{overflow-x:clip}}
+.qf .fw{grid-column:1/-1}
 .qf label{font:500 9.5px/1.2 var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
 .qf label i{font-style:normal;opacity:.7;text-transform:none;letter-spacing:.02em}
 .qf input{width:100%;min-width:0;border:0;border-bottom:1px solid rgba(30,36,27,.32);background:transparent;padding:7px 0 6px;font-size:16px;border-radius:0;transition:border-color .3s,box-shadow .3s}
@@ -685,7 +688,7 @@ body{transition:none}
       <div class="issue mono hero-fade"><span>Landscapes &amp; gardens</span><span>Ottawa · Zone 5a</span></div>
       <h1><span class="ln"><span>A yard</span></span><span class="ln"><span>you'll want</span></span><span class="ln"><span>to come <em>home</em></span></span><span class="ln"><span>to.</span></span></h1>
       <div class="h-foot hero-fade">
-        <p>Planting, stone and light, designed for a city that's under snow for four months a year. One team from the first sketch to the first spring.</p>
+        <p>Planting, stone and light, designed for a city that's under snow for four months a year. Small jobs start at $2,400, full yards at about $25,000.</p>
         <div class="h-cta"><a class="tel" href="tel:+16135550168">(613) 555-0168</a><a class="tel" href="#planner">Or price it zone by zone</a></div>
       </div>
     </div>
@@ -702,9 +705,9 @@ body{transition:none}
             <legend class="qc-q">What's the job?</legend>
             <span class="qc-sub mono">Pick all that apply</span>
             <div class="chips" data-name="job" data-multi>
-              <button type="button" class="chip" aria-pressed="false">Full design</button><button type="button" class="chip" aria-pressed="false">Patio or walkway</button><button type="button" class="chip" aria-pressed="false">Planting</button><button type="button" class="chip" aria-pressed="false">Retaining wall</button><button type="button" class="chip" aria-pressed="false">Lighting</button><button type="button" class="chip" aria-pressed="false">Sod &amp; grading</button>
+              <button type="button" class="chip" aria-pressed="false">Full design</button><button type="button" class="chip" aria-pressed="false">Patio or walkway</button><button type="button" class="chip" aria-pressed="false">Planting</button><button type="button" class="chip" aria-pressed="false">Retaining wall</button><button type="button" class="chip" aria-pressed="false">Lighting</button><button type="button" class="chip" aria-pressed="false">Sod &amp; grading</button><button type="button" class="chip" aria-pressed="false">Water problem</button><button type="button" class="chip" aria-pressed="false">Garden care</button><button type="button" class="chip" aria-pressed="false">Something else</button>
             </div>
-            <p class="qc-hint">Most Ottawa yards need two or three of these. Not sure? Pick Full design and we’ll talk it through.</p>
+            <p class="qc-hint">Not sure? Pick Full design and we’ll talk it through.</p>
             <p class="qc-msg" aria-live="polite"></p>
           </fieldset>
           <fieldset class="qc-step off" data-step="1">
@@ -713,7 +716,7 @@ body{transition:none}
             <div class="chips" data-name="yard" role="group" aria-labelledby="qYardL"><button type="button" class="chip" aria-pressed="false">Front</button><button type="button" class="chip" aria-pressed="false">Back</button><button type="button" class="chip" aria-pressed="false">Both</button></div>
             <div class="qc-gap"></div>
             <span class="qc-sub mono" id="qWhenL">Timing</span>
-            <div class="chips" data-name="when" role="group" aria-labelledby="qWhenL"><button type="button" class="chip" aria-pressed="false">This spring</button><button type="button" class="chip" aria-pressed="false">This fall</button><button type="button" class="chip" aria-pressed="false">Just planning</button></div>
+            <div class="chips" data-name="when" role="group" aria-labelledby="qWhenL"><button type="button" class="chip" aria-pressed="false">This spring</button><button type="button" class="chip" aria-pressed="false">This fall</button><button type="button" class="chip" aria-pressed="false">As soon as possible</button><button type="button" class="chip" aria-pressed="false">Just planning</button></div>
             <p class="qc-msg" aria-live="polite"></p>
           </fieldset>
           <fieldset class="qc-step off" data-step="2">
@@ -722,7 +725,9 @@ body{transition:none}
               <div class="f"><label for="qName">First name</label><input id="qName" name="given-name" autocomplete="given-name" autocapitalize="words" enterkeyhint="next"><span class="msg" aria-live="polite"></span></div>
               <div class="f"><label for="qTel">Phone</label><input id="qTel" name="tel" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="next"><span class="msg" aria-live="polite"></span></div>
               <div class="f"><label for="qWhere">Postal code or area</label><input id="qWhere" name="postal-code" autocomplete="postal-code" autocapitalize="characters" placeholder="K1Y or Westboro" enterkeyhint="next"><span class="msg" aria-live="polite"></span></div>
-              <div class="f"><label for="qMail">Email <i>(optional)</i></label><input id="qMail" name="email" type="email" inputmode="email" autocomplete="email" enterkeyhint="send"><span class="msg" aria-live="polite"></span></div>
+              <div class="f"><label for="qMail">Email <i>(optional)</i></label><input id="qMail" name="email" type="email" inputmode="email" autocomplete="email" enterkeyhint="next"><span class="msg" aria-live="polite"></span></div>
+              <div class="f fw"><label for="qNote">Anything else? <i>(optional)</i></label><input id="qNote" maxlength="300" enterkeyhint="send" placeholder="Leaning wall, two dogs"></div>
+              <p class="qc-hint fw" style="margin:0">Maren calls within one business day.</p>
             </div>
             <p class="qc-note" id="qNoteP" aria-live="polite"></p>
           </fieldset>
@@ -730,7 +735,7 @@ body{transition:none}
             <span class="mono" style="color:var(--fern)">Request received</span>
             <h3 id="qcThanks">Got it.</h3>
             <ol class="qc-next">
-              <li><span class="n">01</span><p><span id="qN1">Maren will call you today from</span> <a class="ph-no" href="tel:+16135550168">(613) 555-0168</a><span id="qN1b">, usually before 5 pm.</span></p></li>
+              <li><span class="n">01</span><p><span id="qN1">Maren will call you within one business day from</span> <a class="ph-no" href="tel:+16135550168">(613) 555-0168</a><span id="qN1b">.</span></p></li>
               <li><span class="n">02</span><p id="qN2">Snap a few photos of the yard from the back door. That's all we need to start.</p></li>
               <li><span class="n">03</span><p id="qN3">Site visits run Tuesday to Saturday. 90 minutes, free.</p></li>
             </ol>
@@ -795,12 +800,12 @@ body{transition:none}
       <p class="lead" data-r>Six things, done properly. Most yards need three of them. <span class="on-hover">Hover a line to see one we've built.</span></p>
     </div>
     <ul class="sv-list" id="svList">
-      <li data-r data-img="assets/planting-01.jpg"><span class="sv-n mono">01</span><span class="sv-t">Planting design</span><p class="sv-d">Native perennials, shrubs and trees chosen for zone 5a, clay soil and road salt.</p><span class="sv-p mono">From $3,500</span></li>
-      <li data-r data-img="assets/patio-detail.jpg" data-cls="stone"><span class="sv-n mono">02</span><span class="sv-t">Patios &amp; walkways</span><p class="sv-d">Flagstone and interlock on 10 to 12 inches of compacted base, so frost doesn't lift them.</p><span class="sv-p mono">From $9,000</span></li>
+      <li data-r data-img="assets/planting-01.jpg"><span class="sv-n mono">01</span><span class="sv-t">Planting design</span><p class="sv-d">Native perennials, shrubs and trees chosen for zone 5a, clay soil and road salt. Raised beds and low-upkeep gardens too.</p><span class="sv-p mono">From $3,500</span></li>
+      <li data-r data-img="assets/patio-detail.jpg" data-cls="stone"><span class="sv-n mono">02</span><span class="sv-t">Patios &amp; walkways</span><p class="sv-d">Flagstone and interlock on 10 to 12 inches of compacted base, so frost doesn't lift them.</p><span class="sv-p mono">Paths from $3,000, patios $9,000</span></li>
       <li data-r data-img="assets/project-02.jpg" data-cls="stone"><span class="sv-n mono">03</span><span class="sv-t">Retaining walls</span><p class="sv-d">Armour stone and block walls with drainage behind them. Engineered above 1 metre.</p><span class="sv-p mono">From $6,500</span></li>
       <li data-r data-img="assets/project-03.jpg" data-cls="dusk"><span class="sv-n mono">04</span><span class="sv-t">Garden lighting</span><p class="sv-d">Low-voltage LED on a timer. Paths, steps and one tree worth lighting.</p><span class="sv-p mono">From $2,800</span></li>
       <li data-r data-img="assets/project-01.jpg"><span class="sv-n mono">05</span><span class="sv-t">Sod &amp; grading</span><p class="sv-d">Regrade away from the foundation, four inches of topsoil, then sod that's watered in.</p><span class="sv-p mono">From $2,400</span></li>
-      <li data-r data-img="assets/crew-01.jpg"><span class="sv-n mono">06</span><span class="sv-t">First-year care</span><p class="sv-d">Six visits after we finish: watering checks, pruning, fall cleanup and a spring walk-through.</p><span class="sv-p mono">Included</span></li>
+      <li data-r data-img="assets/crew-01.jpg"><span class="sv-n mono">06</span><span class="sv-t">Garden care</span><p class="sv-d">Six visits in the first year are included with every garden we build. For other yards: spring and fall cleanups and bed care. No mowing or snow.</p><span class="sv-p mono">Cleanups from $380</span></li>
     </ul>
   </div>
   <div class="peek" id="peek" aria-hidden="true"><div class="ph" id="peekPh"></div></div>
@@ -841,7 +846,7 @@ body{transition:none}
       <div class="bl-scale">
         <div class="bl-track" id="blTrack" role="slider" tabindex="0" aria-label="Month" aria-valuemin="4" aria-valuemax="10" aria-valuenow="6" aria-valuetext="June"><i class="bl-fill" id="blFill"></i><span class="bl-knob"></span></div>
         <ol class="bl-ticks mono" id="blTicks"><li><button type="button" data-m="0">Apr</button></li><li><button type="button" data-m="1">May</button></li><li><button type="button" data-m="2">Jun</button></li><li><button type="button" data-m="3">Jul</button></li><li><button type="button" data-m="4">Aug</button></li><li><button type="button" data-m="5">Sep</button></li><li><button type="button" data-m="6">Oct</button></li></ol>
-        <p class="bl-note">Every plant here is hardy to zone 5a and takes Ottawa clay. Bloom times shift a week or two with the spring.</p>
+        <p class="bl-note">Every plant here is hardy to zone 5a and takes Ottawa clay. Bloom times shift a week or two with the spring. A few of them, like peony, hydrangea and bleeding heart, can make a dog sick, so we draw a pet-safe version if you have one.</p>
       </div>
       </div>
       <aside class="bl-read" aria-label="What's in flower">
@@ -858,12 +863,12 @@ body{transition:none}
 <section class="projects" id="work" data-tone="#E8E3D6" aria-labelledby="pjTitle">
   <div class="wrap">
     <p class="kicker mono" data-r><b>iv.</b> Selected gardens</p>
-    <h2 id="pjTitle" style="margin-top:20px"><span class="ln" data-l><span>Three yards,</span></span><span class="ln" data-l><span>three <em>years</em> on.</span></span></h2>
+    <h2 id="pjTitle" style="margin-top:20px"><span class="ln" data-l><span>Three yards,</span></span><span class="ln" data-l><span>three <em>budgets</em>.</span></span></h2>
     <div class="spread">
-      <figure class="pj pj1"><div class="ph" data-r="mask"><img src="assets/project-01.jpg" srcset="assets/m/project-01-640.jpg 640w, assets/m/project-01-960.jpg 960w, assets/project-01.jpg 1440w" sizes="(max-width:600px) 65vw, (max-width:1000px) 85vw, 53vw" alt="A layered perennial garden with a curved flagstone path in summer" loading="lazy" onerror="this.remove()"></div><figcaption class="mono"><span>Fig. 02 — Westboro, 2026</span><span>Planting · path · sod</span></figcaption></figure>
-      <figure class="pj pj2"><div class="ph stone" data-r="mask" style="--d:.1s"><img src="assets/project-02.jpg" srcset="assets/m/project-02-640.jpg 640w, assets/m/project-02-960.jpg 960w, assets/project-02.jpg 1353w" sizes="(max-width:600px) 32vw, (max-width:1000px) 42vw, 30vw" alt="Armour stone retaining wall with steps and grasses" loading="lazy" onerror="this.remove()"></div><figcaption class="mono"><span>Fig. 03 — The Glebe, 2025</span><span>Wall · steps</span></figcaption></figure>
+      <figure class="pj pj1"><div class="ph" data-r="mask"><img src="assets/project-01.jpg" srcset="assets/m/project-01-640.jpg 640w, assets/m/project-01-960.jpg 960w, assets/project-01.jpg 1440w" sizes="(max-width:600px) 65vw, (max-width:1000px) 85vw, 53vw" alt="A layered perennial garden with a curved flagstone path in summer" loading="lazy" onerror="this.remove()"></div><figcaption class="mono"><span>Fig. 02 — Westboro, 2026</span><span>Planting, path, sod · 9 days · $18,500</span></figcaption></figure>
+      <figure class="pj pj2"><div class="ph stone" data-r="mask" style="--d:.1s"><img src="assets/project-02.jpg" srcset="assets/m/project-02-640.jpg 640w, assets/m/project-02-960.jpg 960w, assets/project-02.jpg 1353w" sizes="(max-width:600px) 32vw, (max-width:1000px) 42vw, 30vw" alt="Armour stone retaining wall with steps and grasses" loading="lazy" onerror="this.remove()"></div><figcaption class="mono"><span>Fig. 03 — The Glebe, 2025</span><span>Wall, steps · 8 days · $21,000</span></figcaption></figure>
       <p class="pull" data-r>“We wanted a garden that still looks like something in February.”<span class="mono" style="display:block;margin-top:14px;color:var(--muted);font-style:normal">Example client brief</span></p>
-      <figure class="pj pj3"><div class="ph dusk" data-r="mask"><img src="assets/project-03.jpg" srcset="assets/m/project-03-640.jpg 640w, assets/m/project-03-960.jpg 960w, assets/m/project-03-1400.jpg 1400w, assets/project-03.jpg 1800w" sizes="(max-width:600px) 65vw, (max-width:1000px) 85vw, 60vw" alt="A lit patio and garden at dusk with a dining table and low path lights" loading="lazy" onerror="this.remove()"></div><figcaption class="mono"><span>Fig. 04 — Manotick, 2026</span><span>Patio · lighting · beds</span></figcaption></figure>
+      <figure class="pj pj3"><div class="ph dusk" data-r="mask"><img src="assets/project-03.jpg" srcset="assets/m/project-03-640.jpg 640w, assets/m/project-03-960.jpg 960w, assets/m/project-03-1400.jpg 1400w, assets/project-03.jpg 1800w" sizes="(max-width:600px) 65vw, (max-width:1000px) 85vw, 60vw" alt="A lit patio and garden at dusk with a dining table and low path lights" loading="lazy" onerror="this.remove()"></div><figcaption class="mono"><span>Fig. 04 — Manotick, 2026</span><span>Patio, lighting, beds · 3 weeks · $44,000</span></figcaption></figure>
     </div>
 
     <div class="ba-wrap">
@@ -894,8 +899,8 @@ body{transition:none}
     </div>
     <ol class="pr-steps">
       <li data-r><span class="pr-num">i.</span><div><h3>Site visit</h3><p>We walk the yard with you, note sun, slope, drainage and what's worth keeping, and test the soil.</p><span class="mono">90 minutes · free</span></div></li>
-      <li data-r><span class="pr-num">ii.</span><div><h3>3D plan</h3><p>A to-scale plan with plants, stone and lighting placed, plus a fixed price. Two rounds of changes included.</p><span class="mono">$1,200 · credited if we build</span></div></li>
-      <li data-r><span class="pr-num">iii.</span><div><h3>Build</h3><p>Hardscape first, then planting and light. One lead on site the whole time, and the yard is tidied every evening.</p><span class="mono">1 to 4 weeks</span></div></li>
+      <li data-r><span class="pr-num">ii.</span><div><h3>3D plan</h3><p>A to-scale plan with plants, stone and lighting placed, plus a fixed price. Two rounds of changes included. Like it? You sign a contract with the price, dates and payment stages, and 10% books your spot.</p><span class="mono">$1,200 · credited if we build</span></div></li>
+      <li data-r><span class="pr-num">iii.</span><div><h3>Build</h3><p>Hardscape first, then planting and light. One lead on site the whole time, and the yard is tidied every evening. You pay in stages, for work you can see.</p><span class="mono">1 to 4 weeks</span></div></li>
       <li data-r><span class="pr-num">iv.</span><div><h3>First-year care</h3><p>Six visits through the first year, so new plants make it through their first Ottawa winter.</p><span class="mono">Included</span></div></li>
     </ol>
   </div>
@@ -931,6 +936,7 @@ body{transition:none}
         <dl class="res-rows">
           <div><dt>Zones</dt><dd id="resZones">—</dd></div>
           <div><dt>Build time</dt><dd id="resWeeks">—</dd></div>
+          <div><dt>With HST</dt><dd id="resTax">—</dd></div>
           <div><dt>3D plan</dt><dd>$1,200, credited if we build</dd></div>
         </dl>
         <span class="mono">Best time to start</span>
@@ -940,10 +946,11 @@ body{transition:none}
         <form class="step2" id="plForm" novalidate>
           <div class="field"><label for="pn">Name</label><input id="pn" autocomplete="name" required><span class="msg" aria-live="polite"></span></div>
           <div class="field"><label for="pp">Phone</label><input id="pp" type="tel" inputmode="tel" autocomplete="tel" required><span class="msg" aria-live="polite"></span></div>
+          <p class="pl-note">Maren calls within one business day to set the day. Visits run Tuesday to Saturday.</p>
           <div class="field"><label for="pa">Neighbourhood</label><input id="pa" placeholder="e.g. Westboro"><span class="msg" aria-live="polite"></span></div>
           <button class="btn" type="submit">Send <span class="ar">→</span></button>
         </form>
-        <div class="sent" id="plSent" role="status"><span class="mono">Sent</span><b id="plSentT">We'll call within 1 business hour.</b><span style="display:block;margin-bottom:8px;font-size:14px">On <span id="plSentN" style="white-space:nowrap"></span></span><span style="color:#AEB8A0;font-size:14px">Nothing was actually sent. This is a concept site.</span></div>
+        <div class="sent" id="plSent" role="status"><span class="mono">Sent</span><b id="plSentT">We'll call within one business day.</b><span style="display:block;margin-bottom:8px;font-size:14px">On <span id="plSentN" style="white-space:nowrap"></span></span><span style="color:#AEB8A0;font-size:14px">Nothing was actually sent. This is a concept site.</span></div>
       </aside>
     </div>
   </div>
@@ -959,11 +966,19 @@ body{transition:none}
         <details><summary>When should I call you?</summary><p>Between November and February. Design happens over the winter, and the spring build calendar fills by March.</p></details>
         <details><summary>What's the best time to plant in Ottawa?</summary><p>Late August to late September. The soil is warm, the air is cool and fall rain does the watering. Spring is second best.</p></details>
         <details><summary>Will my patio heave in winter?</summary><p>Not if the base is right. We dig out 10 to 12 inches, lay compacted clear stone and grade it so water drains away before it can freeze under the stone.</p></details>
+        <details><summary>Water pools beside my house. Can you fix that?</summary><p>Often, yes. We measure the slope first, then regrade so water runs away from the foundation, sometimes with a buried drain. Regrading alone starts at $2,400. With drains, most jobs cost $4,000 to $12,000, and we can start in May. If the water is coming through a crack in the foundation, you need a waterproofing company first, and we'll say so.</p></details>
+        <details><summary>My retaining wall is leaning. Is it urgent?</summary><p>It can be. Keep people and cars away from it, and call us. We look at leaning walls within two business days. Taking one down and rebuilding it with drainage usually costs $9,000 to $20,000. Walls over 1 metre need an engineer's drawing, and we arrange it.</p></details>
+        <details><summary>How do payments work?</summary><p>You sign a written contract with a fixed price first. Then it's 10% to book, 40% when materials arrive, 40% when the stone work is done and 10% after the final walk-through. If anything changes, you approve the cost in writing before we do it.</p></details>
+        <details><summary>Can I see proof before I sign?</summary><p>Yes. Ask for the insurance and WSIB certificates, and the phone numbers of two past clients. We bring them to the site visit.</p></details>
+        <details><summary>Do you mow lawns or clear snow?</summary><p>No mowing and no snow. We do garden care for any yard: a spring or fall cleanup starts at $380, and monthly bed care from May to October starts at $220 a month.</p></details>
       </div>
       <div>
         <details><summary>Do I need a permit?</summary><p>Most gardens and patios don't. Retaining walls over 1 metre need an engineer's drawing and sometimes a permit, and anything near a property line or easement needs checking. We handle it.</p></details>
         <details><summary>Can you work with what I already have?</summary><p>Usually. We keep healthy trees and good stone and design around them. It saves money and the yard looks settled sooner.</p></details>
         <details><summary>What if a plant dies?</summary><p>During the first year, we replace any plant we installed that doesn't make it, as long as it was watered as agreed. After that, it's yours.</p></details>
+        <details><summary>Can you make a garden that's easy to look after?</summary><p>Yes. We build raised beds about 24 inches high, so you don't have to kneel, with shrubs and perennials that need two or three tidy-ups a year. A pair of raised beds, planted, starts at $2,900.</p></details>
+        <details><summary>What works with dogs and small children?</summary><p>We leave out plants that are toxic to pets, use tough shrubs along the fence where dogs run, and keep a patch of clover or hard-wearing grass. A small dog run in pea gravel starts at $1,800. The plant guarantee doesn't cover digging, so we fence new beds for the first season.</p></details>
+        <details><summary>Do you work on small yards and condo townhouses?</summary><p>Yes. We work in yards as small as 200 square feet. Stone instead of grass, with stepping stones and a few shrubs, starts at $4,500 there. For a condo, we give you the drawing and insurance papers the board asks for, and start when it approves.</p></details>
       </div>
     </div>
   </div>
@@ -1040,7 +1055,7 @@ body{transition:none}
 
 <footer>
   <div class="wrap">
-    <span>© Fernway Landscapes · Gardens, stone and light, Ottawa</span>
+    <span>© Fernway Landscapes · 88 Example Road, Ottawa · Phones Monday to Friday, 8 to 5</span>
     <span>Concept site designed by <a href="/preview-bkau8dt7/">Ottawa Web SEO</a>. Fernway Landscapes is fictional.</span>
   </div>
 </footer>
@@ -1232,9 +1247,9 @@ $('#rvNext').addEventListener('click', function(){ showRv(rvI+1); });
 
 /* ---------- planner ---------- */
 var Z = [
-  {k:'patio', name:'Patio', unit:'sq ft', min:80, max:600, step:20, v:240, on:true, rate:[48,75], hard:true, wk:1/220},
-  {k:'walk', name:'Walkway', unit:'lin ft', min:10, max:150, step:5, v:40, on:true, rate:[110,170], hard:true, wk:1/90},
-  {k:'beds', name:'Planting beds', unit:'sq ft', min:40, max:800, step:20, v:200, on:true, rate:[16,30], plant:true, wk:1/500},
+  {k:'patio', name:'Patio', unit:'sq ft', min:80, max:600, step:20, v:240, on:false, rate:[48,75], hard:true, wk:1/220},
+  {k:'walk', name:'Walkway', unit:'lin ft', min:10, max:150, step:5, v:40, on:false, rate:[110,170], hard:true, wk:1/90},
+  {k:'beds', name:'Planting beds', unit:'sq ft', min:40, max:800, step:20, v:240, on:true, rate:[16,30], plant:true, wk:1/500},
   {k:'light', name:'Lighting', unit:'fixtures', min:4, max:30, step:1, v:10, on:false, rate:[260,420], wk:1/30},
   {k:'wall', name:'Retaining wall', unit:'lin ft', min:8, max:120, step:4, v:32, on:false, rate:[160,280], hard:true, wk:1/45},
   {k:'sod', name:'Sod + grading', unit:'sq ft', min:200, max:5000, step:100, v:1200, on:false, rate:[2.4,4.2], plant:true, wk:1/4000}
@@ -1262,21 +1277,23 @@ var pShown=0, pLo=0, pHi=0, pShownHi=0;
 function plan(){
   var lo=0, hi=0, wk=0, names=[], hard=false, plant=false, light=false, grp={}, base=0, small=[];
   Z.forEach(function(z){ if(!z.on) return; var k=(z.k==='patio'||z.k==='walk')?'stone':z.k, q=grp[k]||(grp[k]={lo:0,hi:0,n:[]}); q.lo+=z.v*z.rate[0]; q.hi+=z.v*z.rate[1]; q.n.push(z.name.toLowerCase()); wk+=z.v*z.wk; names.push(z.name.toLowerCase()); if(z.hard) hard=true; if(z.plant) plant=true; if(z.k==='light') light=true; });
-  Object.keys(grp).forEach(function(k){ var q=grp[k], m=FLOOR[k]; base+=m; if(q.lo<m) small.push(q.n.join(' and ')); lo+=Math.max(q.lo,m); hi+=Math.max(q.hi,m*1.3); });
+  Object.keys(grp).forEach(function(k){ var q=grp[k], m=(k==='stone'&&q.n.join()==='walkway')?3000:FLOOR[k]; base+=m; if(q.lo<m) small.push(money(m)+' for '+q.n.join(' and ')); lo+=Math.max(q.lo,m); hi+=Math.max(q.hi,m*1.3); });
   pLo = Math.max(base, Math.floor(lo/500)*500); pHi = Math.ceil(hi/500)*500;
-  $('#resMin').textContent = small.length ? 'Uses our small-job minimum for '+small.join(', ')+'.' : '';
+  $('#resMin').textContent = small.length ? 'Small-job minimum: '+small.join(', ')+'. You can also build in stages, one zone a year.' : '';
+  if(grp.wall) $('#resMin').textContent += ' The wall price is for a new wall up to 3 feet high. Taking out an old one costs extra.';
   $('#resZones').textContent = names.length ? names.length+' — '+names.join(', ') : 'Pick a zone';
+  $('#resTax').textContent = names.length ? money(Math.round(pLo*1.13/100)*100)+' – '+money(Math.round(pHi*1.13/100)*100) : '—';
   $('#resWeeks').textContent = names.length ? Math.max(1,Math.round(wk))+(Math.max(1,Math.round(wk))===1?' week':' weeks')+' on site' : '—';
   var best;
   if(!names.length) best='—';
   else if(hard) best='Book this winter. Build in May or June, once the frost is out.';
-  else if(plant) best='Late August to September, when roots settle before frost.';
+  else if(plant) best=grp.sod?'Regrading can start in May. Sod settles best from late August to September.':'Late August to September, when roots settle before frost. May works too.';
   else if(light) best='Any time the ground isn\'t frozen, May to November.';
   $('#resSeason').textContent = best;
   if(RM){ pShown=pLo; pShownHi=pHi; }
 }
 plan(); pShown=pLo; pShownHi=pHi;
-$('#plGo').addEventListener('click', function(){ $('#plForm').classList.add('open'); this.style.display='none'; $('#pn').focus({preventScroll:true}); });
+$('#plGo').addEventListener('click', function(){ $('#plForm').classList.add('open'); this.style.display='none'; $('#pn').focus({preventScroll:true}); var f=$('#plForm'), r=f.getBoundingClientRect(); if(r.bottom>window.innerHeight-90) goTo(f,-Math.max(90,(window.innerHeight-f.offsetHeight)/2),.7); });
 function plMsg(el,m){ var f=el.closest('.field'); f.querySelector('.msg').textContent=m||''; el.setAttribute('aria-invalid',m?'true':'false'); return m; }
 function telMsg(v){ var d=telDigits(v); return d.length===10 ? (/^[2-9]\d\d[2-9]/.test(d)?'':'That number looks off. Check the area code?') : !d.length ? 'So we can call you back.' : d.length<10 ? 'Almost. We need all 10 digits.' : 'A digit too many. We need 10.'; }
 function telDigits(v){ var d=v.replace(/\D/g,''); return d.length===11&&d[0]==='1' ? d.slice(1) : d; }
@@ -1289,7 +1306,7 @@ $('#plForm').addEventListener('submit', function(e){
   if(a){ n.focus(); return; } if(b){ p.focus(); return; }
   this.classList.remove('open'); this.style.display='none';
   var ar=$('#pa').value.trim(), out=ar&&whereKind(ar)==='out';
-  $('#plSentT').textContent=out?'We’ll call today, and point you to someone closer.':'We\'ll call within 1 business hour.';
+  $('#plSentT').textContent=out?'We’ll call within one business day, and point you to someone closer.':'We\'ll call within one business day.';
   $('#plSentN').textContent=telShow(p.value);
   $('#plSent').classList.add('show');
 });
@@ -1366,11 +1383,12 @@ qc.addEventListener('submit', function(e){
   var t=$('#qcThanks'); t.textContent='Got it, '; var em=document.createElement('em'); em.textContent=qF.name.value.trim().split(/\s+/)[0]; t.appendChild(em); t.appendChild(document.createTextNode('.'));
   var rows=[['Job',qAns.job.join(', ')],['Yard',qAns.yard],['Timing',qAns.when],['Area',whereShow(qF.where.value)],['Phone',telShow(qF.tel.value)]];
   if(qF.mail.value.trim()) rows.push(['Email',qF.mail.value.trim()]);
+  if($('#qNote').value.trim()) rows.push(['Notes',$('#qNote').value.trim()]);
   var dl=$('#qcRecap'); dl.innerHTML='';
   rows.forEach(function(r){ var d=document.createElement('div'), dt=document.createElement('dt'), dd=document.createElement('dd'); dt.textContent=r[0]; dd.textContent=r[1]; d.appendChild(dt); d.appendChild(dd); dl.appendChild(d); });
   var ar=whereShow(qF.where.value), kind=whereKind(ar);
-  $('#qN1').textContent = kind==='out' ? ar+' is outside the area we work in, but Maren will still call you today from' : kind==='edge' ? ar+' is on the edge of our area. Maren will call you today from' : 'Maren will call you today from';
-  $('#qN1b').textContent = kind==='out' ? ' to point you to someone closer.' : kind==='edge' ? ' to check we can take it on.' : ', usually before 5 pm.';
+  $('#qN1').textContent = kind==='out' ? ar+' is outside the area we work in, but Maren will still call you within one business day from' : kind==='edge' ? ar+' is on the edge of our area. Maren will call you within one business day from' : 'Maren will call you within one business day from';
+  $('#qN1b').textContent = kind==='out' ? ' to point you to someone closer.' : kind==='edge' ? ' to check we can take it on.' : '.';
   $('#qN2').textContent = kind==='out' ? 'Snap a few photos of the yard anyway. Whoever takes it on will ask for them.' : 'Snap a few photos of the yard from the back door. That\'s all we need to start.';
   $('#qN3').textContent = kind==='out' ? 'Is the yard in Ottawa after all? Tap “Change my answers” and fix the area.' : kind==='edge' ? 'Out there we take full-design jobs, from May to October.' : 'Site visits run Tuesday to Saturday. 90 minutes, free.';
   qc.classList.add('done'); qDone=true; qCount.textContent='Sent';
@@ -1628,7 +1646,7 @@ function tick(t){
   if(!past && hdr.classList.contains('float') && y < 120){ hdr.classList.remove('float','show'); }
   if(past){ if(y < lastY-4) hdr.classList.add('show'); else if(y > lastY+4) hdr.classList.remove('show'); }
   // the season tabs sit at the very top of the screen while that scene is pinned, so the header stays out of their way
-  if(!RM){ var sr=seasonsEl.getBoundingClientRect(); if(sr.top<8 && sr.bottom>vh-8) hdr.classList.remove('show'); }
+  // the menu comes back on any scroll up, also inside the long seasons section
   lastY=y;
   mbar.classList.toggle('show', !qVis && !curtain.classList.contains('open'));
   toneTick(y,vh);

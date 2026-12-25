@@ -416,6 +416,7 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
 .qf input{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(244,244,240,.32);padding:8px 0 7px;font-size:16px;color:var(--off);border-radius:0;transition:border-color .3s,box-shadow .3s}
 .qf input::placeholder{color:rgba(244,244,240,.3)}
 .qf input:focus{outline:none;border-color:var(--yel);box-shadow:0 1px 0 var(--yel)}
+.qf.qw{grid-column:1/-1}
 .qf .hint{font-size:12px;line-height:1.35;color:var(--yel);min-height:16px}
 .qf.bad input{border-color:var(--yel)}
 .qq__err{font-size:13px;color:var(--yel);min-height:18px;margin-top:-6px}
@@ -626,7 +627,7 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
 </header>
 <nav class="menu" id="menu" aria-label="Mobile">
   <a href="#quote" data-quote>Get a quote</a><a href="#under">The base</a><a href="#winters">Five winters</a><a href="#measure">Measure</a><a href="#work">Work</a><a href="#sealing">Sealing</a><a href="#faq">FAQ</a>
-  <p>Call <a href="tel:+16135550167" style="display:inline;font:inherit;color:var(--yel)">(613) 555-0167</a> · Mon–Sat, May to November</p>
+  <p>Call <a href="tel:+16135550167" style="display:inline;font:inherit;color:var(--yel)">(613) 555-0167</a> · Mon–Sat all year. Paving May to November</p>
 </nav>
 
 <main id="top">
@@ -672,6 +673,7 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
           <label><input type="radio" name="job" value="Stamped concrete"><span>Stamped concrete</span></label>
           <label><input type="radio" name="job" value="Sealing"><span>Sealing</span></label>
           <label><input type="radio" name="job" value="Repair & patching"><span>Repair &amp; patching</span></label>
+          <label><input type="radio" name="job" value="Wider or drainage"><span>Wider or drainage</span></label>
         </div>
         <p class="qq__note">Not sure what you need? Pick the closest. We measure on site, free, and tell you straight.</p>
       </fieldset>
@@ -682,28 +684,30 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
           <label><input type="radio" name="size" value="Single"><span>Single</span></label>
           <label><input type="radio" name="size" value="Double"><span>Double</span></label>
           <label><input type="radio" name="size" value="Double + extension"><span>Double + extension</span></label>
-          <label><input type="radio" name="size" value="Country lane"><span>Country lane</span></label>
+          <label><input type="radio" name="size" value="Lane or parking lot"><span>Lane or parking lot</span></label>
         </div>
         <p class="lbl qq__sub" id="qWhenL">Timing</p>
         <div class="chips" role="radiogroup" aria-labelledby="qWhenL">
-          <label><input type="radio" name="when" value="This season"><span>This season</span></label>
-          <label><input type="radio" name="when" value="Next spring"><span>Next spring</span></label>
+          <label><input type="radio" name="when" value="As soon as possible"><span>Soon as possible</span></label>
+          <label><input type="radio" name="when" value="Later or just pricing"><span>Later or just pricing</span></label>
         </div>
       </fieldset>
       <fieldset class="qq__step" data-step="2" inert>
         <legend class="qq__q">Where do we send it?</legend>
+        <p class="qq__note" id="qP" style="margin:0 0 14px"></p>
         <div class="qrow">
           <div class="qf"><label for="qName">First name</label><input id="qName" name="name" autocomplete="given-name" aria-describedby="qNameH"><small class="hint" id="qNameH"></small></div>
           <div class="qf"><label for="qTel">Phone</label><input id="qTel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="613 555 0123" aria-describedby="qTelH"><small class="hint" id="qTelH"></small></div>
           <div class="qf"><label for="qArea">Postal code or area</label><input id="qArea" name="area" autocomplete="postal-code" placeholder="K2J or Barrhaven" aria-describedby="qAreaH"><small class="hint" id="qAreaH"></small></div>
           <div class="qf"><label for="qMail">Email <small>(optional)</small></label><input id="qMail" name="email" type="email" inputmode="email" autocomplete="email" aria-describedby="qMailH"><small class="hint" id="qMailH"></small></div>
+          <div class="qf qw"><label for="qNote">Anything else? <small>(optional)</small></label><input id="qNote" name="note" maxlength="300" placeholder="Water by the garage, slope"></div>
         </div>
       </fieldset>
       <div class="qq__done" role="status" aria-live="polite">
         <p class="lbl" style="color:var(--yel)">Received · just now</p>
         <h3 tabindex="-1" id="qDoneH">Got it.</h3>
         <ol>
-          <li>Nick calls you today from (613) 555-0167, usually within the hour.</li>
+          <li>Nick calls you from (613) 555-0167 within one business day, all winter too.</li>
           <li>We book a free 30-minute measure: tape, probe rod, and a look at where water sits.</li>
           <li>You get a written price the same day. That's the price on the bill.</li>
         </ol>
@@ -914,8 +918,8 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
       </div>
       <div class="grp">
         <span class="lbl">02 · Size</span>
-        <div class="dimrow"><label class="lbl" for="lenR">Length</label><input type="range" id="lenR" min="15" max="80" step="1" value="36"><div class="num"><input id="lenN" type="number" min="15" max="80" value="36" aria-label="Length in feet" inputmode="numeric"><small>FT</small></div></div>
-        <div class="dimrow"><label class="lbl" for="widR">Width</label><input type="range" id="widR" min="9" max="30" step="1" value="20"><div class="num"><input id="widN" type="number" min="9" max="30" value="20" aria-label="Width in feet" inputmode="numeric"><small>FT</small></div></div>
+        <div class="dimrow"><label class="lbl" for="lenR">Length</label><input type="range" id="lenR" min="15" max="80" step="1" value="36"><div class="num"><input id="lenN" type="number" min="15" max="600" value="36" aria-label="Length in feet" inputmode="numeric"><small>FT</small></div></div>
+        <div class="dimrow"><label class="lbl" for="widR">Width</label><input type="range" id="widR" min="9" max="30" step="1" value="20"><div class="num"><input id="widN" type="number" min="9" max="600" value="20" aria-label="Width in feet" inputmode="numeric"><small>FT</small></div></div>
       </div>
       <div class="grp">
         <span class="lbl">03 · Surface</span>
@@ -926,12 +930,12 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
         </div>
       </div>
       <div class="grp" style="border-bottom:0">
-        <span class="lbl">04 · Base repair</span>
+        <span class="lbl">04 · What's there now</span>
         <div class="seg" role="radiogroup" aria-label="Base repair needed">
           <label><input type="radio" name="base" value="no" checked><span>Base is solid</span></label>
           <label><input type="radio" name="base" value="yes"><span>Dips, cracks, puddles</span></label>
         </div>
-        <p style="font-size:14px;color:#55554f;margin-top:12px">Not sure? Pick “dips, cracks, puddles” if water sits on it after rain. We check on site either way.</p>
+        <p style="font-size:14px;color:#55554f;margin-top:12px">This prices a whole new driveway. Pick “dips, cracks, puddles” if water sits on it after rain. Only need a patch? Most small repairs cost $250 to $600. A long lane or a parking lot? Type its size above.</p>
       </div>
     </form>
     <div class="meas__vis" id="measOut" aria-live="polite">
@@ -973,6 +977,7 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
         <p class="rng"><span id="rng">$3.6k – $5.8k</span><small id="rngNote">Asphalt · CAD before tax · ballpark</small></p>
       </div>
       <p class="lbl days"><span id="days">On site 1–2 days</span><span id="cure">Drive on it after 3 days</span></p>
+      <p style="font-size:14px;line-height:1.5;color:#55554f;margin:14px 0">The price includes digging out the old driveway, the stone base, grading away from the house, paving and cleanup. Every job has the 5-year base warranty and $5M insurance.</p>
       <form class="contact" id="contactForm" novalidate>
         <div class="field"><label class="lbl" for="cName">Name</label><input id="cName" autocomplete="name" required></div>
         <div class="field"><label class="lbl" for="cPhone">Phone</label><input id="cPhone" type="tel" autocomplete="tel" required></div>
@@ -983,7 +988,7 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
       <div class="sent" role="status" tabindex="-1">
         <p class="lbl" style="color:var(--yel)">Received · just now</p>
         <h4 id="sentH">Got it.</h4>
-        <p id="sentP" style="color:rgba(244,244,240,.8);font-size:15px;margin-bottom:12px">Nick calls you within the hour from (613) 555-0167 to book the on-site measure.</p>
+        <p id="sentP" style="color:rgba(244,244,240,.8);font-size:15px;margin-bottom:12px">Nick calls you within one business day from (613) 555-0167 to book the on-site measure.</p>
         <p class="demo">This is a demo site by Ottawa Web SEO. Nothing was sent. Want one like it for your business? <a href="/preview-bkau8dt7/#start">See how →</a></p>
       </div>
     </div>
@@ -1067,6 +1072,7 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
         <tr class="pick"><th scope="row">Every two</th><td class="wh">Inspection every May, crack fill every year, full seal every second year. Price locked for three years.</td><td class="pr">$190 / yr</td></tr>
         <tr><th scope="row">Annual</th><td class="wh">For high-traffic or older driveways. Crack fill and a seal coat every summer.</td><td class="pr">$320 / yr</td></tr>
       </tbody>
+      <tfoot><tr><td colspan="3" class="wh" style="padding-top:18px">Before HST: a $390 seal is about $441 with it. You get one fixed price in writing, and you pay after the work is done. <a href="#quote" data-quote style="text-decoration:underline;text-underline-offset:3px">Get a sealing quote →</a></td></tr></tfoot>
     </table>
     <figure class="ph" data-cap="PHOTO · sealing.jpg" data-rv="rise"><img src="assets/sealing.jpg" srcset="assets/m/sealing-640.jpg 640w, assets/m/sealing-960.jpg 960w, assets/sealing.jpg 1353w" sizes="(max-width:600px) 67vw, (max-width:1000px) 85vw, 30vw" alt="A squeegee pulling fresh sealer across an asphalt driveway, low summer sun." loading="lazy" onerror="this.remove()"></figure>
   </div>
@@ -1081,10 +1087,18 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
   <div class="faq">
     <details><summary><span>Q.01</span>When can I drive on it?<i></i></summary><p class="a">Asphalt: three days for cars, a week for anything heavy, and avoid turning the wheel while parked for the first month in summer heat. Interlock: right away. Stamped concrete: seven days.</p></details>
     <details><summary><span>Q.02</span>Why does my driveway crack every spring?<i></i></summary><p class="a">Usually a thin or wet base. Frost lifts it unevenly, the surface cracks, water gets in, and the next freeze makes it worse. Resurfacing on top of a bad base just restarts the clock.</p></details>
-    <details><summary><span>Q.03</span>Asphalt, interlock or stamped concrete?<i></i></summary><p class="a">Asphalt is the best value and easy to repair. Interlock costs more but lifts out and goes back if something shifts. Stamped concrete looks sharp but can crack in freeze-thaw and is hard to patch. We'll tell you which suits your lot.</p></details>
+    <details><summary><span>Q.03</span>Asphalt, interlock or stamped concrete?<i></i></summary><p class="a">Asphalt is the best value and easy to repair. Interlock costs more but lifts out and goes back if something shifts. Stamped concrete looks sharp but can crack in freeze-thaw and is hard to patch. We'll tell you which suits your lot. For interlock, you choose from greys, charcoals and sand tones, laid straight, in a herringbone or with a border. We bring samples to the measure. Curves, borders and thicker stones move the price up.</p></details>
     <details><summary><span>Q.04</span>Do I need a permit to widen it?<i></i></summary><p class="a">If you're changing where the driveway meets the street, the City of Ottawa needs to approve it. We check the rules for your lot and handle the application when one is needed.</p></details>
     <details><summary><span>Q.05</span>When is paving season?<i></i></summary><p class="a">Roughly May to early November, while asphalt plants are running and the ground isn't frozen. Spring books up fast; the measure is free any time of year.</p></details>
     <details><summary><span>Q.06</span>Can you pave over my old driveway?<i></i></summary><p class="a">Sometimes, if the base is solid and there's height to spare at the garage. If it's heaving or holding water, an overlay will crack in a year or two and we'll say so.</p></details>
+    <details><summary><span>Q.07</span>Can you fix just a pothole or a crack?<i></i></summary><p class="a">Yes. Most small repairs cost $250 to $600, and the smallest visit is $250. If the base is solid, a patch lasts years. If the same spot keeps sinking, we'll show you why and price the proper fix.</p></details>
+    <details><summary><span>Q.08</span>Water runs toward my garage. Can you fix that?<i></i></summary><p class="a">Usually. We check the slope with a level, then regrade the driveway, add a channel drain at the garage door, or both. A drain usually costs $1,800 to $3,200. If the water comes from a downspout, we'll tell you, because that fix is much cheaper.</p></details>
+    <details><summary><span>Q.09</span>What does widening cost, with the permit?<i></i></summary><p class="a">Room for one more car usually costs $2,500 to $5,500 in asphalt. We draw the plan and file the city application for you. Lowering the curb usually adds $900 to $1,800. City fees are extra and shown on the quote. Allow about four weeks for approval. Ottawa limits how wide a driveway can be, so we check your lot before you pay anything.</p></details>
+    <details><summary><span>Q.10</span>Do you pave long country lanes?<i></i></summary><p class="a">Yes. For a gravel lane with a good base, asphalt usually runs $5 to $8 a square foot. A 300-foot lane, 10 feet wide, is about $15,000 to $24,000 before HST. A weak base costs more, and we check it on the free visit.</p></details>
+    <details><summary><span>Q.11</span>Can you make a gentle, smooth slope for a wheelchair?<i></i></summary><p class="a">Yes. We aim for a slope of 1 in 20 or gentler, with no lip at the garage or the walkway. A step-free path to the door usually adds $1,500 to $4,000. Asphalt or concrete rolls smoother than interlock. We measure with you there, so the path and the parking space fit how you use them.</p></details>
+    <details><summary><span>Q.12</span>Do you do parking lots?<i></i></summary><p class="a">Yes, up to about 40 cars. A 20-car lot usually costs $32,000 to $50,000 before HST. We work in halves so tenants can still park, and repaint the lines. You get insurance and WSIB papers before we start, and one invoice with HST shown.</p></details>
+    <details><summary><span>Q.13</span>How do payments work?<i></i></summary><p class="a">You pay 10% to hold your date and the rest when the job is done and you've walked it with Nick. Small repairs and sealing are paid at the end. Card, e-Transfer or cheque. We never knock on doors or ask for cash up front.</p></details>
+    <details><summary><span>Q.14</span>Do you clear snow?<i></i></summary><p class="a">No. We pave, repair and seal from May to November.</p></details>
   </div>
 </section>
 
@@ -1136,7 +1150,7 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
         <label class="lbl" for="areaIn">Neighbourhood or postal code</label>
         <div class="row"><input id="areaIn" autocomplete="postal-code" placeholder="Barrhaven or K2J" spellcheck="false"><button class="btn btn--dark" type="submit">Check <span class="arr" aria-hidden="true">→</span></button></div>
       </form>
-      <p class="areaOut" id="areaOut" aria-live="polite">Fifteen example jobs from this season. Pick a square to see the job.</p>
+      <p class="areaOut" id="areaOut" aria-live="polite">Fifteen example jobs from this season. Pick a square to see the street, the job and the date.</p>
       <ul class="key" aria-label="Map key">
         <li><i style="background:#141414;box-shadow:inset 0 0 0 2px #F2C230"></i>New asphalt</li>
         <li><i style="background:#76746d"></i>Interlock</li>
@@ -1498,6 +1512,8 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
   let picked = '';
   const cur = { L: 36, Wd: 20 }, shown = { L: 36, Wd: 20, lo: 0, hi: 0 }, tgt = { lo: 0, hi: 0 };
   let mRaf = 0;
+  // sizes past the sliders, such as a long lane or a parking lot: the drawing stops at its edge, the price doesn't
+  const big = { L: 0, Wd: 0 };
   const K = 5.4, TOP = 64;
   const setFill = r => r.style.setProperty('--fill', ((r.value - r.min) / (r.max - r.min) * 100) + '%');
   function geom(L, Wd) {
@@ -1509,9 +1525,9 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
     set($('#garage'), { x: x + w / 2 - Math.min(w, 18 * K) / 2, width: Math.min(w, 18 * K) });
     const yb = TOP + h;
     set($('#dimL'), {}); $('#dimL').setAttribute('d', `M${x + w + 16} ${TOP} V${yb} M${x + w + 10} ${TOP} H${x + w + 22} M${x + w + 10} ${yb} H${x + w + 22}`);
-    set($('#dimLt'), { x: x + w + 30, y: TOP + h / 2 }); $('#dimLt').setAttribute('transform', `rotate(90 ${(x + w + 30).toFixed(1)} ${(TOP + h / 2).toFixed(1)})`); $('#dimLt').textContent = Math.round(L) + ' FT';
+    set($('#dimLt'), { x: x + w + 30, y: TOP + h / 2 }); $('#dimLt').setAttribute('transform', `rotate(90 ${(x + w + 30).toFixed(1)} ${(TOP + h / 2).toFixed(1)})`); $('#dimLt').textContent = (big.L || Math.round(L)) + ' FT';
     $('#dimW').setAttribute('d', `M${x} ${yb + 14} H${x + w} M${x} ${yb + 8} V${yb + 20} M${x + w} ${yb + 8} V${yb + 20}`);
-    set($('#dimWt'), { x: x + w / 2, y: yb + 32 }); $('#dimWt').textContent = Math.round(Wd) + ' FT';
+    set($('#dimWt'), { x: x + w / 2, y: yb + 32 }); $('#dimWt').textContent = (big.Wd || Math.round(Wd)) + ' FT';
     set($('#street'), { y: yb + 44 }); $('#streetLine').setAttribute('d', `M-600 ${yb + 70} H1020`); set($('#streetT'), { y: yb + 59 });
   }
   const money = n => n >= 10000 ? '$' + Math.round(n / 1000) + 'k' : '$' + (n / 1000).toFixed(1) + 'k';
@@ -1531,38 +1547,38 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
     setFill(lenR); setFill(widR);
     const mat = $('input[name=mat]:checked').value, base = $('input[name=base]:checked').value === 'yes';
     picked = mat + (base ? 'yes' : 'no');
-    const area = Math.round(cur.L * cur.Wd + (turn ? 120 : 0));
+    const area = Math.round((big.L || cur.L) * (big.Wd || cur.Wd) + (turn ? 120 : 0));
     $('#sqft').textContent = area.toLocaleString('en-CA');
     const [rl, rh, name, days, cure] = RATE[mat];
     tgt.lo = Math.max(2500, area * (rl + (base ? 2 : 0))); tgt.hi = Math.max(3800, area * (rh + (base ? 4 : 0)));
     tgt.lo = Math.round(tgt.lo / 100) * 100; tgt.hi = Math.round(tgt.hi / 100) * 100;
-    $('#rngNote').textContent = `${name}${base ? ' + base repair' : ''} · CAD before tax · ballpark`;
+    $('#rngNote').textContent = `${name}${base ? ' + extra base work' : ''} · CAD before tax · ballpark · with HST ${money(Math.round(tgt.lo * 1.13 / 100) * 100)} – ${money(Math.round(tgt.hi * 1.13 / 100) * 100)}`;
     if ($('#measOut').classList.contains('is-sent')) sentText();
-    $('#days').textContent = days; $('#cure').textContent = cure;
+    $('#days').textContent = area > 2600 ? 'We confirm the days on site' : days; $('#cure').textContent = cure;
     $$('.mat').forEach(r => (r.style.opacity = r.dataset.m === mat ? 1 : 0));
     $('#turnG').style.opacity = turn ? 1 : 0;
     if (motion) { if (!mRaf) mRaf = requestAnimationFrame(mTick); }
     else { Object.assign(shown, { L: cur.L, Wd: cur.Wd, lo: tgt.lo, hi: tgt.hi }); geom(cur.L, cur.Wd); $('#rng').textContent = `${money(tgt.lo)} – ${money(tgt.hi)}`; }
   }
-  const sync = (r, n) => {
+  const sync = (r, n, key) => {
     // typing updates the drawing and price straight away; out-of-range numbers settle when you leave the field
-    n.addEventListener('input', () => { const x = +n.value; if (n.value === '' || x < +r.min || x > +r.max) return; r.value = x; $$('input[name=pre]').forEach(i => (i.checked = false)); measure(); });
-    r.addEventListener('input', () => { n.value = r.value; $$('input[name=pre]').forEach(i => (i.checked = false)); measure(); });
-    n.addEventListener('change', () => { const nv = n.value === '' ? +r.value : clamp(Math.round(+n.value), +r.min, +r.max); n.value = nv; if (nv === +r.value) return; r.value = nv; $$('input[name=pre]').forEach(i => (i.checked = false)); measure(); });
+    n.addEventListener('input', () => { const x = +n.value; if (n.value === '' || x < +r.min || x > 600) return; big[key] = x > +r.max ? Math.round(x) : 0; r.value = x; $$('input[name=pre]').forEach(i => (i.checked = false)); measure(); });
+    r.addEventListener('input', () => { big[key] = 0; n.value = r.value; $$('input[name=pre]').forEach(i => (i.checked = false)); measure(); });
+    n.addEventListener('change', () => { const nv = n.value === '' ? (big[key] || +r.value) : clamp(Math.round(+n.value), +r.min, 600); n.value = nv; big[key] = nv > +r.max ? nv : 0; r.value = nv; $$('input[name=pre]').forEach(i => (i.checked = false)); measure(); });
   };
-  sync(lenR, lenN); sync(widR, widN);
-  $$('input[name=pre]').forEach(i => i.addEventListener('change', () => { const [L, Wd, t] = PRE[i.value]; lenR.value = lenN.value = L; widR.value = widN.value = Wd; turn = t; measure(); }));
+  sync(lenR, lenN, 'L'); sync(widR, widN, 'Wd');
+  $$('input[name=pre]').forEach(i => i.addEventListener('change', () => { const [L, Wd, t] = PRE[i.value]; big.L = big.Wd = 0; lenR.value = lenN.value = L; widR.value = widN.value = Wd; turn = t; measure(); }));
   $$('input[name=mat], input[name=base]').forEach(i => i.addEventListener('change', measure));
   shown.lo = 0; shown.hi = 0; measure();
   // Back or reload: the browser refills the controls after this script has run, so price what they now say
   const resync = () => {
     const pr = $('input[name=pre]:checked'), t = !!pr && PRE[pr.value][2], sel = n => $('input[name=' + n + ']:checked').value;
     if (+lenR.value === cur.L && +widR.value === cur.Wd && sel('mat') + sel('base') === picked && (t === turn || !pr)) return;
-    turn = t; lenN.value = lenR.value; widN.value = widR.value; measure();
+    turn = t; big.L = big.Wd = 0; lenN.value = lenR.value; widN.value = widR.value; measure();
   };
   d.addEventListener('DOMContentLoaded', resync); addEventListener('pageshow', resync);
   const cName = $('#cName'), cPhone = $('#cPhone'), cErr = $('#cErr');
-  function sentText() { $('#sentP').textContent = `Nick calls you within the hour from (613) 555-0167 to book the on-site measure. Your numbers so far: ${$('#sqft').textContent} sq ft, ${$('#rngNote').textContent.split(' · ')[0].toLowerCase()}, ${money(tgt.lo)} – ${money(tgt.hi)}.`; }
+  function sentText() { $('#sentP').textContent = `Nick calls you within one business day from (613) 555-0167 to book the on-site measure. Your numbers so far: ${$('#sqft').textContent} sq ft, ${$('#rngNote').textContent.split(' · ')[0].toLowerCase()}, ${money(tgt.lo)} – ${money(tgt.hi)}.`; }
   const cBad = () => {
     if (!cName.value.trim()) return [cName, 'Add a name, so we know who to ask for.'];
     const n = cPhone.value.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, '').length;
@@ -1612,6 +1628,8 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
     inp.addEventListener('blur', () => { if (inp.value) hint(inp, checks[id](inp.value)); });
     inp.addEventListener('input', () => { if (inp.closest('.qf').classList.contains('bad')) hint(inp, checks[id](inp.value)); });
   });
+  const QS = { 'Single': 'A single asphalt driveway usually costs $2,500 to $3,800.', 'Double + extension': 'A double asphalt driveway with an extension usually costs $4,600 to $7,400.', 'Lane or parking lot': 'A 300-foot lane usually costs $15,000 to $24,000, a 20-car lot $32,000 to $50,000.' };
+  const QP = { 'New asphalt': 'A double asphalt driveway usually costs $3,600 to $5,800.', 'Interlock': 'A double interlock driveway usually costs $15,800 to $25,200.', 'Stamped concrete': 'A double stamped driveway usually costs $10,800 to $17,300.', 'Sealing': 'Sealing a double driveway is $290 to $390.', 'Repair & patching': 'Most small repairs cost $250 to $600.', 'Wider or drainage': 'Widening for one more car usually costs $2,500 to $5,500.' };
   function qValid() {
     // the second half of a double-click on Continue: don't scold, or send, a step nobody has seen yet
     const quick = performance.now() - qAt < 600;
@@ -1633,11 +1651,13 @@ footer{background:var(--asph);color:var(--mut);padding:36px var(--pad);font-size
   qf.addEventListener('submit', e => {
     e.preventDefault();
     if (qDone || !qValid()) return;
+    if (qi === 1) $('#qP').textContent = ($('input[name=job]:checked', qf).value === 'New asphalt' && QS[$('input[name=size]:checked', qf).value] || QP[$('input[name=job]:checked', qf).value]) + ' Before HST. Nick calls within one business day.';
     if (qi < 2) { qShow(qi + 1); qFirst().focus({ preventScroll: true }); return; }
     const name = $('#qName').value.trim().split(/\s+/)[0];
     const nm = name.charAt(0).toUpperCase() + name.slice(1);
     $('#qDoneH').textContent = `Got it, ${nm}.`;
     const rows = [['Job', $('input[name=job]:checked', qf).value], ['Size', $('input[name=size]:checked', qf).value], ['Timing', $('input[name=when]:checked', qf).value], ['Area', $('#qArea').value.trim().toUpperCase().length <= 7 && /\d/.test($('#qArea').value) ? $('#qArea').value.trim().toUpperCase() : $('#qArea').value.trim()], ['Call', $('#qTel').value.trim()]];
+    if ($('#qNote').value.trim()) rows.push(['Notes', $('#qNote').value.trim()]);
     const dl = $('#qRecap'); dl.textContent = '';
     rows.forEach(([k, v]) => { const dt = d.createElement('dt'), dd = d.createElement('dd'); dt.textContent = k; dd.textContent = v; dl.append(dt, dd); });
     qDone = true; qf.classList.add('is-done');

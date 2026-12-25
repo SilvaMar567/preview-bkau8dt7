@@ -174,6 +174,8 @@ h1 em{color:var(--cu)}
 .qc-chip input:focus-visible+span{outline:2px solid var(--cu);outline-offset:2px}
 .qc-chips.c3 .qc-chip span{align-items:center;text-align:center;min-height:46px}
 .qc-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+@media (max-width:350px){html,body{overflow-x:clip}}
+.qc-w{grid-column:1/-1}.qc-p{margin:0 0 12px;font-size:13.5px;line-height:1.45;color:#334E68}.qc-err a{color:inherit;font-weight:600}
 .qc-f{display:grid;gap:4px;min-width:0}
 .qc-f label{font:500 10px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .qc-f label i{font-style:normal;text-transform:none;letter-spacing:0;font-family:var(--text);font-size:11px}
@@ -557,7 +559,7 @@ main{background:var(--page)}
   .arch img{object-position:72% 70%}
   .arch-cap{align-items:flex-end;text-align:right}
   .qc{grid-area:1/1;width:100%;justify-self:stretch;margin-top:8px;padding:24px 20px 16px}
-  .h-cta .btn.line{display:none}
+  .h-cta .btn.line{background:var(--cu);color:#FFF8F2;border-color:var(--cu)}
   .own-grid{grid-template-columns:1fr}
   .own-ph,.own-cap{max-width:420px}
   .emerg .wrap{grid-template-columns:1fr;gap:16px}
@@ -670,7 +672,7 @@ main{background:var(--page)}
 <section class="hero tone" data-pipe="L" data-tone="#FAFAF7" aria-label="Introduction">
   <div class="wrap">
     <div class="h-txt">
-      <div class="h-meta mono hero-fade"><span><i></i>On call now</span><span>Licensed · Insured</span><span>Ottawa + area</span></div>
+      <div class="h-meta mono hero-fade"><span><i></i>On call now</span><span>Licensed · Insured</span><span>Service en français</span></div>
       <h1><span class="ln"><span>Fixed right,</span></span><span class="ln"><span>the <em>first</em></span></span><span class="ln"><span>time.</span></span></h1>
       <div class="h-sub hero-fade">
         <p>You get the price before we pick up a wrench. Boot covers on, floors wiped, and a photo of the fix before we leave.</p>
@@ -692,7 +694,7 @@ main{background:var(--page)}
               <label class="qc-chip"><input type="radio" name="job" value="Water heater"><span>Water heater</span></label>
               <label class="qc-chip"><input type="radio" name="job" value="Sump &amp; backflow"><span>Sump &amp; backflow</span></label>
               <label class="qc-chip"><input type="radio" name="job" value="Bathroom or reno"><span>Bathroom or reno</span></label>
-              <label class="qc-chip"><input type="radio" name="job" value="Something else"><span>Something else</span></label>
+              <label class="qc-chip"><input type="radio" name="job" value="Toilet, tap or other"><span>Toilet, tap or other</span></label>
             </div>
           </fieldset>
           <div class="qc-step off" data-step="2">
@@ -709,18 +711,21 @@ main{background:var(--page)}
               <div class="qc-chips c2">
                 <label class="qc-chip"><input type="radio" name="home" value="Detached house"><span>Detached house</span></label>
                 <label class="qc-chip"><input type="radio" name="home" value="Semi or townhouse"><span>Semi or townhouse</span></label>
-                <label class="qc-chip"><input type="radio" name="home" value="Condo"><span>Condo</span></label>
+                <label class="qc-chip"><input type="radio" name="home" value="Condo or apartment"><span>Condo or apartment</span></label>
                 <label class="qc-chip"><input type="radio" name="home" value="Rural, on a well"><span>Rural, on a well</span></label>
+                <label class="qc-chip"><input type="radio" name="home" value="Rental building"><span>Rental building</span></label>
               </div>
             </fieldset>
           </div>
           <div class="qc-step off" data-step="3">
             <p class="qc-q">Where do we send it?</p>
+            <p class="qc-p" id="qcP"></p>
             <div class="qc-fields">
               <div class="qc-f"><label for="qName">First name</label><input id="qName" name="name" autocomplete="given-name" autocapitalize="words" enterkeyhint="next"><span class="msg" id="qNameM">Add your first name so we know who to ask for.</span></div>
               <div class="qc-f"><label for="qTel">Phone</label><input id="qTel" name="tel" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="next"><span class="msg" id="qTelM">That looks short. Ten digits, like 613 555 0119.</span></div>
               <div class="qc-f"><label for="qPc">Postal code or area</label><input id="qPc" name="area" autocomplete="postal-code" autocapitalize="characters" enterkeyhint="next"><span class="msg" id="qPcM">A postal code like K2P, or a neighbourhood.</span></div>
-              <div class="qc-f"><label for="qMail">Email <i>(optional)</i></label><input id="qMail" name="email" type="email" inputmode="email" autocomplete="email" enterkeyhint="send"><span class="msg" id="qMailM">That email looks off. You can leave it blank.</span></div>
+              <div class="qc-f"><label for="qMail">Email <i>(optional)</i></label><input id="qMail" name="email" type="email" inputmode="email" autocomplete="email" enterkeyhint="next"><span class="msg" id="qMailM">That email looks off. You can leave it blank.</span></div>
+              <div class="qc-f qc-w"><label for="qNote">Anything else? <i>(optional)</i></label><input id="qNote" maxlength="300" enterkeyhint="send" placeholder="Tank is 13 years old, landlord pays"></div>
             </div>
           </div>
           <div class="qc-done off" id="qcDone" tabindex="-1" role="status">
@@ -745,7 +750,7 @@ main{background:var(--page)}
 <section class="emerg" data-pipe="L" aria-label="Emergency line">
   <div class="wrap">
     <div class="clock mono"><span>Ottawa · now</span><b id="clock">--:--</b></div>
-    <p>Water where it shouldn't be? Call now, day or night.<span>First, close the main shut-off. It's usually beside the water meter in the basement. Turn it clockwise.</span></p>
+    <p>Water where it shouldn't be? Call now, day or night.<span>We usually arrive in about 75 minutes in central Ottawa (example). First, close the main shut-off. It's usually beside the water meter in the basement. Turn it clockwise.</span></p>
     <a class="big" href="tel:+16135550119">(613) 555-0119</a>
   </div>
 </section>
@@ -863,7 +868,7 @@ main{background:var(--page)}
           </div>
           <p class="mono" style="color:var(--muted);margin:22px 0 0">Want us to look? Pick a time</p>
           <div class="slots" id="slots" role="group" aria-label="Time slots">
-            <button type="button" data-slot="Today, next available" aria-pressed="false"><b>Today</b><span>Next available</span></button>
+            <button type="button" data-slot="Next available time" aria-pressed="false"><b>Next available</b><span>We call to confirm</span></button>
             <button type="button" data-slot="Tomorrow morning, 8–12" aria-pressed="false"><b>Tomorrow AM</b><span>8 – 12</span></button>
             <button type="button" data-slot="Tomorrow afternoon, 12–5" aria-pressed="false"><b>Tomorrow PM</b><span>12 – 5</span></button>
           </div>
@@ -890,9 +895,10 @@ main{background:var(--page)}
       <div class="svc" data-r><h3><span class="tee-a"></span>Drains &amp; sewer lines</h3><p>Snaking, hydro-jetting and a camera down the line so you see the problem we found.</p><span class="from">From<b>$165</b></span></div>
       <div class="svc" data-r><h3><span class="tee-a"></span>Water heaters</h3><p>Tank and tankless, gas and electric. Most replacements done the same day.</p><span class="from">From<b>$1,900</b></span></div>
       <div class="svc" data-r><h3><span class="tee-a"></span>Leaks &amp; repairs</h3><p>Faucets, valves, supply lines and pinhole leaks in old copper.</p><span class="from">From<b>$150</b></span></div>
-      <div class="svc" data-r><h3><span class="tee-a"></span>Sump pumps &amp; backflow</h3><p>New pumps, battery backups and backwater valves before the spring melt.</p><span class="from">From<b>$750</b></span></div>
+      <div class="svc" data-r><h3><span class="tee-a"></span>Sump pumps &amp; backflow</h3><p>New pumps, battery backups and backwater valves before the spring melt. Valves from $2,800, permit included.</p><span class="from">From<b>$750</b></span></div>
       <div class="svc" data-r><h3><span class="tee-a"></span>Frozen pipes</h3><p>Thawing without open flame, then insulation or a re-route so it doesn't happen at −30 again.</p><span class="from">From<b>$220</b></span></div>
-      <div class="svc" data-r><h3><span class="tee-a"></span>Water treatment</h3><p>Softeners and filtration for well water in Greely, Manotick and the rural edges.</p><span class="from">From<b>$1,400</b></span></div>
+      <div class="svc" data-r><h3><span class="tee-a"></span>Water treatment</h3><p>Softeners and filtration for well water in Greely, Manotick and the rural edges. We fix well pumps and pressure tanks too.</p><span class="from">From<b>$1,400</b></span></div>
+      <div class="svc" data-r><h3><span class="tee-a"></span>Bathrooms &amp; renovations</h3><p>Rough-in and finish plumbing, including new drains under a basement floor. Permit and inspection included.</p><span class="from">From<b>$4,500</b></span></div>
     </div>
   </div>
 </section>
@@ -906,13 +912,13 @@ main{background:var(--page)}
       <ul class="points">
         <li data-r><span class="n">1</span><div><b>We look first.</b><p>The plumber finds the problem and shows it to you, with photos if it's behind a wall.</p></div></li>
         <li data-r><span class="n">2</span><div><b>You get one number.</b><p>A flat price for the whole job, written down. If it takes longer, that's on us.</p></div></li>
-        <li data-r><span class="n">3</span><div><b>You say yes, or you don't.</b><p>If you'd rather not go ahead, you pay the visit fee and nothing else.</p></div></li>
+        <li data-r><span class="n">3</span><div><b>You say yes, or you don't.</b><p>If you'd rather not go ahead, you pay the $89 visit fee and nothing else.</p></div></li>
       </ul>
     </div>
     <div data-r style="--d:.12s">
       <div class="ticket" id="ticket">
         <div class="tk-head"><b>Work order</b><span class="tag">Example prices</span></div>
-        <div class="tk-row"><span>Diagnosis visit</span><span>$0 if approved</span></div>
+        <div class="tk-row"><span>Diagnosis visit, $89</span><span>$0 if approved</span></div>
         <div class="tk-row"><span>Replace toilet fill valve + flapper</span><span>$185.00</span></div>
         <div class="tk-row"><span>Parts</span><span>$46.00</span><i class="stamp" id="stamp" aria-hidden="true">Approved</i></div>
         <div class="tk-row"><span>Haul-away of old parts</span><span>$0.00</span></div>
@@ -932,7 +938,7 @@ main{background:var(--page)}
       <h2 id="rnTitle" style="margin-top:20px"><span class="ln" data-l><span>Behind the wall,</span></span><span class="ln" data-l><span>done <em>properly</em>.</span></span></h2>
       <p class="lead" data-r style="margin-top:24px">We work with your contractor or directly with you. The parts nobody sees are the parts that flood a basement if they're wrong.</p>
       <ol class="rn-steps">
-        <li data-r><b>Rough-in</b>Drains, vents and supply lines run before the drywall, sized to code.</li>
+        <li data-r><b>Rough-in</b>Drains, vents and supply lines run before the drywall, sized to code. In a basement, we cut the concrete, lay the drains and patch it.</li>
         <li data-r><b>Permit + inspection</b>We pull the City of Ottawa plumbing permit and meet the inspector.</li>
         <li data-r><b>Finish</b>Fixtures, tub, shower valve and a pressure test before we hand back the keys.</li>
       </ol>
@@ -987,10 +993,18 @@ main{background:var(--page)}
     <div><p class="eyebrow mono" data-r>Questions</p><h2 id="fqTitle" style="margin-top:20px"><span class="ln" data-l><span>Plain <em>answers</em>.</span></span></h2><figure class="fq-fig" data-r><div class="ph" data-ph><span class="cap">Photo · valve-01.jpg</span><img src="assets/valve-01.jpg" srcset="assets/m/valve-01-640.jpg 640w, assets/m/valve-01-960.jpg 960w, assets/valve-01.jpg 1440w" sizes="(max-width:600px) 60vw, (max-width:1000px) 83vw, 24vw" alt="A main water shut-off valve beside the water meter in a basement" loading="lazy" onerror="this.remove()"></div><figcaption class="mono">Know where this is. Main shut-off, usually by the meter.</figcaption></figure></div>
     <div data-r>
       <details><summary>How do I stop my pipes freezing?<i aria-hidden="true"></i></summary><p>Keep the heat at 15°C or more, even when you're away. Open the cabinet doors under sinks on outside walls, and shut off and drain the outdoor taps in October. If a pipe has frozen before, it'll freeze again: we can insulate or re-route it.</p></details>
-      <details><summary>Do you charge for a visit?<i aria-hidden="true"></i></summary><p>There's a visit fee, and it's waived if you go ahead with the work. You'll know the job price before anything starts.</p></details>
+      <details><summary>Do you charge for a visit?<i aria-hidden="true"></i></summary><p>The visit is $89 on weekdays from 8 to 6, and $149 on evenings, weekends and holidays. It comes off the price if you go ahead with the work. Quotes for planned work, such as a water heater, a backwater valve or a renovation, are free. You'll know the price before anything starts.</p></details>
       <details><summary>How long does a water heater last?<i aria-hidden="true"></i></summary><p>Most tanks last 10 to 12 years. If yours is older than that and you see rust in the water or a damp floor around it, plan the replacement before it fails.</p></details>
       <details><summary>Do I need a backwater valve?<i aria-hidden="true"></i></summary><p>If your basement is finished, it's worth considering. It stops city sewer water from backing up into the house during heavy rain. The City of Ottawa has run subsidy programs for them; ask us and we'll check whether you may qualify.</p></details>
       <details><summary>Can you work on old cast iron and galvanized pipe?<i aria-hidden="true"></i></summary><p>Yes. A lot of Ottawa homes from before the 1960s still have them. We'll camera the line, tell you what's worth replacing now and what can wait.</p></details>
+      <details><summary>What does a new water heater cost, all in?<i aria-hidden="true"></i></summary><p>A standard 40 to 50 gallon gas tank usually runs $1,900 to $2,600 plus HST, installed, with the old one taken away. Electric is about the same and tankless starts at $3,800. If yours leaks, we can usually replace it the same or the next day. If you rent the tank, call the rental company first, because the repair may be free.</p></details>
+      <details><summary>I rent. Can you bill my landlord?<i aria-hidden="true"></i></summary><p>Yes. We need your landlord's name and a text or email from them approving the work before we start. We send them the invoice and photos, and you pay nothing.</p></details>
+      <details><summary>We're on a well and have no water. Can you help?<i aria-hidden="true"></i></summary><p>Yes, call us. We check the breaker, the pressure switch, the tank and the pump. A pressure switch is usually $240 to $380, and a new well pump $1,900 to $3,500. Before you call, check that the pump breaker hasn't tripped.</p></details>
+      <details><summary>What does a backwater valve cost?<i aria-hidden="true"></i></summary><p>Usually $2,800 to $4,200 plus HST, with the permit and the concrete repair. City programs change, and many need approval before the work starts, so we check with you first. Your insurance company may also lower your premium. Ask them.</p></details>
+      <details><summary>How much is a basement bathroom?<i aria-hidden="true"></i></summary><p>The plumbing for a new basement bathroom usually costs $6,500 to $11,000: breaking the floor, drains, vents, supply lines, permit and fixtures connected. Tile, walls and electrical are separate. We quote from drawings or a visit, and the quote is good for 60 days.</p></details>
+      <details><summary>Do you look after rental buildings?<i aria-hidden="true"></i></summary><p>Yes. Landlords and property managers get one contact, photos for each job, a spending limit per unit and one invoice a month, due in 30 days. Call and ask for a building account.</p></details>
+      <details><summary>Parlez-vous français ?<i aria-hidden="true"></i></summary><p>Oui. Deux de nos plombiers parlent français. Appelez-nous ou écrivez en français.</p></details>
+      <details><summary>How can I pay?<i aria-hidden="true"></i></summary><p>By card, e-Transfer or cash when the work is done. Jobs over $3,000 take a 30% deposit to book, and we can split larger ones into monthly payments through a lender, if you're approved.</p></details>
     </div>
   </div>
 </section>
@@ -1277,7 +1291,9 @@ function qVal(n){ var c=qc.querySelector('input[name="'+n+'"]:checked'); return 
 function qFirst(n){ var s=qc.querySelector('[data-step="'+n+'"]'); return n===3 ? $('#qName') : (s.querySelector('input:checked') || s.querySelector('input')); }
 /* the card changes height between steps: if its new heading ended up above the screen, bring the top of the card back */
 function qShow(h){ var top=hdr.getBoundingClientRect().bottom+8; if(h.getBoundingClientRect().top>=top) return; var y=Math.max(0, window.scrollY+qc.getBoundingClientRect().top-top-6); if(lenis) lenis.scrollTo(y,{immediate:true,force:true}); else window.scrollTo({top:y,behavior:'instant'}); }
+var QP={'Drain or sewer':'Drain clearing starts at $165.','Water heater':'A new tank usually costs $1,900 to $3,200 installed, often the same or next day.','Sump & backflow':'A new sump pump starts at $750. A backwater valve usually costs $2,800 to $4,200.','Bathroom or reno':'We quote renovations from a visit or drawings, free.','Toilet, tap or other':'Most small repairs start at $150.','Emergency':'The visit is $89 by day, $149 on evenings, weekends and holidays, and it comes off the price.'};
 function setStep(n, focus){
+  if(n===3){ var soon=qVal('job')==='Emergency'||qVal('when')==='Right now'; $('#qcP').textContent=(QP[qVal('job')]||'')+(soon?' We call back within 10 minutes.':' Before HST. We call back within one business day.'); }
   qSteps.forEach(function(s){ var k=+s.getAttribute('data-step'), on=k===n; s.classList.toggle('off',!on); s.classList.toggle('back',!on && k<n); if(on) s.removeAttribute('inert'); else s.setAttribute('inert',''); });
   qStep=n; qN.textContent='0'+n; qBar.style.width=(n/3*100).toFixed(1)+'%';
   qBack.setAttribute('aria-hidden', n===1?'true':'false'); qBack.tabIndex = n===1?-1:0;
@@ -1296,7 +1312,7 @@ function telErr(t){ return t.length>10 ? 'That looks too long. Ten digits, like 
 function telDigits(v){ var t=v.replace(/\D/g,''); return t.length===11 && t.charAt(0)==='1' ? t.slice(1) : t; }
 function qField(id, ok){ var f=$('#'+id), w=f.closest('.qc-f'); w.classList.toggle('bad',!ok); if(ok){ f.removeAttribute('aria-invalid'); f.removeAttribute('aria-describedby'); } else { f.setAttribute('aria-invalid','true'); f.setAttribute('aria-describedby',id+'M'); } return ok; }
 ['qName','qTel','qPc','qMail'].forEach(function(id){ $('#'+id).addEventListener('input', function(){ if(this.closest('.qc-f').classList.contains('bad')) qField(id,true); }); });
-qc.addEventListener('change', function(e){ if(e.target.type==='radio') qErr.textContent=''; });
+qc.addEventListener('change', function(e){ if(e.target.type!=='radio') return; qErr.textContent=''; if(e.target.value==='Emergency'||e.target.value==='Right now') qErr.innerHTML='Faster by phone, day or night: <a href="tel:+16135550119">(613) 555-0119</a>'; });
 qBack.addEventListener('click', function(){ if(qStep>1){ swapAt=performance.now(); setStep(qStep-1,true); } });
 $('#qcAgain').addEventListener('click', function(){ qDone=false; qc.classList.remove('done'); qDoneEl.classList.add('off'); qDoneEl.setAttribute('inert',''); swapAt=performance.now(); setStep(1,true); });
 qc.addEventListener('submit', function(e){
@@ -1320,8 +1336,8 @@ function qFinish(nm, pc, em){
     ? 'A plumber will call you back within 10 minutes. If water is still running, close the main shut-off by the meter now, turning it clockwise. Can\'t wait? Call us:'
     : when==='Planning'
       ? 'We\'ll call you within one business day from (613) 555-0119 to talk it through and book a visit. Photos or a rough sketch help.'
-      : 'We\'ll call you today from (613) 555-0119 with a price range and a time that suits you. If you have photos of the problem, keep them handy.';
-  var rows=[['Job',job],['When',when],['Home',home],['Area',/^[a-z]\d[a-z](\s*\d[a-z]\d)?$/i.test(pc)?pc.toUpperCase():pc.replace(/(^|[\s-])([a-zà-ÿ])/g,function(m,a,b){ return a+b.toUpperCase(); })]]; if(em) rows.push(['Email',em]);
+      : 'We\'ll call you within one business day from (613) 555-0119, Monday to Saturday, 8 to 6, with a price range and a time that suits you. If you have photos of the problem, keep them handy.';
+  var rows=[['Job',job],['When',when],['Home',home],['Area',/^[a-z]\d[a-z](\s*\d[a-z]\d)?$/i.test(pc)?pc.toUpperCase():pc.replace(/(^|[\s-])([a-zà-ÿ])/g,function(m,a,b){ return a+b.toUpperCase(); })]]; if(em) rows.push(['Email',em]); if($('#qNote').value.trim()) rows.push(['Notes',$('#qNote').value.trim()]);
   var dl=$('#qdRecap'); dl.innerHTML=''; rows.forEach(function(r){ var dt=document.createElement('dt'), dd=document.createElement('dd'); dt.textContent=r[0]; dd.textContent=r[1]; dl.appendChild(dt); dl.appendChild(dd); });
   qDoneEl.classList.toggle('urgent', urgent);
   qSteps.forEach(function(s){ s.classList.add('off'); s.classList.add('back'); s.setAttribute('inert',''); });
@@ -1346,10 +1362,10 @@ var S={
   pressure:{n:'01',t:'Pressure\'s dropping on the supply side.',chip:['week','Book this week'],cause:'A worn pressure-reducing valve by the meter, a main shut-off that isn\'t fully open, or old galvanized pipe closing up with scale. If it\'s only one tap, it\'s usually that tap\'s aerator.',now:'Is it every tap or just one? Unscrew the aerator on the weak tap and rinse it. Check the main valve by the meter is fully open.',price:'$120 – $650 · repiping quoted on site',runs:['svc','riser','upToilet','upShower','kit'],fx:['fxMeter'],pt:[139,420],lab:'Pressure valve · main',dx:-10,dy:-46},
   smell:{n:'02',t:'A dry trap, or a vent that can\'t breathe.',chip:['week','Book this week'],cause:'Basement floor drains that rarely see water dry out, and the trap stops holding back sewer gas. Less often it\'s a blocked roof vent or a cracked seal on the stack.',now:'Pour a litre of water into each floor drain, then a spoon of mineral oil to slow evaporation. If the smell is back within a day, call us.',price:'$0 – $380 · camera inspection $180',runs:['floorDr','stack'],fx:['fxDrain'],pt:[320,470],lab:'Dry floor-drain trap',dx:20,dy:-40},
   ceiling:{n:'03',t:'Something upstairs is leaking into the floor.',chip:['now','Look at it today'],cause:'Usually a failed toilet wax ring or a shower valve leaking inside the wall. The stain shows up on the ceiling below, often a little away from the actual leak.',now:'Run the shower for five minutes, then flush a few times and watch the stain. Put a towel down. Don\'t cut into the drywall yet.',price:'$220 – $650 · drywall repair extra',runs:['toiletDr','showerDr','upToilet','upShower'],fx:['fxToilet','fxTub'],pt:[164,250],lab:'Wax ring · shower valve',dx:40,dy:36,stain:true},
-  heater:{n:'04',t:'Sediment boiling at the bottom of the tank.',chip:['week','Book this week'],cause:'Minerals in the water settle on the tank floor. The burner heats through that layer and trapped water pops and rumbles. It wastes gas and shortens the tank\'s life.',now:'Find the date on the tank\'s label. Under 8 years, a flush may fix it. Over 10 to 12, plan the replacement. Any water on the floor around it: call today.',price:'$180 flush · $1,900 – $3,200 new tank',runs:['heatC','heatH'],fx:['fxTank'],pt:[426,425],lab:'Sediment in the tank',dx:-36,dy:-56},
-  drains:{n:'05',t:'A clog, or the main line if it\'s several.',chip:['week','Book this week'],cause:'One slow sink is usually hair and soap in the trap, or grease in the kitchen line. If several drains are slow, or the floor drain gurgles when the washer empties, it\'s the main line.',now:'Skip the chemical cleaners: they eat older pipe. Try a plunger. Run the kitchen tap and listen at the basement floor drain.',price:'$165 – $295 · camera inspection +$180',runs:['kitDr','stack'],fx:['fxDrain'],pt:[230,452],lab:'Main line · cleanout',dx:-150,dy:-50},
+  heater:{n:'04',t:'Sediment in the tank, or a tank at the end of its life.',chip:['week','Book this week'],cause:'Minerals in the water settle on the tank floor. The burner heats through that layer and trapped water pops and rumbles. It wastes gas and shortens the tank\'s life.',now:'Find the date on the tank\'s label. Under 8 years, a flush may fix it. Over 10 to 12, plan the replacement. Any water on the floor around it: call today.',price:'$180 flush · $1,900 – $3,200 new tank',runs:['heatC','heatH'],fx:['fxTank'],pt:[426,425],lab:'Sediment in the tank',dx:-36,dy:-56},
+  drains:{n:'05',t:'A clog, or the main line if it\'s several.',chip:['week','Book this week'],cause:'One slow sink is usually hair and soap in the trap, or grease in the kitchen line. If several drains are slow, or the floor drain gurgles when the washer empties, it\'s the main line.',now:'Skip the chemical cleaners: they eat older pipe. Try a plunger. Run the kitchen tap and listen at the basement floor drain.',price:'$165 for one drain · up to $295 for the main line · camera +$180, only if it clogs again',runs:['kitDr','stack'],fx:['fxDrain'],pt:[230,452],lab:'Main line · cleanout',dx:-150,dy:-50},
   frozen:{n:'06',t:'A supply line on a cold outside wall.',chip:['now','Do this now'],cause:'Lines that run through an outside wall, a crawlspace or out to the hose bib freeze first, usually below −20°C. Ice can split copper and you won\'t see it until it thaws.',now:'Open the tap so water can move. Open the cabinet doors and warm the wall with a hair dryer, never an open flame. If nothing comes out at all, close the main and call.',price:'$220 – $480 · thaw + insulate',runs:['bib','kit'],fx:['fxBib'],pt:[588,323],lab:'Outside-wall line',dx:-150,dy:-62},
-  sink:{n:'07',t:'A loose fitting or a worn supply line.',chip:['now','Do this now'],cause:'A compression nut that\'s worked loose, a braided supply line that\'s failing, or a cracked trap under the sink.',now:'Close the two small shut-off valves under the sink, clockwise. Put a bucket under it and dry out the cabinet floor.',price:'$150 – $340',runs:['kit','kitDr'],fx:[],pt:[486,312],lab:'Supply line · trap',dx:-160,dy:-54},
+  sink:{n:'07',t:'A loose fitting or a worn supply line.',chip:['now','Do this now'],cause:'A compression nut that\'s worked loose, a braided supply line that\'s failing, or a cracked trap under the sink.',now:'Close the two small shut-off valves under the sink, clockwise. Put a bucket under it and dry out the cabinet floor. Tighten a loose nut a quarter turn by hand. Still dripping? Stop there and call us.',price:'$150 – $340',runs:['kit','kitDr'],fx:[],pt:[486,312],lab:'Supply line · trap',dx:-160,dy:-54},
   sump:{n:'08',t:'The float, the pump, or a frozen line.',chip:['now','Do this now'],cause:'A float switch that\'s stuck, a pump that\'s burned out or, in winter, a discharge line frozen solid outside.',now:'Lift the float by hand. If nothing starts, check the outlet and the GFCI. Move anything valuable off the basement floor.',price:'$220 – $480 repair · $750 – $1,400 new pump + backup',runs:['sumpL'],fx:['fxSump'],pt:[536,496],lab:'Float switch · pump',dx:-178,dy:-10}
 };
 var house=$('#house'), houseIn=$('#houseIn'), hsAct=$('#hsAct'), hsMk=$('#hsMk'), hsDots=$('#hsDots'), hsSvg=$('#hsSvg');
@@ -1431,6 +1447,14 @@ function tickHouse(){
 }
 
 /* booking inside the sign report */
+/* offer the next two days we really work: never a Sunday or a holiday */
+(function(){
+  var d=new Date(), out=[];
+  function hol(x){ var m=x.getMonth()+1, n=x.getDate(); return (m===12&&(n===25||n===26))||(m===1&&n===1)||(m===7&&n===1); }
+  while(out.length<2){ d=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1); if(d.getDay()&&!hol(d)) out.push(d.toLocaleDateString('en-CA',{weekday:'short',month:'short',day:'numeric'})); }
+  var b=$$('#slots button');
+  [[out[0],'8 – 12'],[out[1],'12 – 5']].forEach(function(o,i){ b[i+1].querySelector('b').textContent=o[0]; b[i+1].querySelector('span').textContent=o[1]; b[i+1].setAttribute('data-slot',o[0]+', '+o[1]); });
+})();
 $$('#slots button').forEach(function(b){ b.addEventListener('click', function(){ $$('#slots button').forEach(function(x){ x.setAttribute('aria-pressed', x===b?'true':'false'); }); slot=b.getAttribute('data-slot'); $('#bk').classList.add('ready'); $('#bkErr').textContent=''; $('#bkSent').classList.remove('show'); $('#bk').style.display=''; }); });
 $('#bk').addEventListener('submit', function(e){
   e.preventDefault(); var n=$('#bn'), p=$('#bp'), er=$('#bkErr'), tel=telDigits(p.value);
@@ -1440,7 +1464,7 @@ $('#bk').addEventListener('submit', function(e){
   er.textContent='';
   var nm=n.value.trim(); nm=nm.charAt(0).toUpperCase()+nm.slice(1);
   $('#bkH').textContent='Got it, '+nm+'.';
-  $('#bkSum').textContent = S[curSign].t.replace(/\.$/,'')+' · '+slot+'. We\'ll call within the hour from (613) 555-0119 to confirm.';
+  $('#bkSum').textContent = S[curSign].t.replace(/\.$/,'')+' · '+slot+'. We\'ll call from (613) 555-0119 to confirm, Monday to Saturday, 8 to 6. Can\'t wait? Call us any time.';
   swapAt=performance.now(); this.style.display='none'; var s=$('#bkSent'); s.classList.add('show'); var sr=s.getBoundingClientRect(), sd=Math.min(sr.bottom-window.innerHeight+16, sr.top-90); if(sd>0){ if(lenis) lenis.scrollTo(window.scrollY+sd,{duration:.8}); else window.scrollTo({top:window.scrollY+sd,behavior:RM?'auto':'smooth'}); } setTimeout(function(){ s.focus({preventScroll:true}); },60);
 });
 

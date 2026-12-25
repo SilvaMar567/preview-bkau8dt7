@@ -132,6 +132,7 @@ h1 span{display:block}
 .hsub{margin-top:clamp(18px,2.6vh,30px);font-size:clamp(17px,1.3vw,20px);line-height:1.45;max-width:35ch;text-wrap:pretty}
 .hcta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px;margin-top:clamp(18px,2.8vh,30px)}
 .pick{border:0;margin:0;padding:0;min-width:0}
+.pick .also{margin-top:12px}
 .pick legend{padding:0;font-size:15px;color:var(--muted);margin-bottom:10px}
 .chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:460px}
 .chip{min-height:44px;padding:0 6px;border-radius:99px;border:1px solid var(--hair2);background:rgba(245,248,244,.55);font:500 16px/1 var(--f-t);transition:background .25s,border-color .25s,color .25s}
@@ -172,7 +173,7 @@ h1 span{display:block}
   .hl .top{grid-column:1/-1;order:0}
   .stage{order:1;height:470px;min-height:0;margin-left:-10px}
   .pick{order:2;align-self:center;padding-top:8px}
-  .pick legend{margin-bottom:6px}
+  .pick legend{margin-bottom:6px}.pick .also{max-width:118px;font-size:14px;line-height:1.7;margin-top:10px}
   .chips{grid-template-columns:118px;gap:6px}
   .chip{text-align:left;padding:0 17px}
   .ans{order:3;grid-column:1/-1;padding-top:18px}
@@ -442,7 +443,7 @@ footer :focus-visible{outline-color:var(--coral)}
       <div class="top">
         <h1 id="h1"><span>Where </span><span>does it </span><span>hurt?</span></h1>
         <div>
-          <p class="hsub">Point at the spot. We'll tell you who you'd see, what a first visit looks like and how long it takes.</p>
+          <p class="hsub">Physiotherapy and massage in Ottawa. Point at the spot and we'll tell you who you'd see, what a first visit looks like and how long it takes.</p>
           <div class="hcta"><a class="btn" href="#book">Book a visit <span class="ar" aria-hidden="true">→</span></a><a class="lk" href="tel:+16135550168">(613) 555-0168</a></div>
         </div>
       </div>
@@ -458,6 +459,7 @@ footer :focus-visible{outline-color:var(--coral)}
           <button type="button" class="chip" data-r="knee" aria-pressed="false">Knee</button>
           <button type="button" class="chip" data-r="ankle" aria-pressed="false">Ankle</button>
         </div>
+        <p class="sm also">Also: <a href="#book" data-c="pelvic">pelvic floor and after birth</a>, <a href="#book" data-c="balance">balance and falls</a>.</p>
       </fieldset>
       <p class="wh" id="wh"><a href="#where" data-loc="w"><i></i><span><b>Westboro</b> <span data-now="w">Mon to Sat</span></span></a><a href="#where" data-loc="o"><i></i><span><b>Orléans</b> <span data-now="o">Mon to Sat</span></span></a></p>
     </div>
@@ -486,19 +488,20 @@ footer :focus-visible{outline-color:var(--coral)}
     <div class="bk">
       <form id="bf" novalidate>
         <ol class="steps" id="steps"><li class="on">What<span class="z"> hurts</span></li><li>Who<span class="z"> you'll see</span></li><li><span class="z">Where and </span><span class="w">when</span></li><li>Your name</li></ol>
-        <div class="bs on" data-s="1" role="group" aria-labelledby="b1"><h3 id="b1" tabindex="-1">What should we look at?</h3><div class="opt" id="oC"></div></div>
+        <div class="bs on" data-s="1" role="group" aria-labelledby="b1"><h3 id="b1" tabindex="-1">What should we look at?</h3><p class="sm" id="bV" style="margin:-6px 0 14px"></p><div class="opt" id="oC"></div></div>
         <div class="bs" data-s="2" role="group" aria-labelledby="b2"><h3 id="b2" tabindex="-1">Who would you like to see?</h3><div class="rows" id="oP"></div></div>
         <div class="bs" data-s="3" role="group" aria-labelledby="b3"><h3 id="b3" tabindex="-1">Where and when suits you?</h3>
           <div role="radiogroup" aria-label="Location" class="opt" id="oL"></div>
-          <div class="g"><span id="gD">Day</span><div role="radiogroup" aria-labelledby="gD" class="opt days" id="oD"></div></div>
+          <div class="g"><span id="gD">Day</span><div role="radiogroup" aria-labelledby="gD" class="opt days" id="oD"></div><p class="sm" id="oE" aria-live="polite" style="margin-top:10px"></p></div>
           <div class="g"><span id="gT">Time</span><div role="radiogroup" aria-labelledby="gT" class="opt" id="oT"></div></div>
+          <p class="sm" style="margin-top:20px">In a lot of pain and need to come sooner? Call. We keep a few times each day for that. Westboro <a href="tel:+16135550168">(613) 555-0168</a>, Orléans <a href="tel:+16135550169">(613) 555-0169</a>.</p>
         </div>
         <div class="bs" data-s="4" role="group" aria-labelledby="b4"><h3 id="b4" tabindex="-1">Who is the visit for?</h3>
           <div class="fl">
             <div><label for="fN">First name</label><input id="fN" name="fn" autocomplete="given-name" maxlength="60" placeholder="Sam" aria-describedby="bErr"></div>
             <div><label for="fC">Phone or email</label><input id="fC" name="fc" autocomplete="tel" maxlength="90" placeholder="613 555 0199" aria-describedby="bErr"></div>
           </div>
-          <p class="sm" style="margin-top:22px;max-width:52ch">That's all we need to hold a time. Health questions come later, on a private form, not here.</p>
+          <p class="sm" style="margin-top:22px;max-width:52ch">Booking for your child or someone else? Put their first name here, and your own phone or email. Nothing to pay now. We'll send a confirmation, and you can move or cancel until 24 hours before. Health questions come later, on a private form, not here.</p>
         </div>
         <div class="bs" data-s="5" role="group" aria-labelledby="b5"><h3 id="b5" tabindex="-1">Your time is picked.</h3><p class="lead" id="dW" style="margin-bottom:22px"></p><ol class="next" id="dN"></ol>
           <p style="margin-top:22px">This is a demo by Ottawa Web SEO. Nothing was sent and nothing you typed was kept. <a href="/preview-bkau8dt7/#start" class="lk" style="min-height:0;display:inline;background-position:0 100%;padding-bottom:2px">Want one like it for your clinic?</a></p></div>
@@ -508,8 +511,8 @@ footer :focus-visible{outline-color:var(--coral)}
       <aside class="slip" aria-label="Your visit so far">
         <canvas id="mini" aria-hidden="true"></canvas>
         <h3>Your visit</h3>
-        <dl><dt>For</dt><dd><span id="sC"></span><small id="sV"></small></dd><dt>With</dt><dd id="sP" class="no">Not chosen yet</dd><dt>Where</dt><dd id="sL" class="no">Not chosen yet</dd><dt>When</dt><dd id="sD" class="no">Not chosen yet</dd></dl>
-        <p class="own"><b>If you run a clinic:</b> this can hand over to the online booking system you already use, so your schedule stays in one place.</p>
+        <dl><dt>For</dt><dd><span id="sC"></span><small id="sV"></small></dd><dt>With</dt><dd id="sP" class="no">Not chosen yet</dd><dt>Where</dt><dd id="sL" class="no">Not chosen yet</dd><dt>When</dt><dd id="sD" class="no">Not chosen yet</dd><dt>Price</dt><dd id="sF" style="font-size:18px"></dd></dl>
+        <p class="own"><b>Demo note for clinic owners:</b> this can hand over to the online booking system you already use, so your schedule stays in one place.</p>
       </aside>
     </div>
   </div>
@@ -522,14 +525,16 @@ footer :focus-visible{outline-color:var(--coral)}
       <div class="seg" role="tablist" aria-label="Choose a location" id="seg"><button type="button" role="tab" id="tw" aria-controls="lw" aria-selected="true">Westboro</button><button type="button" role="tab" id="to" aria-controls="lo" aria-selected="false" tabindex="-1">Orléans</button></div>
     </div>
     <div>
-      <div class="lc" id="lw" role="tabpanel" aria-labelledby="tw"><h3>Westboro</h3><p class="now" data-now2="w"></p>
-        <dl><div><dt>Hours</dt><dd class="hrs"><span>Mon to Thu</span><span>7 am to 8 pm</span><span>Friday</span><span>7 am to 5 pm</span><span>Saturday</span><span>9 am to 2 pm</span></dd></div>
+      <div class="lc" id="lw" role="tabpanel" aria-labelledby="tw"><h3>Westboro</h3><p class="now" data-now2="w"></p><p class="sm">Closed Sundays and public holidays.</p>
+        <dl><div><dt>Address</dt><dd>Richmond Road, near Churchill Avenue. <a href="tel:+16135550168">(613) 555-0168</a></dd></div>
+        <div><dt>Hours</dt><dd class="hrs"><span>Mon to Thu</span><span>7 am to 8 pm</span><span>Friday</span><span>7 am to 5 pm</span><span>Saturday</span><span>9 am to 2 pm</span></dd></div>
         <div><dt>Getting in</dt><dd>Ground floor, level from the sidewalk to every room. Push-button front door.</dd></div>
         <div><dt>Parking</dt><dd>Two-hour street parking on the block, and one accessible spot by the door.</dd></div>
         <div><dt>Rooms</dt><dd>Four private rooms and a small gym.</dd></div></dl>
         <a class="btn" href="#book" data-book="w">Book in Westboro <span class="ar" aria-hidden="true">→</span></a></div>
-      <div class="lc" id="lo" role="tabpanel" aria-labelledby="to" hidden><h3>Orléans</h3><p class="now" data-now2="o"></p>
-        <dl><div><dt>Hours</dt><dd class="hrs"><span>Mon to Wed</span><span>8 am to 7 pm</span><span>Thursday</span><span>10 am to 8 pm</span><span>Friday</span><span>8 am to 4 pm</span><span>Saturday</span><span>9 am to 1 pm</span></dd></div>
+      <div class="lc" id="lo" role="tabpanel" aria-labelledby="to" hidden><h3>Orléans</h3><p class="now" data-now2="o"></p><p class="sm">Closed Sundays and public holidays.</p>
+        <dl><div><dt>Address</dt><dd>St. Joseph Boulevard, near Orléans Boulevard. <a href="tel:+16135550169">(613) 555-0169</a></dd></div>
+        <div><dt>Hours</dt><dd class="hrs"><span>Mon to Wed</span><span>8 am to 7 pm</span><span>Thursday</span><span>10 am to 8 pm</span><span>Friday</span><span>8 am to 4 pm</span><span>Saturday</span><span>9 am to 1 pm</span></dd></div>
         <div><dt>Getting in</dt><dd>Second floor, with a lift from the lobby. Step-free from the parking lot to every room.</dd></div>
         <div><dt>Parking</dt><dd>Free lot beside the building, with three accessible spots.</dd></div>
         <div><dt>Rooms</dt><dd>Six private rooms and a larger gym with a walking track.</dd></div></dl>
@@ -559,12 +564,15 @@ footer :focus-visible{outline-color:var(--coral)}
   <div class="wrap bl">
     <div><h2 id="biH">We bill your plan. You pay what's left.</h2>
       <p class="lead" style="margin-top:24px">That's direct billing. If your insurance plan allows it, we send the claim from the front desk before you put your coat on.</p>
-      <ol><li><span>Bring your plan card, or a photo of it, to your first visit.</span></li><li><span>We send the claim while you're here, and usually hear back within minutes.</span></li><li><span>You pay only the part your plan doesn't cover, and we email the receipt.</span></li></ol>
+      <ol><li><span>Bring your plan card, or a photo of it, to your first visit.</span></li><li><span>We send the claim while you're here, and usually hear back within minutes.</span></li><li><span>You pay only the part your plan doesn't cover, and we email the receipt. Massage receipts carry your RMT's name and registration number.</span></li></ol>
+      <p style="margin-top:22px"><b>No private plan?</b> OHIP doesn't pay for visits here, so you pay the fee shown, by debit or credit. If you're 65 or over, ask your doctor about publicly funded physio.</p>
+      <p style="margin-top:14px"><b>Car accident?</b> Report it to your insurer first and bring your claim number. We fill in the treatment plan, and once the insurer approves it, we bill them directly.</p>
     </div>
     <div class="calc" id="calc">
       <fieldset><legend>Say you come in for</legend><div class="opt">
         <div><input type="radio" name="cv" id="v1" value="115" checked><label for="v1">First physio visit, $115</label></div>
-        <div><input type="radio" name="cv" id="v2" value="85"><label for="v2">Follow-up, $85</label></div></div></fieldset>
+        <div><input type="radio" name="cv" id="v2" value="85"><label for="v2">Follow-up, $85</label></div>
+        <div><input type="radio" name="cv" id="v3" value="124.3"><label for="v3">60-minute massage, $124.30 with HST</label></div></div></fieldset>
       <fieldset style="margin:0"><legend>And your plan covers</legend><div class="opt">
         <div><input type="radio" name="cc" id="c1" value="50"><label for="c1">50%</label></div>
         <div><input type="radio" name="cc" id="c2" value="80" checked><label for="c2">80%</label></div>
@@ -602,7 +610,7 @@ footer :focus-visible{outline-color:var(--coral)}
         <li><label><input type="checkbox"><span>A list of any medications you take</span></label></li>
         <li><label><input type="checkbox"><span>Clothes you can move in (shorts for a hip, knee or ankle)</span></label></li>
         <li><label><input type="checkbox"><span>Any imaging reports or surgeon's notes you've been given</span></label></li>
-        <li><label><input type="checkbox"><span>A referral, only if your plan asks for one</span></label></li>
+        <li><label><input type="checkbox"><span>A referral if your plan asks for one, and your claim number after a car accident or work injury</span></label></li>
         <li><label><input type="checkbox"><span>The questions you keep meaning to ask</span></label></li>
       </ul></div>
   </div>
@@ -622,7 +630,11 @@ footer :focus-visible{outline-color:var(--coral)}
       <details><summary>How many visits will I need?</summary><p>We can't say before we've met you, and nobody should promise you a number online. You'll get an honest estimate at the end of your first visit, and we check it again as you go.</p></details>
       <details><summary>Will it hurt?</summary><p>Some movements may be uncomfortable, and we'll ask how you're doing the whole way through. You're in charge: say stop and we stop.</p></details>
       <details><summary>Do I need to undress?</summary><p>For physio, usually not. Loose clothes or shorts are enough. For massage, you undress as much as you're comfortable with, in private, and stay covered by a sheet.</p></details>
-      <details><summary>Can you help after a car accident or a work injury?</summary><p>Yes. Bring your claim number if you have one. There's extra paperwork for both, and the front desk will help you with it.</p></details>
+      <details><summary>Can you help after a car accident or a work injury?</summary><p>Yes. For a car accident, report it to your insurer and bring the claim number and any forms they sent. We fill in the treatment plan and bill the insurer directly once they approve it. For a work injury, we bill WSIB the same way. If any part might be yours to pay, we tell you before the visit.</p></details>
+      <details><summary>Do you treat children and teens?</summary><p>Yes, from age 10. A parent or guardian comes to the first visit and is welcome to stay in the room every time. Idris sees a lot of young athletes.</p></details>
+      <details><summary>Do you offer pelvic floor physio?</summary><p>Yes, with Maren in Westboro, during pregnancy, after birth or at any other time. You talk first. An internal exam is never required, and you can bring someone or stop at any point.</p></details>
+      <details><summary>Can someone call or book for me?</summary><p>Of course. A partner, son or daughter can call either desk or book here in your name, and come to the visit with you.</p></details>
+      <details><summary>Do you have a chiropractor, or make orthotics?</summary><p>No. We do physiotherapy and massage therapy only.</p></details>
       <details><summary>What if I'm running late, or sick?</summary><p>Call either desk. If you're sick, please stay home. We'll move your visit at no charge.</p></details>
     </div>
   </div>
@@ -664,7 +676,7 @@ var DPR=function(){return Math.min(2,window.devicePixelRatio||1)};
 
 /* ---------- words for each area ---------- */
 var R={
-neck:{n:'Neck',w:'Stiffness after long days at a desk, a sore side after a bad sleep, or tension that creeps up toward the head.',f:'We talk about when it started and what sets it off, then watch how you turn, tilt and reach.',p:'Maren, physiotherapist, or Colette, massage therapist',x:'Get seen right away if it began with a fall or a crash, or comes with new numbness, weakness or a severe headache.'},
+neck:{n:'Neck',w:'Stiffness after long days at a desk, a sore side after a bad sleep, or tension that creeps up toward the head.',f:'We talk about when it started and what sets it off, then watch how you turn, tilt and reach.',p:'Maren, physiotherapist, or Colette, massage therapist',x:'Go to emergency or a walk-in clinic right away if it began with a fall or a crash, or comes with new numbness, weakness or a severe headache.'},
 shoulder:{n:'Shoulder',w:'Trouble reaching a high shelf, an ache when you lie on that side, or soreness after shovelling or a season of swimming.',f:'We look at how the arm lifts and turns, how the shoulder blade moves with it, and what you need it to do at work or at home.',p:'Idris, physiotherapist, or Colette, massage therapist',x:'Shoulder or arm pain with chest pressure, sweating or trouble breathing is a 911 call.'},
 elbow:{n:'Elbow',w:'An ache when you grip a mug, a racquet or a snow shovel, or a forearm that tires quickly.',f:'We check your grip, wrist and shoulder along with the elbow, because they share the work.',p:'Idris, physiotherapist, or Tomasz, massage therapist',x:"Get it seen the same day if it looks out of shape, or you can't bend or straighten it after a fall."},
 wrist:{n:'Wrist',w:'Long hours typing, lifting a small child, a slip on the ice, or stiffness once a cast comes off.',f:"We look at how the wrist bends, turns and takes weight, and at your work set-up if that's part of it.",p:'Priya, physiotherapist',x:'After a fall, get it seen the same day if it is badly swollen, out of shape, or your fingers are numb.'},
@@ -843,15 +855,15 @@ function man(o){var s='<svg viewBox="0 0 240 '+280+'" aria-hidden="true" focusab
   if(o.x)s+=o.x;
   return s+'</svg>'}
 var CREW=[
-{k:'maren',n:'Maren',w:19,z:2,r:'Physiotherapist · Westboro',l:'w',t:'Necks, backs and knees, and people who sit all day. Will ask about your chair before asking about anything else, and skates the canal to work when it opens.',see:['neck','back','knee'],
+{k:'maren',n:'Maren',w:19,z:2,r:'Registered physiotherapist · Westboro',l:'w',t:'Necks, backs and knees, and people who sit all day. Trained in pelvic floor physio, including after birth. Any exam is explained first, in a private room, and only with your okay. Will ask about your chair before asking about anything else, and skates the canal to work when it opens.',see:['neck','back','knee','pelvic'],
  o:{sk:'#F0CDB5',sk2:'#DDB195',ln:'#3A2A26',hair:'#C9C6BC',hl:'#6D736C',sh:'#1F4D44',sl:'#8FB5A7',back:'M66 122C56 70 82 38 122 38S186 70 175 124C178 150 178 166 170 182C150 192 92 192 72 182C62 168 64 146 66 122Z',hairF:'M75 122C70 78 92 50 128 50C160 50 172 82 165 122C162 104 154 92 140 82C124 96 92 98 82 104C78 110 77 116 75 122Z'}},
-{k:'idris',n:'Idris',w:22,z:4,r:'Physiotherapist · Orléans',l:'o',t:'Shoulders, elbows and ankles. Works with a lot of rec-league players, and with people who have never set foot in a gym. Explains things with whatever is on the desk.',see:['shoulder','elbow','ankle'],
+{k:'idris',n:'Idris',w:22,z:4,r:'Registered physiotherapist · Orléans',l:'o',t:'Shoulders, elbows and ankles. Nine years in practice, with extra training in shoulders and in teen athletes. Works with a lot of rec-league players, and with people who have never set foot in a gym. Explains things with whatever is on the desk.',see:['shoulder','elbow','ankle'],
  o:{sk:'#8A5A40',sk2:'#74482F',ln:'#22140E',hair:'#241C1A',hl:'#7C6A60',sh:'#E9E1CF',sl:'#A79C82',hairF:'M77 106C72 68 92 44 121 44S168 68 163 106C160 92 156 84 146 80C130 74 110 74 94 80C84 84 80 92 77 106Z',beard:'M79 122C84 136 94 142 104 141C112 136 128 136 136 141C146 142 156 136 161 122C162 152 148 184 120 184S78 152 79 122Z',mo:'108 152q12 7 24 0'}},
-{k:'colette',n:'Colette',w:21,z:5,r:'Massage therapist · Both clinics',l:'wo',t:'Tight necks, sore shoulders and new parents. Talks as much or as little as you like. En français aussi.',see:['neck','shoulder'],
+{k:'colette',n:'Colette',w:21,z:5,r:'Registered massage therapist (RMT) · Both clinics',l:'wo',t:'Tight necks, sore shoulders and new parents. Talks as much or as little as you like. En français aussi.',see:['neck','shoulder'],
  o:{sk:'#C68A62',sk2:'#AD7049',ln:'#2C1A12',hair:'#5A2E1E',hl:'#C58A66',sh:'#D9694A',sl:'#F6C2AE',back:'M118 20C140 8 168 18 174 38C196 42 208 66 198 84C214 100 210 126 194 134C196 156 178 170 160 164L80 164C62 170 44 156 46 134C30 126 26 100 42 84C32 66 44 42 66 38C74 18 98 10 118 20Z',hairF:'M76 112C70 98 78 84 88 84C88 72 102 64 112 70C120 60 136 62 142 72C154 70 164 84 160 94C168 100 168 108 164 114C160 100 152 92 142 92C134 98 124 96 118 90C110 98 98 98 92 94C84 98 78 104 76 112Z',mo:'104 146q16 14 32 0'}},
-{k:'tomasz',n:'Tomasz',w:21,z:3,r:'Massage therapist · Westboro',l:'w',t:'Backs, hips and forearms. Twenty years at the table, most of them with tradespeople and gardeners. Checks the pressure more than once.',see:['back','hip','elbow'],
+{k:'tomasz',n:'Tomasz',w:21,z:3,r:'Registered massage therapist (RMT) · Westboro',l:'w',t:'Backs, hips and forearms. Twenty years at the table, most of them with tradespeople and gardeners. Checks the pressure more than once.',see:['back','hip','elbow'],
  o:{sk:'#EBC3A6',sk2:'#D5A685',ln:'#33261F',hair:'#7A5A3E',hl:'#CDAE8C',sh:'#6F8F9A',sl:'#C9DADF',hairF:'M78 106C70 70 88 42 124 42C156 42 170 66 162 106C160 94 158 86 152 78C138 82 112 80 98 68C90 78 82 90 78 106Z',beard:'M100 141C106 135 114 135 120 138C126 135 134 135 140 141C134 147 126 146 120 143C114 146 106 147 100 141Z',mo:'110 154q10 5 20 0',x:'<g fill="rgba(255,255,255,.18)" stroke="#33261F" stroke-width="2.400"><rect x="87" y="102" width="30" height="24" rx="11"/><rect x="123" y="102" width="30" height="24" rx="11"/><path d="M117 111q3-3 6 0M87 110l-8-2M153 110l8-2" fill="none"/></g>'}},
-{k:'priya',n:'Priya',w:19,z:2,r:'Physiotherapist · Both clinics',l:'wo',t:'Hips, knees, ankles and wrists, before and after surgery. Runs badly and happily along the river, so has plenty of sympathy for sore calves.',see:['wrist','hip','knee','ankle'],
+{k:'priya',n:'Priya',w:19,z:2,r:'Registered physiotherapist · Both clinics',l:'wo',t:'Hips, knees, ankles and wrists, before and after surgery. Also helps people who have fallen, or are afraid they might, get steady again. Runs badly and happily along the river, so has plenty of sympathy for sore calves.',see:['wrist','hip','knee','ankle','balance'],
  o:{sk:'#B57B55',sk2:'#9C643F',ln:'#24140E',hair:'#1D1A1E',hl:'#776C78',sh:'#C6B25E',sl:'#FFF3C2',back:'M68 126C56 72 82 36 121 36S184 72 173 126C178 150 176 172 166 192H78C64 172 64 150 68 126Z',over:'M160 150C178 166 188 184 180 206C192 222 186 240 176 250C182 268 172 284 162 292C152 280 150 264 156 250C146 236 148 220 156 206C148 188 150 166 160 150Z',hairF:'M76 124C70 80 88 48 120 48S171 80 165 124C160 100 144 84 122 66C100 84 82 100 76 124Z'}}
 ];
 function who(k){return CREW.filter(function(c){return c.k===k})[0]}
@@ -866,7 +878,10 @@ function tabs(w,bs,sel){w.addEventListener('click',function(e){var b=e.target.cl
 /* ---------- booking ---------- */
 var B={k:null,v:'',m:50,c:'shoulder',p:null,l:null,d:null,t:null,step:1,touched:false,done:false},bf=$('#bf');
 function rad(n,v,h,c,d){return '<div><input type="radio" name="'+n+'" id="'+n+'_'+v+'" value="'+v+'"'+(c?' checked':'')+(d?' disabled':'')+'><label for="'+n+'_'+v+'">'+h+'</label></div>'}
-function cName(){return B.c==='other'?'Not sure yet':R[B.c].n}
+var XT={pelvic:'Pelvic floor, or after birth',balance:'Balance or falls',other:'Not sure yet'};
+function cName(){return XT[B.c]||R[B.c].n}
+function fee(){var m=B.k?B.k==='m':B.p&&B.p!=='any'&&kind(who(B.p))==='m';if(m)return B.k?'$'+({30:70,60:110,90:155}[B.m]||110)+' plus HST':'$70 to $155 plus HST, by length';return B.k&&B.m===30?'$85, 30 minutes':B.k&&/onger/.test(B.v)?'$110, 50 minutes':'$115, 50 minutes for a first physio visit'}
+function first(){var p=B.p,l=B.l,d=B.d,o=null;B.p='any';for(var i=0;i<days.length&&!o;i++)['w','o'].forEach(function(k){B.l=k;B.d=i;var s=slots();if(s.length&&(!o||s[0]<o.t))o={d:i,t:s[0],l:k}});B.p=p;B.l=l;B.d=d;return o?dName(days[o.d])+', '+tName(o.t)+' in '+LN[o.l]:''}
 var days=[];(function(){var d=new Date();d.setHours(12,0,0,0);while(days.length<6){d=new Date(d.getTime()+864e5);if(!shut(d))days.push(d)}})();
 var MO=['Jan','Feb','Mar','Apr','May','June','July','Aug','Sept','Oct','Nov','Dec'];
 function dName(d){return DN[d.getDay()]+', '+MO[d.getMonth()]+' '+d.getDate()}
@@ -874,10 +889,10 @@ function tName(m){var h=Math.floor(m/60),n=m%60;return (h%12||12)+':'+(n<10?'0':
 function slots(){if(!B.l||B.d===null)return [];var d=days[B.d],h=HRS[B.l][d.getDay()],o=[],s=d.getDate()*7+d.getMonth()*31+(B.l==='w'?3:11)+(B.p||'any').length*5;
   for(var m=h[0]*60;m<=h[1]*60-B.m;m+=50){s=(s*73+41)%997;if(s%5<2)o.push(m)}if(!o.length)o=[h[0]*60+50];return o.slice(0,7)}
 function paintB(){
-  $('#oC').innerHTML=KEYS.map(function(k){return rad('bc',k,R[k].n,B.c===k)}).join('')+rad('bc','other','Not sure',B.c==='other');
+  $('#oC').innerHTML=KEYS.map(function(k){return rad('bc',k,R[k].n,B.c===k)}).join('')+rad('bc','pelvic','Pelvic floor',B.c==='pelvic')+rad('bc','balance','Balance or falls',B.c==='balance')+rad('bc','other','Not sure',B.c==='other');$('#bV').textContent=B.v?'You picked: '+B.v+'.':'';
   var l=CREW.filter(function(c){return !B.k||kind(c)===B.k}).sort(function(a,b){return (b.see.indexOf(B.c)>=0)-(a.see.indexOf(B.c)>=0)});
-  $('#oP').innerHTML=rad('bp','any','<span class="pf" style="display:grid;place-items:center"><svg viewBox="0 0 40 40" style="width:34px;margin:0" fill="none" stroke="#0F302B" stroke-width="1.400"><circle cx="20" cy="20" r="5" fill="#F2704F" stroke="none"/><circle cx="20" cy="20" r="11"/><circle cx="20" cy="20" r="17"/></svg></span><span><b>First available</b><span class="sm">Whoever can see you soonest</span></span><span class="r"></span>',B.p==='any')+
-    l.map(function(c){return rad('bp',c.k,'<span class="pf">'+man(c.o)+'</span><span><b>'+c.n+'</b><span class="sm">'+c.r+(c.see.indexOf(B.c)>=0?'<br>Often sees people about a sore '+B.c:'')+'</span></span><span class="r"></span>',B.p===c.k)}).join('');
+  $('#oP').innerHTML=rad('bp','any','<span class="pf" style="display:grid;place-items:center"><svg viewBox="0 0 40 40" style="width:34px;margin:0" fill="none" stroke="#0F302B" stroke-width="1.400"><circle cx="20" cy="20" r="5" fill="#F2704F" stroke="none"/><circle cx="20" cy="20" r="11"/><circle cx="20" cy="20" r="17"/></svg></span><span><b>First available</b><span class="sm">Whoever can see you soonest. Right now that’s '+first()+'.</span></span><span class="r"></span>',B.p==='any')+
+    l.map(function(c){return rad('bp',c.k,'<span class="pf">'+man(c.o)+'</span><span><b>'+c.n+'</b><span class="sm">'+c.r+'<br>'+(c.see.indexOf(B.c)<0?c.t.split('.')[0]+'.':B.c==='pelvic'?'Trained in pelvic floor physio, including after birth.':B.c==='balance'?'Works on balance and getting steady after a fall.':'Often sees people about a sore '+B.c+(c.k==='priya'?', before and after surgery too.':'.'))+'</span></span><span class="r"></span>',B.p===c.k)}).join('');
   paintW()}
 function works(l){return !B.p||B.p==='any'||who(B.p).l.indexOf(l)>=0}
 function paintW(){
@@ -886,17 +901,17 @@ function paintW(){
   if(B.d===null)B.d=0;
   $('#oL').innerHTML=['w','o'].map(function(l){var ok=works(l);return rad('bl',l,LN[l]+(ok?'':' (not with '+who(B.p).n+')'),B.l===l,!ok)}).join('');
   $('#oD').innerHTML=days.map(function(d,i){return rad('bd',i,'<small>'+DN[d.getDay()].slice(0,3)+'</small><b>'+d.getDate()+'</b><small>'+MO[d.getMonth()]+'</small>',B.d===i)}).join('');
-  var s=slots();if(s.indexOf(B.t)<0)B.t=null;
+  var s=slots();if(s.indexOf(B.t)<0)B.t=null;var dd=B.d,ev=[];if(B.l)days.forEach(function(d,i){B.d=i;if(slots().some(function(m){return m>=1020}))ev.push(DN[d.getDay()].slice(0,3)+' '+d.getDate())});B.d=dd;$('#oE').textContent=B.l?(ev.length?'After 5 pm: '+ev.join(', ')+'.':'No times after 5 pm at this clinic this week.'):'';
   $('#oT').innerHTML=s.length?s.map(function(m){return rad('bt',m,tName(m),B.t===m)}).join(''):'<p class="sm">Choose a location to see its times.</p>'}
 function setS(id,v){var n=$(id);n.textContent=v||'Not chosen yet';n.classList.toggle('no',!v)}
-function kind(c){return c.r[0]==='P'?'p':'m'}
-function sync(){$('#sV').textContent=B.v;setS('#sC',cName());setS('#sP',B.p&&(B.p==='any'?'First available':who(B.p).n));setS('#sL',B.l&&LN[B.l]);setS('#sD',B.t!==null&&B.d!==null?dName(days[B.d]).replace(/^(...)\w+/,'$1')+', '+tName(B.t):'');
+function kind(c){return /physio/.test(c.r)?'p':'m'}
+function sync(){$('#sV').textContent=B.v;$('#sF').textContent=fee();setS('#sC',cName());setS('#sP',B.p&&(B.p==='any'?'First available':who(B.p).n));setS('#sL',B.l&&LN[B.l]);setS('#sD',B.t!==null&&B.d!==null?dName(days[B.d]).replace(/^(...)\w+/,'$1')+', '+tName(B.t):'');
   var c=$('input[name=bc][value='+B.c+']');if(c)c.checked=true;mini()}
 function mini(){var cv=$('#mini'),d=size(cv,160,310),x=cv.getContext('2d'),sv=[A.slice(),C.slice(),Z.slice(),{}],k;for(k in PT)sv[3][k]=PT[k];
-  pose(0,-.3,0,1);x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,160,310);drawFig(x,80,296,156,B.c==='other'?null:B.c,'rgba(169,194,184,.55)','rgba(245,248,244,.8)');
+  pose(0,-.3,0,1);x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,160,310);drawFig(x,80,296,156,XT[B.c]?null:B.c,'rgba(169,194,184,.55)','rgba(245,248,244,.8)');
   A.set(sv[0]);C.set(sv[1]);Z.set(sv[2]);for(k in sv[3])PT[k]=sv[3][k]}
 function step(n,f){B.step=n;$$('.bs').forEach(function(s){s.classList.toggle('on',+s.dataset.s===n)});$$('#steps li').forEach(function(l,i){l.classList.toggle('on',i===n-1);l.classList.toggle('ok',i<n-1);if(i===n-1)l.setAttribute('aria-current','step');else l.removeAttribute('aria-current')});
-  $('#bErr').textContent='';$('#bBack').hidden=n===1||n===5;$('#bfoot').style.display=n===5?'none':'';$('#steps').style.display=n===5?'none':'';$('#bNext').textContent=n===4?'Hold my time':'Continue';
+  $('#bErr').textContent='';$('#bBack').hidden=n===1||n===5;$('#bfoot').style.display=n===5?'none':'';$('#steps').style.display=n===5?'none':'';$('#bNext').textContent=n===4?'Book this time':'Continue';
   if(n===2)paintB();if(n===3)paintW();sync();
   if(f){var h=$('#b'+n);h.focus({preventScroll:true});var r=bf.getBoundingClientRect();if(r.top<70||r.top>innerHeight*.5)scrollBy_(r.top-90)}
   if(HAS_G)ScrollTrigger.refresh()}
@@ -919,7 +934,7 @@ bf.addEventListener('submit',function(e){e.preventDefault();var s=B.step;
 $('#bBack').addEventListener('click',function(){step(B.step-1,true)});
 $$('a[href="#book"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();
   if(B.done){B.done=false;B.t=null;B.step=1}
-  if(a.id==='aBook'){B.c=cur;B.touched=true}
+  if(a.id==='aBook'){B.c=cur;B.touched=true}if(a.dataset.c){B.c=a.dataset.c;B.touched=true}
   B.k=a.dataset.kind||null;B.v=a.dataset.v||'';B.m=+(a.dataset.min||50);if(B.k&&B.p&&B.p!=='any'&&kind(who(B.p))!==B.k)B.p=null;
   if(a.dataset.who){B.p=a.dataset.who}if(a.dataset.book){B.l=a.dataset.book;if(B.p&&!works(B.l))B.p=null}
   paintB();step(1);upBar();

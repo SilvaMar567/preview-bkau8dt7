@@ -245,6 +245,8 @@ button,input,select{font:inherit;color:inherit}
 .chips input:focus-visible+span{outline:2px solid var(--copper);outline-offset:2px}
 .chips .urg span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--copper);flex:none}
 .qc__msg{min-height:19px;margin:10px 0 0;font-size:13px;line-height:1.4;color:var(--copper2)}
+.qc__call{margin-top:14px;font-size:14px;line-height:1.5}.qc__call a{color:var(--copper2);text-decoration:underline;white-space:nowrap}
+.qf.wide{grid-column:1/-1}.qc__sm{font-size:12.5px;line-height:1.4;color:var(--muted);margin-top:8px}.qf.wide input{padding:4px 0}
 .qc__fields{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px}
 .qf{display:flex;flex-direction:column;gap:0;min-width:0}
 .qf label{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
@@ -679,7 +681,10 @@ button,input,select{font:inherit;color:inherit}
 .phm__f a.phm__t{color:inherit;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
 .tc{display:none}
 @media (max-width:1000px){.phm-btn{display:inline-flex}}
-@media (min-width:901px) and (max-height:700px){.rail{display:none}}
+@media (min-width:901px) and (max-height:700px){.rail{display:none}}/* room for the longer form on short screens */
+@media (min-width:901px) and (max-height:800px){.hside .ro{display:none}}
+@media (max-width:900px) and (max-height:830px){.ro,.rail,.qc__sm{display:none}}
+
 @media (max-height:520px){.phm{padding-top:104px;gap:12px}.phm nav{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}}
 @media (prefers-reduced-motion:reduce){.phm,.phm *,.phm::before,.phm::after{transition:none!important}}
 /* a gable roof rises until it covers the page */
@@ -793,34 +798,41 @@ button,input,select{font:inherit;color:inherit}
               <label><input type="radio" name="job" value="replace"><span>Full replacement</span></label>
               <label><input type="radio" name="job" value="repair"><span>Repair</span></label>
               <label class="urg"><input type="radio" name="job" value="leak"><span>Leak right now</span></label>
-              <label><input type="radio" name="job" value="inspect"><span>Inspection</span></label>
+              <label><input type="radio" name="job" value="storm"><span>Storm damage</span></label>
+              <label><input type="radio" name="job" value="ice"><span>Ice dams</span></label>
+              <label><input type="radio" name="job" value="inspect"><span>Free roof check</span></label>
               <label><input type="radio" name="job" value="metal"><span>Metal roof</span></label>
             </div>
+            <p class="qc__call" id="qLeak" hidden>Water coming in? Don't wait for a form. Call <a href="tel:+16135550177">(613) 555-0177</a>, day or night. We can tarp it the same night if it's safe to go up.</p>
             <p class="qc__msg" data-msg></p>
           </div>
           <div class="qc__pane" data-step="2" role="group" aria-labelledby="q2">
-            <h2 class="qc__q" id="q2" tabindex="-1">Tell us about the house.</h2>
-            <div class="qc__grp"><span class="qc__sub mono" id="q2a">House</span>
+            <h2 class="qc__q" id="q2" tabindex="-1">Tell us about the building.</h2>
+            <div class="qc__grp"><span class="qc__sub mono" id="q2a">Type</span>
               <div class="chips" role="radiogroup" aria-labelledby="q2a">
                 <label><input type="radio" name="house" value="bung"><span>Bungalow</span></label>
                 <label><input type="radio" name="house" value="two"><span>Two-storey</span></label>
-                <label><input type="radio" name="house" value="large"><span>Larger</span></label>
+                <label><input type="radio" name="house" value="large"><span>Larger house</span></label>
+                <label><input type="radio" name="house" value="town"><span>Townhouse or condo</span></label>
+                <label><input type="radio" name="house" value="other"><span>Something else</span></label>
               </div></div>
             <div class="qc__grp"><span class="qc__sub mono" id="q2b">Is it leaking?</span>
               <div class="chips" role="radiogroup" aria-labelledby="q2b">
                 <label class="urg"><input type="radio" name="leak" value="now"><span>Yes, now</span></label>
-                <label><input type="radio" name="leak" value="rain"><span>After big rain</span></label>
+                <label><input type="radio" name="leak" value="rain"><span>After rain or a thaw</span></label>
                 <label><input type="radio" name="leak" value="no"><span>No</span></label>
               </div></div>
             <p class="qc__msg" data-msg></p>
           </div>
           <div class="qc__pane" data-step="3" role="group" aria-labelledby="q3">
-            <h2 class="qc__q" id="q3" tabindex="-1">Where do we send it?</h2>
+            <h2 class="qc__q" id="q3" tabindex="-1">How do we reach you?</h2>
             <div class="qc__fields">
               <div class="qf"><label for="qfName">First name</label><input id="qfName" name="name" autocomplete="given-name" autocapitalize="words" enterkeyhint="next"><small aria-live="polite"></small></div>
               <div class="qf"><label for="qfPhone">Phone</label><input id="qfPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="next"><small aria-live="polite"></small></div>
               <div class="qf"><label for="qfWhere">Postal code or area</label><input id="qfWhere" name="where" autocomplete="postal-code" autocapitalize="characters" enterkeyhint="next"><small aria-live="polite"></small></div>
-              <div class="qf"><label for="qfEmail">Email <em>· optional</em></label><input id="qfEmail" name="email" type="email" inputmode="email" autocomplete="email" enterkeyhint="send"><small aria-live="polite"></small></div>
+              <div class="qf"><label for="qfEmail">Email <em>· optional</em></label><input id="qfEmail" name="email" type="email" inputmode="email" autocomplete="email" enterkeyhint="next"><small aria-live="polite"></small></div>
+              <div class="qf wide"><label for="qfNote">Questions or details <em>· optional</em></label><input id="qfNote" name="note" maxlength="300" enterkeyhint="send" placeholder="24 units, insurance claim"></div>
+              <p class="wide qf qc__sm">Free, no obligation. We call within one business day. The report and quote come by email or text.</p>
             </div>
           </div>
           <div class="qc__pane qc__done" data-step="4" role="status">
@@ -849,8 +861,8 @@ button,input,select{font:inherit;color:inherit}
     <div class="cred__lab"><span class="mono">On paper</span><span class="pill">Example</span></div>
     <ul class="cred__list">
       <li data-r="wipe"><span class="mono"><i>C-01</i> · Workmanship</span><b>10-year warranty</b></li>
-      <li data-r="wipe" style="--d:.08s"><span class="mono"><i>C-02</i> · Insurance</span><b>$5M liability</b></li>
-      <li data-r="wipe" style="--d:.16s"><span class="mono"><i>C-03</i> · Safety</span><b>WSIB cleared</b></li>
+      <li data-r="wipe" style="--d:.08s"><span class="mono"><i>C-02</i> · Insurance</span><b>$5M liability, certificate on request</b></li>
+      <li data-r="wipe" style="--d:.16s"><span class="mono"><i>C-03</i> · Safety</span><b>WSIB cleared, certificate on request</b></li>
       <li data-r="wipe" style="--d:.24s"><span class="mono"><i>C-04</i> · Crew</span><b>Working at Heights trained</b></li>
       <li data-r="wipe" style="--d:.32s"><span class="mono"><i>C-05</i> · City of Ottawa</span><b>Permits pulled for you</b></li>
     </ul>
@@ -875,7 +887,7 @@ button,input,select{font:inherit;color:inherit}
         <span class="row__x" aria-hidden="true"></span></button>
       <div class="row__b"><div><div class="row__in">
         <span></span>
-        <p>Concealed-fastener steel panels with seams every 16 inches. Snow slides off instead of loading the roof, and there's nothing for ice to pry up. Expect 40 to 60 years. Plan for snow guards over doors and walkways.</p>
+        <p>Concealed-fastener steel panels with seams every 16 inches. Snow slides off instead of loading the roof, and there's nothing for ice to pry up. 24-gauge steel with a baked-on finish. Expect 40 to 60 years. Snow guards over doors and walkways are priced in the quote.</p>
         <div><ul class="pc pro"><li>Longest life of the three</li><li>Sheds snow and ice</li><li>Fire and wind resistant</li></ul><ul class="pc con" style="margin-top:10px"><li>Roughly double asphalt upfront</li><li>Needs snow guards over entries</li></ul></div>
         <div class="ph" data-r="photo"><span class="ph__cap">Photo · detail-seam.jpg</span><img src="assets/detail-seam.jpg" srcset="assets/m/detail-seam-640.jpg 640w, assets/m/detail-seam-960.jpg 960w, assets/m/detail-seam-1400.jpg 1400w, assets/detail-seam.jpg 1800w" sizes="(max-width:600px) 65vw, (max-width:1000px) 83vw, 29vw" alt="Close-up of standing seams on a charcoal steel roof with frost" loading="lazy" onerror="this.remove()"></div>
       </div></div></div>
@@ -982,6 +994,7 @@ button,input,select{font:inherit;color:inherit}
         <div><div class="mono" style="margin-bottom:10px">Ballpark, installed, tax extra</div><div class="wo__num" id="woNum">$11k <span>–</span> $15k</div></div>
         <div class="wo__days"><b id="woDays">2–3</b><span class="mono">days on the roof</span></div>
       </div>
+      <p class="wo__note">For sloped roofs. Small repairs usually run $350 to $1,200, and the check is free.</p>
       <p class="wo__note" id="woNote">≈ 19 squares · includes tear-off, ice-and-water membrane, ventilation and cleanup.</p>
       <button class="btn mag" type="button" id="woGo" style="width:100%;justify-content:center">Turn this into a written quote <span class="ar">→</span></button>
       <p class="rate"><span class="sr">Rated 4.9 out of 5 from 212 Google reviews (example figures).</span><b aria-hidden="true">4.9</b><span class="stars" aria-hidden="true">★★★★★</span><span aria-hidden="true">212 Google reviews</span><span class="pill">Example</span></p>
@@ -1022,6 +1035,8 @@ button,input,select{font:inherit;color:inherit}
         <p id="repP">The step flashing has pulled away on the uphill side. That's where spring melt gets in. A half-day repair now, not a ceiling later.</p>
         <div class="mono" style="margin-top:16px" id="repC">Est. $450 – $750</div>
       </div>
+      <p style="margin-top:18px">The check and the report are free. No obligation, and the report is yours to keep, even if you hire someone else.</p>
+      <a class="btn btn--sm" style="margin-top:14px" href="#quote">Book a free roof check <span class="ar">→</span></a>
     </div>
   </div>
 </section>
@@ -1039,7 +1054,7 @@ button,input,select{font:inherit;color:inherit}
         <article class="card"><div class="ph" data-r="photo"><span class="ph__cap">Photo · project-manotick.jpg</span><img src="assets/project-manotick.jpg" srcset="assets/m/project-manotick-640.jpg 640w, assets/m/project-manotick-960.jpg 960w, assets/m/project-manotick-1400.jpg 1400w, assets/project-manotick.jpg 1800w" sizes="(max-width:600px) 58vw, (max-width:1000px) 72vw, 46vw" alt="Charcoal standing-seam metal roof on a farmhouse in Manotick after snowfall" loading="lazy" onerror="this.remove()"></div>
           <div class="card__m"><b>Manotick</b><span class="mono">Standing seam · 31 sq · 4 days</span></div></article>
         <article class="card"><div class="ph" data-r="photo"><span class="ph__cap">Photo · project-orleans.jpg</span><img src="assets/project-orleans.jpg" srcset="assets/m/project-orleans-640.jpg 640w, assets/m/project-orleans-960.jpg 960w, assets/m/project-orleans-1400.jpg 1400w, assets/project-orleans.jpg 1800w" sizes="(max-width:600px) 89vw, (max-width:1000px) 105vw, 93vw" alt="New architectural asphalt shingle roof on a two-storey home in Orléans" loading="lazy" onerror="this.remove()"></div>
-          <div class="card__m"><b>Orléans</b><span class="mono">Architectural asphalt · 24 sq · 2 days</span></div></article>
+          <div class="card__m"><b>Orléans</b><span class="mono">Architectural asphalt · 16 sq · 2 days</span></div></article>
         <article class="card"><div class="ph" data-r="photo"><span class="ph__cap">Photo · project-rockcliffe.jpg</span><img src="assets/project-rockcliffe.jpg" srcset="assets/m/project-rockcliffe-640.jpg 640w, assets/m/project-rockcliffe-960.jpg 960w, assets/m/project-rockcliffe-1400.jpg 1400w, assets/project-rockcliffe.jpg 1800w" sizes="(max-width:600px) 65vw, (max-width:1000px) 83vw, 46vw" alt="Cedar shake roof on a heritage house in Rockcliffe Park" loading="lazy" onerror="this.remove()"></div>
           <div class="card__m"><b>Rockcliffe Park</b><span class="mono">Cedar shake · 38 sq · 6 days</span></div></article>
         <article class="card"><div class="ph" data-r="photo"><span class="ph__cap">Photo · crew-tearoff.jpg</span><img src="assets/crew-tearoff.jpg" srcset="assets/m/crew-tearoff-640.jpg 640w, assets/m/crew-tearoff-960.jpg 960w, assets/m/crew-tearoff-1400.jpg 1400w, assets/crew-tearoff.jpg 1800w" sizes="(max-width:600px) 58vw, (max-width:1000px) 72vw, 46vw" alt="Roofer in a harness tearing off old shingles at sunrise" loading="lazy" onerror="this.remove()"></div>
@@ -1065,7 +1080,7 @@ button,input,select{font:inherit;color:inherit}
     <span class="ba__tag mono b">Before</span><span class="ba__tag mono a">After</span>
     <div class="ba__h" id="baH" role="slider" tabindex="0" aria-label="Before and after comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% before"><b><svg viewBox="0 0 26 12" aria-hidden="true"><path d="M7 1 L2 6 L7 11 M19 1 L24 6 L19 11"/></svg></b></div>
   </div>
-  <div class="ba__meta"><span class="mono">Orléans · architectural asphalt · 24 sq · 2 days on the roof</span><span class="pill">Example job</span></div>
+  <div class="ba__meta"><span class="mono">Orléans · architectural asphalt · 16 sq · 2 days on the roof</span><span class="pill">Example job</span></div>
 </section>
 
 <!-- 08 WARRANTY -->
@@ -1081,7 +1096,7 @@ button,input,select{font:inherit;color:inherit}
       <tbody>
         <tr><td>A leak from flashing, nailing or anything we installed</td><td class="us">Ridgeline, 10 years</td></tr>
         <tr><td>Ice dam leak where we did the ventilation and membrane</td><td class="us">Ridgeline, 10 years</td></tr>
-        <tr><td>Shingles or panels fail from a defect</td><td>Manufacturer (we register it for you)</td></tr>
+        <tr><td>Shingles or panels fail from a defect</td><td>Manufacturer: 30 years on the shingles, 40 on the metal finish. We register it for you.</td></tr>
         <tr><td>A tree comes down in a storm</td><td>Your home insurance. We document it with photos for the claim.</td></tr>
         <tr><td>You want a check-up after a bad winter</td><td class="us">Free, first two springs</td></tr>
       </tbody>
@@ -1119,12 +1134,16 @@ button,input,select{font:inherit;color:inherit}
       <h2 class="disp h2" id="h-faq" style="font-size:clamp(56px,6.6vw,120px)"><span data-r="mask"><span>Asked every</span></span><span data-r="mask" style="--d:.1s"><span class="cu">spring melt.</span></span></h2>
     </div>
     <div id="faq">
-      <div class="qa"><button aria-expanded="false"><span><span class="n">01</span>What causes ice dams, and can a new roof stop them?</span><i></i></button><div class="qa__a"><div><p>Heat escaping into the attic melts snow, the water refreezes at the cold eave, and it backs up under the shingles. The fix is mostly ventilation and insulation, plus ice-and-water membrane at the eaves. We check all three before quoting.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false"><span><span class="n">01</span>What causes ice dams, and can a new roof stop them?</span><i></i></button><div class="qa__a"><div><p>Heat escaping into the attic melts snow, the water refreezes at the cold eave, and it backs up under the shingles. The fix is mostly ventilation and insulation, plus ice-and-water membrane at the eaves. We check all three before quoting. It often doesn't take a new roof: sealing the attic, adding insulation and opening up the vents usually runs $1,500 to $4,000.</p></div></div></div>
       <div class="qa"><button aria-expanded="false"><span><span class="n">02</span>Will my insurance cover a new roof?</span><i></i></button><div class="qa__a"><div><p>Sudden damage (wind, a fallen tree, hail) often is; age and wear usually aren't. We photograph and document everything for your adjuster, but your insurer decides what's covered.</p></div></div></div>
       <div class="qa"><button aria-expanded="false"><span><span class="n">03</span>Can you roof in the winter?</span><i></i></button><div class="qa__a"><div><p>Metal, yes, most of the winter. Asphalt shingles need to seal in the sun, so below about −5°C we schedule around warm spells or wait for spring. Emergency tarping and repairs happen year-round.</p></div></div></div>
       <div class="qa"><button aria-expanded="false"><span><span class="n">04</span>Do I need a permit?</span><i></i></button><div class="qa__a"><div><p>Usually not for a like-for-like re-roof in Ottawa. Structural changes, new skylights or dormers can need one. We check with the City for your address and handle it if it's needed.</p></div></div></div>
       <div class="qa"><button aria-expanded="false"><span><span class="n">05</span>How long does a roof really last here?</span><i></i></button><div class="qa__a"><div><p>Freeze-thaw is hard on roofs. Architectural asphalt: 25 to 30 years with good attic ventilation. Cedar: 30 to 40 with upkeep. Standing-seam metal: 40 years and up.</p></div></div></div>
       <div class="qa"><button aria-expanded="false"><span><span class="n">06</span>What happens if it rains mid-job?</span><i></i></button><div class="qa__a"><div><p>We only open what we can dry-in the same day, and we watch the radar like hawks. Anything open at day's end is tarped and weighted.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false"><span><span class="n">07</span>How do deposits and payments work?</span><i></i></button><div class="qa__a"><div><p>Repairs are paid when they're done. For a new roof, it's 10% when you sign, and the rest after the final walk-around with you. You can also spread it over 12 monthly payments. We never ask for cash, and we don't knock on doors.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false"><span><span class="n">08</span>What if it leaks at night or on a holiday?</span><i></i></button><div class="qa__a"><div><p>Call (613) 555-0177. Someone picks up for leaks day or night, and we tarp first and quote later. For everything else, the phone is answered Monday to Saturday, 7 am to 7 pm.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false"><span><span class="n">09</span>Do you work on condos and townhouses?</span><i></i></button><div class="qa__a"><div><p>Yes. We quote the whole site by building, split the work over several years if the budget needs it, and send your board the insurance and WSIB certificates with the quote.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false"><span><span class="n">10</span>Do you do flat or commercial roofs?</span><i></i></button><div class="qa__a"><div><p>No. We only do sloped roofs in metal, asphalt and cedar. For a flat roof, look for a company that installs membrane roofing.</p></div></div></div>
     </div>
   </div>
 </section>
@@ -1205,7 +1224,7 @@ button,input,select{font:inherit;color:inherit}
     <div class="fin__row">
       <div><a class="btn mag" href="#quote">Book a free roof check <span class="ar">→</span></a>
       <p class="rate"><span class="sr">Rated 4.9 out of 5 from 212 Google reviews (example figures).</span><b aria-hidden="true">4.9</b><span class="stars" aria-hidden="true">★★★★★</span><span aria-hidden="true">212 Google reviews</span><span class="pill">Example</span></p></div>
-      <div class="fin__c"><a href="tel:+16135550177">(613) 555-0177</a><a href="mailto:hello@ridgelineroofing.example">hello@ridgelineroofing.example</a></div>
+      <div class="fin__c"><a href="tel:+16135550177">(613) 555-0177</a><span class="mono">Mon to Sat, 7 am to 7 pm · Leaks, day or night</span><a href="mailto:hello@ridgelineroofing.example">hello@ridgelineroofing.example</a></div>
     </div>
   </div>
 </section>
@@ -1259,7 +1278,7 @@ function aimTick(dt){if(!aim)return;var y=window.scrollY;aim.still=Math.abs(y-ai
   var to=clamp(aim.at(),0,document.documentElement.scrollHeight-window.innerHeight);
   if(Math.abs(to-y)<6){if(document.readyState==='complete'&&aim.still>.6)aim=null;return}
   if(aim.tries++>4){aim=null;return}aim.still=0;goTo(to)}
-document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;var id=a.getAttribute('href');if(id.length<2)return;if(id==='#quote'){e.preventDefault();openQuote();return}var t=document.querySelector(id);if(!t)return;e.preventDefault();aimAt(function(){var tr=t.getBoundingClientRect(),off=id==='#top'?0:60;
+document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;var id=a.getAttribute('href');if(id.length<2)return;if(id==='#quote'){e.preventDefault();openQuote(/roof check/i.test(a.textContent)&&!qDone?{job:'inspect',step:1}:{});return}var t=document.querySelector(id);if(!t)return;e.preventDefault();aimAt(function(){var tr=t.getBoundingClientRect(),off=id==='#top'?0:60;
   // "Every layer" is a pinned scene: land where the first layer is already down
   if(id==='#layers'&&!RM)off=-.18*(tr.height-window.innerHeight);
   return tr.top+window.scrollY-off})});
@@ -1456,7 +1475,7 @@ function kickEst(){if(estRaf)return;estLast=performance.now();estRaf=requestAnim
   $('#woNum').innerHTML=fmtK(nLo.x)+' <span>–</span> '+fmtK(nHi.x);
   if([eW,eH,eR,nLo,nHi].every(function(s){return s.rest()})){estRaf=0;$('#woNum').innerHTML=fmtK(nLo.t)+' <span>–</span> '+fmtK(nHi.t);return}estRaf=requestAnimationFrame(step)})}
 $('#est').addEventListener('change',calc);calc();
-$('#woGo').addEventListener('click',function(){var f=new FormData($('#est'));openQuote({job:f.get('mat')==='metal'?'metal':'replace',house:f.get('home'),step:2})});
+$('#woGo').addEventListener('click',function(){var f=new FormData($('#est'));openQuote({job:f.get('mat')==='metal'?'metal':'replace',house:f.get('home'),step:2});$('#qfNote').value='My estimate: '+({asph:'asphalt',metal:'metal',cedar:'cedar'}[f.get('mat')]||f.get('mat'))+' roof, '+$('#woNum').textContent.replace(/\s+/g,' ')});
 var HOODS=[['Westboro',5,270],['The Glebe',2,185],['Rockcliffe Park',5,45],['Old Ottawa South',4,175],['Alta Vista',7,150],['Nepean',12,235],['Kanata',24,262],['Stittsville',28,250],['Barrhaven',19,212],['Manotick',24,188],['Orléans',14,78],['Greely',23,165]];
 
 /* ---------- inspection pins ---------- */
@@ -1499,7 +1518,7 @@ $$('#faq .qa button').forEach(function(b){b.addEventListener('click',function(){
    QUOTE TICKET (hero)
    ========================================================= */
 var qc=$('#quote'),qf=$('#qcForm'),qPanes=$$('.qc__pane',qf),qStep=1,qDone=false,qBack=$('#qcBack'),qGoT=$('#qcGoT');
-var QL={job:{replace:'Full replacement',repair:'Repair',leak:'Leak right now',inspect:'Inspection',metal:'Metal roof'},house:{bung:'Bungalow',two:'Two-storey',large:'Larger house'},leak:{now:'Leaking now',rain:'Leaks after big rain',no:'Not leaking'}};
+var QL={job:{replace:'Full replacement',repair:'Repair',leak:'Leak right now',inspect:'Free roof check',storm:'Storm damage',ice:'Ice dams',metal:'Metal roof'},house:{bung:'Bungalow',two:'Two-storey',large:'Larger house',town:'Townhouse or condo',other:'Other building'},leak:{now:'Leaking now',rain:'Leaks after rain or a thaw',no:'Not leaking'}};
 function qv(n){var r=qf.querySelector('input[name="'+n+'"]:checked');return r?r.value:''}
 function qset(n,v){$$('input[name="'+n+'"]',qf).forEach(function(r){r.checked=r.value===v})}
 function qmsg(n,t){var m=$('.qc__pane[data-step="'+n+'"] [data-msg]',qf);if(m)m.textContent=t||''}
@@ -1513,7 +1532,7 @@ function showStep(n,focus){qStep=n;
   clearTimeout(qTimer);if(focus)qTimer=setTimeout(qFocus,RM?0:60)}
 // "Leak right now" in step 1 pre-answers step 2; changing the job takes that answer back out
 var leakAuto=false,leakPrev='';
-function jobPicked(v){if(v==='leak'){if(!leakAuto){leakPrev=qv('leak');leakAuto=true;qset('leak','now')}}else if(leakAuto){leakAuto=false;qset('leak',leakPrev)}}
+function jobPicked(v){$('#qLeak').hidden=v!=='leak';if(v==='leak'){if(!leakAuto){leakPrev=qv('leak');leakAuto=true;qset('leak','now')}}else if(leakAuto){leakAuto=false;qset('leak',leakPrev)}}
 qf.addEventListener('change',function(e){var t=e.target;if(t.name==='job')jobPicked(t.value);if(t.name==='leak')leakAuto=false;if(t.type==='radio')qmsg(qStep,'')});
 var QF={
   name:{el:$('#qfName'),chk:function(v){return v.trim()?'':'Who should we ask for?'}},
@@ -1532,7 +1551,7 @@ function qFinish(){var name=cap(QF.name.el.value),job=qv('job'),leak=qv('leak'),
   $('#qdT').textContent=urgent?'Got it, '+name+'. Stay dry.':'Got it, '+name+'.';
   $('#qdUrg').hidden=!urgent;
   var next=urgent?['We call you back within 30 minutes, day or night.','Set a bucket down. If it\'s safe to go up, we tarp it tonight.']
-    :['Will\'s office calls you today from (613) 555-0177.','Free roof check this week, photo report 48 h after.','Got photos of the roof? Keep them handy.'];
+    :['Will\'s office calls you within one business day from (613) 555-0177.','Free roof check within the week, photo report 48 h after.','Got photos of the roof? Keep them handy.'];
   var ul=$('#qdNext');ul.textContent='';next.forEach(function(t){var li=document.createElement('li'),sp=document.createElement('span');telText(sp,t);li.appendChild(sp);ul.appendChild(li)});
   telText($('#qdRecap'),[QL.job[job],QL.house[qv('house')],job==='leak'&&leak==='now'?'':QL.leak[leak],fmtWhere(QF.where.el.value),fmtPhone(QF.phone.el.value)].filter(Boolean).join(' · '));
   qDone=true;storm.classList.add('q-done');showStep(4,true);mbarQ.textContent='Your request ✓'}
@@ -1542,7 +1561,7 @@ var q3At=-1e4;
 qf.addEventListener('submit',function(e){e.preventDefault();if(qDone)return;
   if(qStep===3&&performance.now()-q3At<600)return; /* a quick double-click on Continue must never send a form the visitor has not seen yet */
   if(qStep===1){if(!qv('job')){qmsg(1,'Pick the closest one. We sort out the details on the phone.');return}showStep(2,true)}
-  else if(qStep===2){if(!qv('house')){qmsg(2,'Tap the closest house size.');return}if(!qv('leak')){qmsg(2,'And is it leaking? A rough answer is fine.');return}q3At=performance.now();showStep(3,true)}
+  else if(qStep===2){if(!qv('house')){qmsg(2,'Tap the closest one.');return}if(!qv('leak')){qmsg(2,'And is it leaking? A rough answer is fine.');return}q3At=performance.now();showStep(3,true)}
   else if(qStep===3){var bad=null;['name','phone','where','email'].forEach(function(k){if(!qCheck(k,true)&&!bad)bad=QF[k].el});if(bad){bad.focus({preventScroll:true});return}qFinish()}});
 qBack.addEventListener('click',function(){if(qStep>1&&qStep<4)showStep(qStep-1,true)});
 function openQuote(o){o=o||{};
@@ -1733,6 +1752,7 @@ function areaAnswer(raw){var s=nrm(raw),c=raw.replace(/\s/g,'').toUpperCase(),ho
     var named=nrm(hood)===s||nrm(hood).replace(/^the /,'')===s||nrm(hood).indexOf(s)===0?hood:title(raw.trim())+' ('+hood+')';
     return '<b>Yes.</b> We\'re on roofs around '+esc(named)+' most weeks, about '+H[1]+' km from Parliament Hill.'+(J?' Latest example: '+J[0].toLowerCase()+', '+MON[J[2]]+'.':'')}
   if(INSIDE.indexOf(s)>=0)return '<b>Yes.</b> '+esc(title(raw.trim()))+' is inside our area. Free roof check within the week.';
+  if(/^(perth|smiths falls|hawkesbury|brockville|cornwall|kingston|pembroke|renfrew)$/.test(s))return '<b>No, that\'s too far for us.</b> '+esc(title(raw.trim()))+' is more than an hour away. A roofer near you can come back quickly if something needs a look.';
   if(FAR.indexOf(s)>=0)return '<b>Just outside.</b> '+esc(title(raw.trim()))+' is past our usual 35 km. Call (613) 555-0177; for full replacements we often still go.';
   if(QCx.indexOf(s)>=0)return '<b>Not on the Quebec side.</b> Roofing there needs an RBQ licence, which we don\'t hold. Look for a roofer licensed in Quebec.';
   return 'We don\'t know that one yet. Try your postal code, or call (613) 555-0177.'}

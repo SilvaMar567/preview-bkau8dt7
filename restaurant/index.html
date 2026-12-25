@@ -217,12 +217,12 @@ h1 .ln{display:block;width:max-content}
 .stp button:hover:not(:disabled){background:#FFF6E6;color:var(--tom)}
 .stp button:disabled{opacity:.45;cursor:default}
 .stp output{font:400 62px/1 var(--fd);min-width:1.4em;text-align:center}
-.hint{min-height:3em;max-width:15em;margin-top:6px}
+.hint{min-height:3em;max-width:15em;margin-top:6px}#oH{max-width:34em;margin-top:14px;min-height:0}
 .chips>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .chips label{position:relative}
 .chips input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
 .chips span{display:grid;place-items:center;min-height:46px;min-width:58px;padding:4px 13px;border:1px solid rgba(255,246,230,.7);border-radius:3px;font-weight:500;transition:background .2s,color .2s}
-.chips input:hover:not(:disabled)+span{background:rgba(255,246,230,.16)}
+.chips input:hover:not(:disabled):not(:checked)+span{background:rgba(255,246,230,.16)}
 .chips input:checked+span{background:#FFF6E6;color:var(--tomd);border-color:#FFF6E6}
 .chips input:disabled+span{border-style:dashed;opacity:.62;text-decoration:line-through}
 .chips input:focus-visible+span{outline:3px solid var(--but);outline-offset:3px}
@@ -310,7 +310,7 @@ h1 .ln{display:block;width:max-content}
 .find .fd-l p a{display:inline-block;padding:9px 0}
 .nap{background:#F8F0DE;transform:rotate(1.6deg);box-shadow:0 20px 44px rgba(4,18,12,.45);background-image:linear-gradient(90deg,transparent 49.6%,rgba(120,90,46,.16) 50%,rgba(255,255,255,.6) 50.4%,transparent 51%),linear-gradient(transparent 49.6%,rgba(120,90,46,.16) 50%,rgba(255,255,255,.6) 50.4%,transparent 51%);padding:14px}
 .nap svg{display:block;width:100%}
-.get{display:grid;grid-template-columns:repeat(3,auto);gap:16px 26px;margin-top:34px;font-size:17px;line-height:1.4}
+.get{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 26px;margin-top:34px;font-size:17px;line-height:1.4}
 .get dt{font:400 20px/1.1 var(--fd);margin-bottom:3px}
 
 /* questions */
@@ -471,7 +471,7 @@ h1{font-size:min(23.5vw,15.5vh);margin:.12em 0 .16em -.04em}
     <div class="sheet-in">
       <header class="mh">
         <h2 id="mh">The menu</h2>
-        <p>Plates come out as they’re ready and everything is meant to be shared. Two people usually want four.</p>
+        <p>Plates come out as they’re ready and made for sharing. Two hungry people usually split four. One plate and a drink is just as welcome, and kids can have buttered noodles for $9.</p>
       </header>
       <div class="flt" role="group" aria-label="Show only">
         <button type="button" data-f="v" aria-pressed="false">Vegetarian</button>
@@ -486,15 +486,15 @@ h1{font-size:min(23.5vw,15.5vh);margin:.12em 0 .16em -.04em}
       </ul></div>
       <div class="grp"><h3>From the garden</h3><ul>
         <li class="it" data-id="burrata" data-t="v gf"><canvas class="th" width="10" height="10" aria-hidden="true"></canvas><div class="tx"><h4><span class="nm">Burrata and slow-roast tomatoes</span><span class="dots" aria-hidden="true"></span><span class="pr">$21</span></h4><p>Greenhouse tomatoes from Ontario, four hours in a low oven. Basil oil.</p><p class="tg"><span class="v">Vegetarian</span> <span class="gf">Gluten-free</span></p></div><div class="add"><button type="button" class="mi" aria-label="Remove one Burrata and slow-roast tomatoes" hidden>−</button><output hidden aria-label="On your table">0</output><button type="button" class="pl" aria-label="Add Burrata and slow-roast tomatoes">Add</button></div></li>
-        <li class="it" data-id="beets" data-t="v gf"><canvas class="th" width="10" height="10" aria-hidden="true"></canvas><div class="tx"><h4><span class="nm">Roast beets, whipped feta</span><span class="dots" aria-hidden="true"></span><span class="pr">$17</span></h4><p>Three kinds of beet, walnuts, a lot of dill.</p><p class="tg"><span class="v">Vegetarian</span> <span class="gf">Gluten-free</span></p></div><div class="add"><button type="button" class="mi" aria-label="Remove one Roast beets, whipped feta" hidden>−</button><output hidden aria-label="On your table">0</output><button type="button" class="pl" aria-label="Add Roast beets, whipped feta">Add</button></div></li>
+        <li class="it" data-id="beets" data-t="v gf"><canvas class="th" width="10" height="10" aria-hidden="true"></canvas><div class="tx"><h4><span class="nm">Roast beets, whipped feta</span><span class="dots" aria-hidden="true"></span><span class="pr">$17</span></h4><p>Three kinds of beet, walnuts, a lot of dill. Vegan without the feta, just ask.</p><p class="tg"><span class="v">Vegetarian</span> <span class="gf">Gluten-free</span></p></div><div class="add"><button type="button" class="mi" aria-label="Remove one Roast beets, whipped feta" hidden>−</button><output hidden aria-label="On your table">0</output><button type="button" class="pl" aria-label="Add Roast beets, whipped feta">Add</button></div></li>
         <li class="it" data-id="carrots" data-t="v vg gf sp"><canvas class="th" width="10" height="10" aria-hidden="true"></canvas><div class="tx"><h4><span class="nm">Charred carrots and tahini</span><span class="dots" aria-hidden="true"></span><span class="pr">$15</span></h4><p>Cooked over coals. Red chili, sesame, parsley.</p><p class="tg"><span class="vg">Vegan</span> <span class="gf">Gluten-free</span> <span class="sp">Spicy</span></p></div><div class="add"><button type="button" class="mi" aria-label="Remove one Charred carrots and tahini" hidden>−</button><output hidden aria-label="On your table">0</output><button type="button" class="pl" aria-label="Add Charred carrots and tahini">Add</button></div></li>
-        <li class="it" data-id="eggs" data-t="v gf sp"><canvas class="th" width="10" height="10" aria-hidden="true"></canvas><div class="tx"><h4><span class="nm">Eggs in spiced tomato</span><span class="dots" aria-hidden="true"></span><span class="pr">$18</span></h4><p>With chickpeas and fresh chili. Comes in the pan, bring your bread.</p><p class="tg"><span class="v">Vegetarian</span> <span class="gf">Gluten-free</span> <span class="sp">Spicy</span></p></div><div class="add"><button type="button" class="mi" aria-label="Remove one Eggs in spiced tomato" hidden>−</button><output hidden aria-label="On your table">0</output><button type="button" class="pl" aria-label="Add Eggs in spiced tomato">Add</button></div></li>
+        <li class="it" data-id="eggs" data-t="v gf sp"><canvas class="th" width="10" height="10" aria-hidden="true"></canvas><div class="tx"><h4><span class="nm">Eggs in spiced tomato</span><span class="dots" aria-hidden="true"></span><span class="pr">$18</span></h4><p>With chickpeas and fresh chili, in the pan. Vegan without the eggs, with extra chickpeas.</p><p class="tg"><span class="v">Vegetarian</span> <span class="gf">Gluten-free</span> <span class="sp">Spicy</span></p></div><div class="add"><button type="button" class="mi" aria-label="Remove one Eggs in spiced tomato" hidden>−</button><output hidden aria-label="On your table">0</output><button type="button" class="pl" aria-label="Add Eggs in spiced tomato">Add</button></div></li>
       </ul></div>
       <div class="grp"><h3>From the stove</h3><ul>
         <li class="it" data-id="pasta" data-t="v"><canvas class="th" width="10" height="10" aria-hidden="true"></canvas><div class="tx"><h4><span class="nm">Mushroom tagliatelle</span><span class="dots" aria-hidden="true"></span><span class="pr">$24</span></h4><p>Noodles cut by hand each afternoon. Thyme, brown butter, aged cheese.</p><p class="tg"><span class="v">Vegetarian</span></p></div><div class="add"><button type="button" class="mi" aria-label="Remove one Mushroom tagliatelle" hidden>−</button><output hidden aria-label="On your table">0</output><button type="button" class="pl" aria-label="Add Mushroom tagliatelle">Add</button></div></li>
         <li class="it" data-id="mussels" data-t="gf"><canvas class="th" width="10" height="10" aria-hidden="true"></canvas><div class="tx"><h4><span class="nm">Mussels, white wine and juniper</span><span class="dots" aria-hidden="true"></span><span class="pr">$24</span></h4><p>A pound in the pot. Drink the broth.</p><p class="tg"><span class="gf">Gluten-free</span></p></div><div class="add"><button type="button" class="mi" aria-label="Remove one Mussels, white wine and juniper" hidden>−</button><output hidden aria-label="On your table">0</output><button type="button" class="pl" aria-label="Add Mussels, white wine and juniper">Add</button></div></li>
         <li class="it" data-id="trout" data-t="gf"><canvas class="th" width="10" height="10" aria-hidden="true"></canvas><div class="tx"><h4><span class="nm">Seared trout, lemon butter</span><span class="dots" aria-hidden="true"></span><span class="pr">$29</span></h4><p>Crisp edges, capers, new potatoes, dill.</p><p class="tg"><span class="gf">Gluten-free</span></p></div><div class="add"><button type="button" class="mi" aria-label="Remove one Seared trout, lemon butter" hidden>−</button><output hidden aria-label="On your table">0</output><button type="button" class="pl" aria-label="Add Seared trout, lemon butter">Add</button></div></li>
-        <li class="it" data-id="steak" data-t="gf"><canvas class="th" width="10" height="10" aria-hidden="true"></canvas><div class="tx"><h4><span class="nm">Flank steak and fries</span><span class="dots" aria-hidden="true"></span><span class="pr">$34</span></h4><p>Sliced to share, salsa verde over the top.</p><p class="tg"><span class="gf">Gluten-free</span></p></div><div class="add"><button type="button" class="mi" aria-label="Remove one Flank steak and fries" hidden>−</button><output hidden aria-label="On your table">0</output><button type="button" class="pl" aria-label="Add Flank steak and fries">Add</button></div></li>
+        <li class="it" data-id="steak" data-t="gf"><canvas class="th" width="10" height="10" aria-hidden="true"></canvas><div class="tx"><h4><span class="nm">Flank steak and fries</span><span class="dots" aria-hidden="true"></span><span class="pr">$34</span></h4><p>Ten ounces, sliced, with salsa verde. Feeds one hungry person or two who share. $27 on Saturdays.</p><p class="tg"><span class="gf">Gluten-free</span></p></div><div class="add"><button type="button" class="mi" aria-label="Remove one Flank steak and fries" hidden>−</button><output hidden aria-label="On your table">0</output><button type="button" class="pl" aria-label="Add Flank steak and fries">Add</button></div></li>
       </ul></div>
       <div class="grp"><h3>Something sweet</h3><ul>
         <li class="it" data-id="tart" data-t="v"><canvas class="th" width="10" height="10" aria-hidden="true"></canvas><div class="tx"><h4><span class="nm">Apple tart, maple cream</span><span class="dots" aria-hidden="true"></span><span class="pr">$12</span></h4><p>Baked small and served warm.</p><p class="tg"><span class="v">Vegetarian</span></p></div><div class="add"><button type="button" class="mi" aria-label="Remove one Apple tart, maple cream" hidden>−</button><output hidden aria-label="On your table">0</output><button type="button" class="pl" aria-label="Add Apple tart, maple cream">Add</button></div></li>
@@ -504,7 +504,7 @@ h1{font-size:min(23.5vw,15.5vh);margin:.12em 0 .16em -.04em}
         <li class="it" data-id="spritz" data-t="v vg gf"><canvas class="th" width="10" height="10" aria-hidden="true"></canvas><div class="tx"><h4><span class="nm">Juniper spritz</span><span class="dots" aria-hidden="true"></span><span class="pr">$13</span></h4><p>Bitter orange, bubbles, juniper. With gin or without, same price.</p><p class="tg"><span class="vg">Vegan</span> <span class="gf">Gluten-free</span></p></div><div class="add"><button type="button" class="mi" aria-label="Remove one Juniper spritz" hidden>−</button><output hidden aria-label="On your table">0</output><button type="button" class="pl" aria-label="Add Juniper spritz">Add</button></div></li>
         <li class="it" data-id="wine" data-t="v vg gf"><canvas class="th" width="10" height="10" aria-hidden="true"></canvas><div class="tx"><h4><span class="nm">House red, by the glass</span><span class="dots" aria-hidden="true"></span><span class="pr">$12</span></h4><p>Something soft that likes tomato.</p><p class="tg"><span class="vg">Vegan</span> <span class="gf">Gluten-free</span></p></div><div class="add"><button type="button" class="mi" aria-label="Remove one House red, by the glass" hidden>−</button><output hidden aria-label="On your table">0</output><button type="button" class="pl" aria-label="Add House red, by the glass">Add</button></div></li>
       </ul></div>
-      <p class="mnote">Prices before tax. Tell us about allergies and we’ll cook around them. The drinks with alcohol need ID, at the table or at the door.</p>
+      <p class="mnote">Prices before tax. Tell us about allergies and we’ll cook around them. Gluten-free dishes are made without gluten, but wheat is used in the same kitchen. The drinks with alcohol need ID, at the table or at the door.</p>
     </div>
   </section>
 </div>
@@ -521,6 +521,7 @@ h1{font-size:min(23.5vw,15.5vh);margin:.12em 0 .16em -.04em}
       <form class="of" id="of" novalidate>
         <div class="pane" id="pPick">
           <p class="lead" id="pickLead"></p>
+          <div class="fld"><label for="pkD">Which day?</label><select id="pkD"></select></div>
           <div class="fld"><label for="pkT">Ready at</label><select id="pkT"></select></div>
         </div>
         <div class="pane" id="pBook" hidden>
@@ -540,6 +541,7 @@ h1{font-size:min(23.5vw,15.5vh);margin:.12em 0 .16em -.04em}
         <div class="fld"><label for="oM">Allergies or a note <em>optional</em></label><input id="oM" maxlength="140" autocomplete="off"></div>
         <p class="er big" id="oE" aria-live="assertive"></p>
         <button class="btn ink" type="submit" id="oGo">Send the order</button>
+        <p class="hint" id="oH"></p>
       </form>
       <div class="od-done" id="done" tabindex="-1" hidden></div>
     </div>
@@ -562,7 +564,7 @@ h1{font-size:min(23.5vw,15.5vh);margin:.12em 0 .16em -.04em}
 
 <section class="party" id="parties" aria-labelledby="ph">
   <div class="wrap">
-    <div class="pt-h"><h2 id="ph">The long table is yours.</h2><p>Birthdays, rehearsal dinners, the whole office. We close the back room, push the tables together and keep the plates coming.</p></div>
+    <div class="pt-h"><h2 id="ph">The long table is yours.</h2><p>Birthdays, rehearsal dinners, the whole office. We close the back room for 8 to 30 guests, push the tables together and keep the plates coming. There’s a bar in the room and space for a speech. More than 30? Call us about taking the whole restaurant.</p></div>
     <div class="lt"><canvas id="ltC" aria-hidden="true"></canvas></div>
     <form class="pf" id="pf" novalidate>
       <div class="pf-g">
@@ -572,11 +574,11 @@ h1{font-size:min(23.5vw,15.5vh);margin:.12em 0 .16em -.04em}
       </div>
       <fieldset class="pf-m"><legend class="sr">Which menu?</legend>
         <label><input type="radio" name="pm" value="42"><span><b>Snacks and spritz</b>Two hours, standing, six small things. $42 each</span></label>
-        <label><input type="radio" name="pm" value="58" checked><span><b>Family style</b>Seven plates down the middle of the table. $58 each</span></label>
+        <label><input type="radio" name="pm" value="58" checked><span><b>Family style</b>Seven plates down the middle: beets, carrots, burrata, tagliatelle, trout, steak and tart. $58 each</span></label>
         <label><input type="radio" name="pm" value="76"><span><b>The whole menu</b>Everything we cook that week, then tart. $76 each</span></label>
       </fieldset>
       <div class="pf-s">
-        <p class="sum"><span>About</span><b id="ltP">$812</b><small>plus tax and drinks. Example prices.</small></p>
+        <p class="sum"><span>About</span><b id="ltP">$812</b><small>plus tax, tip and drinks. No room fee, no deposit. Vegetarian and vegan swaps cost nothing extra. Example prices.</small></p>
         <div class="fld"><label for="ptD">Rough date</label><input id="ptD" type="date"></div>
         <div class="fld"><label for="ptP">Phone</label><input id="ptP" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="ptE"><span class="er" id="ptE" aria-live="polite"></span></div>
         <button class="btn" type="submit">Ask about the room</button>
@@ -612,10 +614,12 @@ h1{font-size:min(23.5vw,15.5vh);margin:.12em 0 .16em -.04em}
     </div>
     <div class="fd-r">
       <div class="nap"><svg id="map" viewBox="0 0 600 560" role="img" aria-label="A map drawn on a napkin. The restaurant is on Wellington Street West in Hintonburg, between Parkdale Market and Bayview station."></svg></div>
+      <p style="margin-top:18px">Closed December 25 and 26 and January 1.</p>
       <dl class="get">
+        <div><dt>Address</dt><dd>Wellington Street West in Hintonburg, between Parkdale Market and Bayview Station.</dd></div>
         <div><dt>O-Train</dt><dd>Ten minutes on foot from Bayview or Tunney’s Pasture.</dd></div>
-        <div><dt>Car</dt><dd>Street parking on the side streets. Watch for overnight bans when it snows.</dd></div>
-        <div><dt>Door</dt><dd>No step, wide door, and a hook for your coat by every table.</dd></div>
+        <div><dt>Car</dt><dd>Street parking on the side streets, usually within a block. You can stop at the door to drop someone off.</dd></div>
+        <div><dt>Door</dt><dd>No step, a wide door, room for a walker or wheelchair, and an accessible washroom on the same floor.</dd></div>
       </dl>
     </div>
   </div>
@@ -627,7 +631,10 @@ h1{font-size:min(23.5vw,15.5vh);margin:.12em 0 .16em -.04em}
     <div class="qs">
       <details><summary>Can I just walk in?</summary><p>Yes. Four tables and the bar are kept for walk-ins every night. Weekends after seven can mean a short wait and a warm bowl of olives.</p></details>
       <details><summary>How do you handle allergies?</summary><p>Tell us when you book or in the note on your order. Noor reads every one. We cook with nuts, sesame, shellfish and wheat in the same kitchen, so we’ll be honest about what we can’t separate.</p></details>
-      <details><summary>Are kids welcome?</summary><p>Very. There are high chairs, crayons, and buttered noodles that aren’t on the menu.</p></details>
+      <details><summary>Can someone with celiac disease eat here?</summary><p>Many dishes are made without gluten, and the fries have their own fryer. We also cook with wheat in the same kitchen, so we can’t promise there’s no trace of it. Call before you book and Noor will go through the menu with you.</p></details>
+      <details><summary>What can vegans eat?</summary><p>The olives, the charred carrots and the chocolate pot are vegan. We make the beets without feta and the spiced tomato without eggs, with extra chickpeas. Leave a note when you book.</p></details>
+      <details><summary>Is it loud?</summary><p>Lunch is quiet. Friday and Saturday nights are lively after seven. Ask for the window side if you’d like it calmer.</p></details>
+      <details><summary>Are kids welcome?</summary><p>Very. There are high chairs, crayons, and buttered noodles for $9. Early tables, around five, are the calmest.</p></details>
       <details><summary>What if I need to change my booking?</summary><p>Reply to your confirmation text or call. If you’re running late we hold the table for twenty minutes.</p></details>
       <details><summary>Do you sell gift cards?</summary><p>At the bar or over the phone, any amount. They don’t expire.</p></details>
     </div>
@@ -862,17 +869,18 @@ var HOURS=[[660,960],null,[720,1290],[720,1290],[720,1290],[720,1380],[720,1380]
 var DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 var SPEC={2:['mussels',18,'Mussel night','A pound in the pot, with bread for the broth.'],3:['carrots',11,'Down to the roots','Carrots off the coals, with extra tahini.'],4:['pasta',18,'Noodle night','Tagliatelle cut that afternoon. We make one batch.'],5:['trout',23,'Fish Friday','Seared trout in lemon butter, with new potatoes.'],6:['steak',27,'Steak Saturday','Flank steak, salsa verde and a pile of fries.'],0:['tart',8,'Apple Sunday','A warm tart, best with a second fork.']};
 var SHORT={bread:'Sourdough, butter',olives:'Warm olives',burrata:'Burrata, tomato',beets:'Roast beets',carrots:'Carrots, tahini',eggs:'Eggs in tomato',pasta:'Tagliatelle',mussels:'Mussels',trout:'Trout',steak:'Steak and fries',tart:'Apple tart',choc:'Chocolate pot',spritz:'Juniper spritz',wine:'House red'};
-var SHARE={bread:.5,olives:.4,choc:.5,tart:.6,spritz:0,wine:0},DRINK={spritz:1,wine:1};
+var SHARE={steak:2,trout:1.6,pasta:1.6,mussels:1.6,bread:.5,olives:.4,choc:.5,tart:.6,spritz:0,wine:0},DRINK={spritz:1,wine:1};
 var ITEMS={},ORDER=[];
 $$('.it').forEach(function(li){var id=li.dataset.id;ORDER.push(id);ITEMS[id]={id:id,el:li,name:$('.nm',li).textContent,price:+$('.pr',li).textContent.slice(1),t:li.dataset.t.split(' '),n:0}});
 
 /* ---------- Ottawa time ---------- */
 function now(){var o={};try{new Intl.DateTimeFormat('en-US',{timeZone:'America/Toronto',weekday:'long',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});return{d:DAYS.indexOf(o.weekday),m:(+o.hour%24)*60+ +o.minute,date:new Date(+o.year,o.month-1,+o.day)}}catch(e){var n=new Date();return{d:n.getDay(),m:n.getHours()*60+n.getMinutes(),date:n}}}
 function clock(m){var h=Math.floor(m/60),k=m%60;return(h%12||12)+(k?':'+(k<10?'0':'')+k:'')+(h<12?' am':' pm')}
-function nextOpen(t,skip){for(var i=skip?1:0;i<8;i++){var d=(t.d+i)%7;if(HOURS[d]&&(i||t.m<HOURS[d][0]))return{i:i,d:d,m:HOURS[d][0]}}}
+function hol(t,i){var q=new Date(t.date.getTime());q.setDate(q.getDate()+i);return /^(12-25|12-26|1-1)$/.test((q.getMonth()+1)+'-'+q.getDate())}
+function nextOpen(t,skip){for(var i=skip?1:0;i<8;i++){var d=(t.d+i)%7;if(HOURS[d]&&!hol(t,i)&&(i||t.m<HOURS[d][0]))return{i:i,d:d,m:HOURS[d][0]}}}
 function dayWord(i,d){return i===0?'today':i===1?'tomorrow':DAYS[d]}
-function svc(){var t=now(),h=HOURS[t.d];if(h&&t.m+25<=h[1]-30)return{i:0,d:t.d,from:Math.max(t.m+25,h[0]+15),to:h[1]-30};var n=nextOpen(t,true);return{i:n.i,d:n.d,from:n.m+15,to:HOURS[n.d][1]-30}}
-function openState(){var t=now(),h=HOURS[t.d],on=!!h&&t.m>=h[0]&&t.m<h[1],n;
+function svc(){var t=now(),h=hol(t,0)?null:HOURS[t.d];if(h&&t.m+25<=h[1]-30)return{i:0,d:t.d,from:Math.max(t.m+25,h[0]+15),to:h[1]-30};var n=nextOpen(t,true);return{i:n.i,d:n.d,from:n.m+15,to:HOURS[n.d][1]-30}}
+function openState(){var t=now(),h=hol(t,0)?null:HOURS[t.d],on=!!h&&t.m>=h[0]&&t.m<h[1],n;
   $$('[data-dot]').forEach(function(e){e.classList.toggle('on',on)});
   var long=on?'Open now, until '+clock(h[1]):(n=nextOpen(t),'Closed now. Opens '+dayWord(n.i,n.d)+' at '+clock(n.m));
   $$('[data-open]').forEach(function(e){e.textContent=long});$$('[data-openshort]').forEach(function(e){e.textContent=on?'open now':'closed now'});
@@ -880,8 +888,8 @@ function openState(){var t=now(),h=HOURS[t.d],on=!!h&&t.m>=h[0]&&t.m<h[1],n;
   $$('#hrs tr').forEach(function(r,i){r.classList.toggle('now',(i+1)%7===t.d)});return on}
 
 /* ---------- the order ---------- */
-var mode='pick',bookDay=null,sent=false,today=svc();
-function dayFor(){return mode==='book'&&bookDay!==null?bookDay:today.d}
+var mode='pick',bookDay=null,sent=false,today=svc(),pk=today;
+function dayFor(){return mode==='book'&&bookDay!==null?bookDay:pk.d}
 function price(id,d){var s=SPEC[d===undefined?dayFor():d];return s&&s[0]===id?s[1]:ITEMS[id].price}
 function picked(){return ORDER.filter(function(i){return ITEMS[i].n})}
 function count(){return ORDER.reduce(function(a,i){return a+ITEMS[i].n},0)}
@@ -914,7 +922,7 @@ var flt=[];
 $$('.flt button').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.f,on=flt.indexOf(k)<0;if(on)flt.push(k);else flt.splice(flt.indexOf(k),1);b.setAttribute('aria-pressed',on);var n=0;
   ORDER.forEach(function(id){var it=ITEMS[id],ok=flt.every(function(f){return it.t.indexOf(f)>=0});it.el.classList.toggle('dim',!ok);if(ok)n++});
   $$('.grp').forEach(function(g){g.hidden=!$('.it:not(.dim)',g)});
-  $('#fltN').textContent=!flt.length?'':n+(n===1?' thing':' things')+' on the menu '+(n===1?'fits':'fit')+'.';drawThumbs();if(HAS_G)ScrollTrigger.refresh()})});
+  var dr=ORDER.filter(function(id){return DRINK[id]&&!ITEMS[id].el.classList.contains('dim')}).length,fd=n-dr;$('#fltN').textContent=!flt.length?'':(fd?fd+(fd===1?' dish':' dishes'):'')+(fd&&dr?' and ':'')+(dr?dr+(dr===1?' drink':' drinks'):'')+(n===1?' fits.':n?' fit.':'Nothing fits all of those.')+(flt.indexOf('gf')>=0?' Wheat is used in the same kitchen, so tell us if it’s celiac disease.':flt.indexOf('vg')>=0?' We can make the beets and the spiced tomato vegan too.':'');drawThumbs();if(HAS_G)ScrollTrigger.refresh()})});
 
 /* ---------- small drawings in the menu ---------- */
 var thumbs=[];
@@ -1020,11 +1028,14 @@ var Table=(function(){
 
 /* ---------- pick-up and booking ---------- */
 var pkT=$('#pkT'),party=2;
-function fillTimes(){today=svc();var o='',m=Math.ceil(today.from/15)*15,v=pkT.value;for(;m<=today.to;m+=15)o+='<option value="'+m+'">'+(today.i===0?'Today':today.i===1?'Tomorrow':DAYS[today.d])+', '+clock(m)+'</option>';pkT.innerHTML=o;if(v&&$('option[value="'+v+'"]',pkT))pkT.value=v;
-  $('#pickLead').textContent=today.i===0&&openState()?'Hot food takes about 25 minutes. We’ll text you when the bag is packed.':'The kitchen is closed right now. Order ahead and it will be ready '+dayWord(today.i,today.d)+'.'}
+var pkD=$('#pkD');
+function pickDays(){var t=now(),l=[today],i,d,h;for(i=today.i+1;i<7;i++){d=(t.d+i)%7;h=hol(t,i)?null:HOURS[d];if(h)l.push({i:i,d:d,from:h[0]+15,to:h[1]-30})}return l}
+function fillTimes(){today=svc();var L=pickDays(),w=pkD.value===''?-1:+pkD.value;pk=L.filter(function(x){return x.i===w})[0]||today;pkD.innerHTML=L.map(function(x){var q=new Date(now().date.getTime());q.setDate(q.getDate()+x.i);return'<option value="'+x.i+'"'+(x===pk?' selected':'')+'>'+(x.i===0?'Today':x.i===1?'Tomorrow':DAYS[x.d])+', '+q.toLocaleDateString('en-CA',{month:'long',day:'numeric'})+'</option>'}).join('');var o='',m=Math.ceil(pk.from/15)*15,v=pkT.value;for(;m<=pk.to;m+=15)o+='<option value="'+m+'">'+clock(m)+'</option>';pkT.innerHTML=o;if(v&&$('option[value="'+v+'"]',pkT))pkT.value=v;
+  $('#pickLead').textContent=pk.i!==today.i?'Your order will be ready at the time you choose. We’ll text you when the bag is packed.':today.i===0&&openState()?'Hot food takes about 25 minutes. We’ll text you when the bag is packed.':'The kitchen is closed right now. Order ahead and it will be ready '+dayWord(today.i,today.d)+'.'}
+pkD.addEventListener('change',function(){fillTimes();paintPrices();paintBill()});
 function radios(box,name,list){box.innerHTML=list.map(function(o){return'<label><input type="radio" name="'+name+'" value="'+o[0]+'"'+(o[2]?' disabled':'')+(o[3]?' checked':'')+'><span>'+o[1]+'</span></label>'}).join('')}
 var bkDate=0;
-function timesOn(i){var t=now(),d=(t.d+i)%7,h=HOURS[d];if(!h)return[];return(d?[720,750,780,810,1020,1050,1080,1110,1140,1170,1200,1260]:[660,690,720,750,780,810,840,870]).filter(function(m){return m<=h[1]-90&&(i||m>t.m+20)})}
+function timesOn(i){var t=now(),d=(t.d+i)%7,h=hol(t,i)?null:HOURS[d];if(!h)return[];return(d?[720,750,780,810,1020,1050,1080,1110,1140,1170,1200,1260]:[660,690,720,750,780,810,840,870]).filter(function(m){return m<=h[1]-90&&(i||m>t.m+20)})}
 function fillDays(){var t=now(),l=[],i,first=-1;for(i=0;i<8;i++){var dt=new Date(t.date.getTime());dt.setDate(dt.getDate()+i);var ok=timesOn(i).length>0;if(ok&&first<0)first=i;l.push([i,i===0?'Tonight':DAYS[dt.getDay()].slice(0,3)+' '+dt.getDate(),!ok])}if(!timesOn(bkDate).length)bkDate=first;if(timesOn(0).length&&t.d===0)l[0][1]='Today';l[bkDate][3]=1;radios($('#bkD'),'bkd',l);fillSlots()}
 function fillSlots(){var v=$('input[name=bkt]:checked'),l=timesOn(bkDate),w=v&&l.indexOf(+v.value)>=0?+v.value:l.indexOf(1110)>=0?1110:l[Math.floor(l.length/2)];radios($('#bkT'),'bkt',l.map(function(m){return[m,clock(m),0,m===w]}));bookDay=(now().d+bkDate)%7}
 $('#bkD').addEventListener('change',function(e){bkDate=+e.target.value;fillSlots();paintBill()});
@@ -1035,17 +1046,17 @@ function seat(){ /* a small table for exactly your party */
   for(i=0;i<n;i++)s+='<g transform="rotate('+(i/n*360-90)+') translate('+(r-20)+' 0)"><circle r="12" fill="#FBF4E4"/><circle r="10.4" fill="none" stroke="#C5331A" stroke-width="1.2"/><circle r="7.4" fill="#E9DEC6"/></g>';
   $('#szS').innerHTML=s+'<circle r="7" fill="#C2933E"/><circle r="3.6" fill="#FFF3B8"/>';$('#szN').textContent=n;$('#szM').disabled=n<2;$('#szP').disabled=n>7;$('#szH').innerHTML=n===1?'A seat at the bar is the best in the house.':n>7?'More than eight? <a href="#parties">The long table</a> is for you.':n>4?'We’ll push two tables together.':'A table by the window if we can.'}
 $('#szM').addEventListener('click',function(){party=Math.max(1,party-1);seat()});$('#szP').addEventListener('click',function(){party=Math.min(8,party+1);seat()});
-function setMode(m){if(sent&&m!==mode)unsend();mode=m;$$('input[name=mode]').forEach(function(r){r.checked=r.value===m});$('#pPick').hidden=m!=='pick';$('#pBook').hidden=m!=='book';$('#oGo').textContent=m==='pick'?'Send the order':'Ask for this table';$('#oE').textContent='';paintBill()}
+function setMode(m){if(sent&&m!==mode)unsend();mode=m;$$('input[name=mode]').forEach(function(r){r.checked=r.value===m});$('#pPick').hidden=m!=='pick';$('#pBook').hidden=m!=='book';$('#oGo').textContent=m==='pick'?'Send the order':'Ask for this table';$('#oH').innerHTML=(m==='pick'?'You pay when you pick up. Running late, or something’s not right? Call ':'We text you to confirm. No deposit and no minimum order. Questions? Call ')+'<a href="tel:+16135550168">(613) 555-0168</a>.';$('#oE').textContent='';paintBill()}
 $$('input[name=mode]').forEach(function(r){r.addEventListener('change',function(){setMode(r.value)})});
 function digits(v){v=v.replace(/\D/g,'');return v.length===11&&v[0]==='1'?v.slice(1):v}
 function badPhone(v){var d=digits(v);return!d?'We need a number to text you.':d.length!==10||/^[01]/.test(d)?'That number looks short. Ten digits, like 613 555 0199.':''}
 function field(id,msg){var e=$('#'+id);e.setAttribute('aria-invalid',msg?'true':'false');$('#'+id+'e').textContent=msg;return!msg}
 [['oN',function(v){return v.trim()?'':'What name should we put on it?'}],['oP',badPhone]].forEach(function(f){$('#'+f[0]).addEventListener('input',function(){if(this.getAttribute('aria-invalid')==='true')field(f[0],f[1](this.value))})});
 $('#of').addEventListener('submit',function(e){e.preventDefault();var er=$('#oE');er.textContent='';
-  if(mode==='pick'&&!count()){var s=SPEC[today.d];er.innerHTML='Nothing on the ticket yet. <button type="button" id="oAdd">Add '+(today.i?'the':'today’s')+' special, '+SHORT[s[0]].toLowerCase()+' for $'+s[1]+'</button>';$('#oAdd').addEventListener('click',function(){setQty(s[0],ITEMS[s[0]].n+1);er.textContent='';$('#oN').focus()});$('#oAdd').focus();return}
+  if(mode==='pick'&&!count()){var s=SPEC[pk.d];er.innerHTML='Nothing on the ticket yet. <button type="button" id="oAdd">Add '+(pk.i?'the':'today’s')+' special, '+SHORT[s[0]].toLowerCase()+' for $'+s[1]+'</button>';$('#oAdd').addEventListener('click',function(){setQty(s[0],ITEMS[s[0]].n+1);er.textContent='';$('#oN').focus()});$('#oAdd').focus();return}
   var a=field('oN',$('#oN').value.trim()?'':'What name should we put on it?'),b=field('oP',badPhone($('#oP').value));if(!a||!b){$(a?'#oP':'#oN').focus();return}finish()});
 function finish(){var n=$('#oN').value.trim().split(/\s+/)[0],d=digits($('#oP').value),ph='('+d.slice(0,3)+') '+d.slice(3,6)+'-'+d.slice(6),L,t;n=n.charAt(0).toUpperCase()+n.slice(1);
-  if(mode==='pick'){t='Thanks, '+n+'.';L=['The ticket prints in the kitchen and Noor starts cooking.','You get a text at '+ph+' when it’s bagged, around '+clock(+pkT.value)+(today.i?' '+dayWord(today.i,today.d):'')+'.','Come to the side counter. You pay there, card or cash.']}
+  if(mode==='pick'){t='Thanks, '+n+'.';L=['The ticket prints in the kitchen and Noor starts cooking.','You get a text at '+ph+' when it’s bagged, around '+clock(+pkT.value)+(pk.i?' '+dayWord(pk.i,pk.d):'')+'.','Come to the side counter. You pay there, card or cash.']}
   else{var dd=new Date(now().date.getTime());dd.setDate(dd.getDate()+bkDate);t='See you soon, '+n+'.';L=['Tobin holds a table for '+party+' on '+DAYS[dd.getDay()]+' at '+clock(+$('input[name=bkt]:checked').value)+'.','You get a text at '+ph+' to confirm. Reply to it if anything changes.',count()?'Your '+(count()===1?'dish is':count()+' dishes are')+' on the ticket, so the first plates come out fast.':'Come hungry. The menu will be on the table.']}
   if($('#oM').value.trim())L.push('Your note goes on the ticket: “'+$('#oM').value.trim()+'”');
   sent=true;$('#of').hidden=true;var o=$('#done');o.hidden=false;o.innerHTML='<h3>'+esc(t)+'</h3><ol>'+L.map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ol><p class="demo">This is a demo site by Ottawa Web SEO, so nothing was sent. <a href="/preview-bkau8dt7/#start">Want one like it for your business? →</a></p><button type="button" class="lk" id="oEd">Change something</button><button type="button" class="lk" id="oCl">Clear the table</button>';
@@ -1099,7 +1110,7 @@ var Long=(function(){var cv=$('#ltC'),c=cv.getContext('2d'),r=$('#ltR'),n=14,W=0
   function err(m){$('#ptP').setAttribute('aria-invalid',m?'true':'false');$('#ptE').textContent=m}
   $('#ptP').addEventListener('input',function(){if(this.getAttribute('aria-invalid')==='true')err(badPhone(this.value))});
   $('#pf').addEventListener('submit',function(e){e.preventDefault();var m=badPhone($('#ptP').value);err(m);if(m){$('#ptP').focus();return}done=true;var v=dt.value.split('-'),d=v.length===3?new Date(+v[0],v[1]-1,+v[2]):null,o=$('#pfD');o.hidden=false;
-    o.innerHTML='<h3>'+n+' chairs, pencilled in.</h3><p>Tobin calls you back within a day to check the room'+(d?' for '+DAYS[d.getDay()]+', '+d.toLocaleDateString('en-CA',{month:'long',day:'numeric'}):' and find a date')+', talk through the food, and ask who can’t eat what. Nothing is booked until you say so.</p><p class="demo">This is a demo site by Ottawa Web SEO, so nothing was sent. <a href="/preview-bkau8dt7/#start">Want one like it for your business? →</a></p>';o.focus({preventScroll:true});var b=o.getBoundingClientRect();if(b.bottom>innerHeight-80)go(o,innerHeight-b.height-110)});
+    o.innerHTML='<h3>'+n+' chairs, pencilled in.</h3><p>Tobin calls you back within a day, and can email you the quote. You’ll go over the room'+(d?' for '+DAYS[d.getDay()]+', '+d.toLocaleDateString('en-CA',{month:'long',day:'numeric'}):' and find a date')+', talk through the food, and ask who can’t eat what. Nothing is booked until you say so.</p><p class="demo">This is a demo site by Ottawa Web SEO, so nothing was sent. <a href="/preview-bkau8dt7/#start">Want one like it for your business? →</a></p>';o.focus({preventScroll:true});var b=o.getBoundingClientRect();if(b.bottom>innerHeight-80)go(o,innerHeight-b.height-110)});
   draw();return{size:function(){if(on)size()},sync:function(){n=+r.value;draw()}}})();
 
 /* ---------- a map on a napkin ---------- */

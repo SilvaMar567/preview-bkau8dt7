@@ -284,14 +284,14 @@ select.inp option{color:#121417}
 .mq-t{display:flex;flex:none;gap:0;will-change:transform}
 .mq-t span{font:500 clamp(40px,6vw,92px)/1 var(--f-d);letter-spacing:-.04em;padding-right:.6em}
 .mq-t span i{font-style:normal;opacity:.45}
-.nhband{display:grid;grid-template-columns:200px repeat(3,minmax(0,1fr)) auto;gap:clamp(16px,3vw,40px);padding:28px var(--gut) 34px;align-items:start}
-.nhband .mono{color:#160B06;opacity:.7}
+.nhband{display:grid;grid-template-columns:200px repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);padding:28px var(--gut) 34px;align-items:start}
+.nhband .mono{color:#160B06;opacity:.7;grid-row:1/span 2}
 .nhband p{margin:0;font-size:15px;line-height:1.5}
 .nhband p b{display:block;font:500 18px/1.2 var(--f-d);letter-spacing:-.01em;margin-bottom:6px}
-.nhband .btn{--b:#160B06;color:#F2F2EE;align-self:center}
+.nhband .btn{--b:#160B06;color:#F2F2EE;align-self:center;justify-self:start;white-space:nowrap}
 .nhband .btn::before{background:#F2F2EE}
 .nhband .btn:hover{color:#160B06}
-@media (max-width:1180px){.nhband{grid-template-columns:repeat(3,minmax(0,1fr)) auto}.nhband>.mono{grid-column:1/-1}}
+@media (max-width:1180px){.nhband{grid-template-columns:repeat(3,minmax(0,1fr))}.nhband>.mono{grid-column:1/-1;grid-row:auto}}
 @media (max-width:900px){.nhband{grid-template-columns:1fr 1fr}.nhband>.mono{grid-column:1/-1}.nhband .btn{grid-column:1/-1;justify-self:start}}
 @media (max-width:520px){.nhband{grid-template-columns:1fr}}
 
@@ -460,6 +460,8 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
 .qc.urg .qnote{display:none}
 .qerr{min-height:1.3em;margin:8px 0 0;font:400 13px/1.35 var(--f-t);color:#9C3E1C}
 .qf{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+.qnf{grid-column:1/-1}
+@media (min-width:1101px){.qf{grid-template-columns:repeat(3,minmax(0,1fr))}.qnf{grid-column:span 2}.qfl label{letter-spacing:.06em}}
 .qfl label{display:flex;justify-content:space-between;font:500 10.5px/1 var(--f-m);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .qfl label em{font-style:normal;letter-spacing:.06em;text-transform:none;opacity:.8}
 .qin{display:block;width:100%;background:transparent;border:0;border-bottom:1px solid var(--hair2);border-radius:0;padding:9px 0 8px;font:400 16px/1.2 var(--f-t);color:var(--ink);transition:border-color .3s}
@@ -717,9 +719,10 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
     <span>Northlight<small>Heating &amp; Air · Ottawa</small></span>
   </a>
   <nav class="nav" aria-label="Main">
-    <a class="l" href="#dial">The dial</a>
+    <a class="l" href="#urgent">No heat?</a>
     <a class="l" href="#comfort">Comfort map</a>
-    <a class="l" href="#sizer">Sizer</a>
+    <a class="l" href="#sizer">Prices</a>
+    <a class="l" href="#plans">Tune-ups</a>
     <a class="l" href="#area">Service area</a>
     <a class="tel" href="tel:+16135550142" aria-label="Call (613) 555-0142"><i></i><span class="tn">(613) 555-0142</span><span class="tc">Call</span></a>
     <a class="btn" href="#quote" data-quote>Free quote <span class="ar">→</span></a>
@@ -730,10 +733,10 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
   <p class="phm__k">Northlight · Outside to inside</p>
   <button type="button" class="phm-btn phm__x" id="pmX">Close</button>
   <nav aria-label="Menu">
-    <a href="#dial" style="--i:0"><b>The dial</b><i class="t" style="--t:#5AA9DE" aria-hidden="true">−30°</i></a>
+    <a href="#urgent" style="--i:0"><b>No heat?</b><i class="t" style="--t:#5AA9DE" aria-hidden="true">−30°</i></a>
     <a href="#comfort" style="--i:1"><b>Comfort map</b><i class="t" style="--t:#8FC0E2" aria-hidden="true">−18°</i></a>
-    <a href="#sizer" style="--i:2"><b>Sizer</b><i class="t" style="--t:#C4D8E4" aria-hidden="true">−5°</i></a>
-    <a href="#installs" style="--i:3"><b>Installs</b><i class="t" style="--t:#EFC9B8" aria-hidden="true">+8°</i></a>
+    <a href="#sizer" style="--i:2"><b>Prices</b><i class="t" style="--t:#C4D8E4" aria-hidden="true">−5°</i></a>
+    <a href="#plans" style="--i:3"><b>Tune-ups</b><i class="t" style="--t:#EFC9B8" aria-hidden="true">+8°</i></a>
     <a href="#faq" style="--i:4"><b>Questions</b><i class="t" style="--t:#EC9A7B" aria-hidden="true">+21°</i></a>
     <a href="#area" style="--i:5"><b>Service area</b><i class="t" style="--t:#F0683B" aria-hidden="true">+33°</i></a>
   </nav>
@@ -762,12 +765,12 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
             <input type="radio" name="job" id="qj1" value="No heat / no cooling now"><label for="qj1"><i class="u" aria-hidden="true"></i>No heat / no cooling now</label>
             <input type="radio" name="job" id="qj2" value="New furnace"><label for="qj2">New furnace</label>
             <input type="radio" name="job" id="qj3" value="Heat pump"><label for="qj3">Heat pump</label>
-            <input type="radio" name="job" id="qj4" value="Air conditioning"><label for="qj4">Air conditioning</label>
-            <input type="radio" name="job" id="qj5" value="Tune-up"><label for="qj5">Tune-up</label>
-            <input type="radio" name="job" id="qj6" value="Not sure yet"><label for="qj6">Not sure yet</label>
+            <input type="radio" name="job" id="qj4" value="Air conditioning"><label for="qj4">AC, or furnace + AC</label>
+            <input type="radio" name="job" id="qj5" value="Tune-up"><label for="qj5">Tune-up or repair</label>
+            <input type="radio" name="job" id="qj6" value="Not sure yet"><label for="qj6">Cold room or not sure</label>
           </div>
           <p class="qnote">One call back, from a person who knows furnaces. No spam, no robo-dialer.</p>
-          <p class="qurg">No heat? Calling is fastest: <a href="tel:+16135550142">(613) 555-0142</a>, 24/7.</p>
+          <p class="qurg">No heat? Calling is fastest: <a href="tel:+16135550142">(613) 555-0142</a>, 24/7. The visit is $129 by day, $189 nights, weekends and holidays, and it comes off the repair.</p>
           <p class="qerr" id="qe1" aria-live="polite"></p>
         </div>
         <div class="qs" data-s="2" role="group" aria-labelledby="q2t">
@@ -775,8 +778,10 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
           <div class="qg"><span class="qlab" id="qlh">Home</span>
             <div class="qch" role="radiogroup" aria-labelledby="qlh">
               <input type="radio" name="home" id="qh1" value="Townhouse"><label for="qh1">Townhouse</label>
+              <input type="radio" name="home" id="qh4" value="Condo or apartment"><label for="qh4">Condo</label>
               <input type="radio" name="home" id="qh2" value="Detached"><label for="qh2">Detached</label>
               <input type="radio" name="home" id="qh3" value="Large / older"><label for="qh3">Large / older</label>
+              <input type="radio" name="home" id="qh5" value="Rental building"><label for="qh5">Rental</label>
             </div></div>
           <div class="qg"><span class="qlab" id="qlf">Heating with now</span>
             <div class="qch" role="radiogroup" aria-labelledby="qlf">
@@ -789,11 +794,13 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
         </div>
         <div class="qs" data-s="3" role="group" aria-labelledby="q3t">
           <span class="qq" id="q3t" tabindex="-1">Where do we send it?</span>
+          <p class="qnote" id="qcP" style="display:block;margin:0 0 10px"></p>
           <div class="qf">
             <div class="qfl"><label for="qName">First name</label><input class="qin" id="qName" name="fname" autocomplete="given-name" maxlength="80" placeholder="Sam" aria-describedby="qeN"><span class="qfe" id="qeN" aria-live="polite"></span></div>
             <div class="qfl"><label for="qPhone">Phone</label><input class="qin" id="qPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="613 555 0199" aria-describedby="qeP"><span class="qfe" id="qeP" aria-live="polite"></span></div>
             <div class="qfl"><label for="qArea">Postal code or area</label><input class="qin" id="qArea" name="area" autocomplete="postal-code" autocapitalize="characters" placeholder="K2K or Kanata" aria-describedby="qeA"><span class="qfe" id="qeA" aria-live="polite"></span></div>
             <div class="qfl"><label for="qMail">Email <em>optional</em></label><input class="qin" id="qMail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@email.ca" aria-describedby="qeM"><span class="qfe" id="qeM" aria-live="polite"></span></div>
+            <div class="qfl qnf"><label for="qNote">Anything else? <em>optional</em></label><input class="qin" id="qNote" name="note" maxlength="300" placeholder="Cold bedroom, landlord pays"></div>
           </div>
         </div>
         <div class="qs qdone" data-s="4" aria-live="polite">
@@ -829,7 +836,7 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
 <div class="wrap hstats">
   <div class="h-read" data-rv>
     <div><b>−25°C</b><span>Ottawa design temperature we size for</span></div>
-    <div><b>1 hr</b><span>Callback on business days</span></div>
+    <div><b>1 day</b><span>Call back, or sooner</span></div>
     <div><b>24/7</b><span>No-heat line, all winter</span></div>
     <div><b>$0</b><span>Home visit and written quote</span></div>
   </div>
@@ -912,8 +919,8 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
       <div class="srow">
         <button class="sbtn" aria-expanded="false" aria-controls="s3"><span class="n">C</span><span class="t">High-efficiency furnace</span><span class="b">Gas heat, 96–98% of it into the house.</span><span class="e">Lowest upfront cost</span><span class="x" aria-hidden="true"></span></button>
         <div class="sbody" id="s3"><div><div class="sin"><span></span>
-          <div><h4>Good at</h4><ul><li>Strong, fast heat at any outdoor temperature</li><li>Simple, familiar, cheaper to install</li></ul></div>
-          <div class="con"><h4>Watch for</h4><ul><li>No cooling on its own; AC is a separate unit</li><li>Gas prices and carbon charges move</li></ul></div>
+          <div><h4>Good at</h4><ul><li>Strong, fast heat at any outdoor temperature</li><li>Simple, familiar, cheaper to install</li><li>Price includes removal of the old furnace, permit, venting and a 10-year parts and labour warranty</li></ul></div>
+          <div class="con"><h4>Watch for</h4><ul><li>No cooling on its own; AC is a separate unit</li><li>Gas prices move</li><li>New ducts, a chimney liner or a bigger house add to the price</li></ul></div>
           <div class="spec"><h4>At a glance</h4><dl><div><dt>Efficiency</dt><dd>96–98% AFUE</dd></div><div><dt>Lifespan</dt><dd>18–22 years</dd></div><div><dt>Installed</dt><dd>$5.5k–$9.5k</dd></div></dl><span class="ex">Example ranges</span></div>
         </div></div></div>
       </div>
@@ -934,7 +941,7 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
     <div class="sh">
       <span class="mono">04 — Comfort map</span>
       <div><h2 id="cm-h">The thermostat says 21°C. Ask the <em>bedroom</em>.</h2>
-      <p class="lede">Same house, two systems. Flip between an oversized old furnace and a heat pump sized room by room, then drag the weather. Hover, tap or tab through the rooms to see why each one runs hot or cold.</p></div>
+      <p class="lede">Same house, two systems. Flip between an oversized old furnace and a heat pump sized room by room, then drag the weather. Hover, tap or tab through the rooms to see why each one runs hot or cold. Just one cold room? A duct fix often solves it for $250 to $900, with no new system.</p></div>
     </div>
     <div class="cmg">
       <div class="house" data-rv>
@@ -993,7 +1000,8 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
         </fieldset>
         <fieldset class="fld"><legend><span>Want air conditioning?</span></legend>
           <div class="seg">
-            <input type="radio" name="ac" id="c1" value="yes" checked><label for="c1">Yes</label>
+            <input type="radio" name="ac" id="c1" value="yes" checked><label for="c1">Yes, add it</label>
+            <input type="radio" name="ac" id="c3" value="have"><label for="c3">I have AC already</label>
             <input type="radio" name="ac" id="c2" value="no"><label for="c2">No, heat only</label>
           </div>
         </fieldset>
@@ -1007,7 +1015,7 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
           <div><span class="mono">Capacity</span><b id="oCap">—</b></div>
         </div>
         <div class="range" id="oRange">—</div>
-        <div class="reb">Rebates may apply</div>
+        <div class="reb">Rebates change often. We check today's programs at the free visit</div>
         <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><button type="button" class="btn" id="goStep">Book a visit to confirm <span class="ar">→</span></button><p class="rl" aria-label="Rated 4.9 out of 5 from 212 Google reviews (example figures)"><b aria-hidden="true">4.9</b><span class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span aria-hidden="true">212 Google reviews</span><span class="ex" aria-hidden="true">Example</span></p></div>
         <div class="step2" id="step2">
           <span class="mono">Last step · we call you</span>
@@ -1018,7 +1026,7 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
           <p class="serr" id="szErr" aria-live="polite"></p>
           <button type="submit" class="btn">Send <span class="ar">→</span></button>
         </div>
-        <div class="sent" id="sent" role="status"><b>Sent: we'll call within 1 business hour.</b><span class="mono">Concept site: nothing was actually sent.</span></div>
+        <div class="sent" id="sent" role="status"><b>Sent: we'll call within one business day.</b><span class="mono">Concept site: nothing was actually sent.</span></div>
       </div>
     </form>
   </div>
@@ -1028,6 +1036,8 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
   <div class="mq" aria-hidden="true"><div class="mq-t" id="mq"></div></div>
   <div class="nhband">
     <span class="mono" id="urg-h">06 — No heat, 24/7</span>
+    <p><b>What it costs</b>$129 by day, $189 nights, weekends and holidays. It comes off the repair, and you get the price first.</p>
+    <p><b>Renting?</b>Tell your landlord in writing. We come once they approve, and we bill them. Can't reach them? Call 311.</p>
     <p><b>Furnace won't light</b>Check the switch on the furnace and the filter first. Still nothing? Call, any hour.</p>
     <p><b>Heat pump iced over</b>A little frost is normal; a solid block of ice isn't. Switch to emergency heat and call.</p>
     <p><b>CO alarm going off</b>Get everyone out and call 911 first. Then call us; we'll find the source.</p>
@@ -1077,7 +1087,7 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
     <div class="sh">
       <span class="mono">08 — Maintenance plans</span>
       <div><h2 id="pl-h">The cheapest repair is the one in September.</h2>
-      <p class="lede">Most no-heat calls we see in January started as a dirty flame sensor or a clogged filter in the fall.</p></div>
+      <p class="lede">Most no-heat calls we see in January started as a dirty flame sensor or a clogged filter in the fall. Just want one visit? A single furnace check is $149 plus HST, with no plan.</p></div>
     </div>
     <div class="plans">
       <div><span class="mono">Plan</span><div class="ph" data-cap="PHOTO · tuneup.jpg" style="aspect-ratio:16/10;margin:16px 24px 20px 0"><div class="grid"></div><img src="assets/tuneup.jpg" srcset="assets/m/tuneup-640.jpg 640w, assets/m/tuneup-960.jpg 960w, assets/m/tuneup-1400.jpg 1400w, assets/tuneup.jpg 1800w" sizes="(max-width:600px) 73vw, (max-width:1000px) 25vw, 30vw" alt="Gloved hands cleaning a furnace flame sensor during a fall tune-up" loading="lazy" onerror="this.remove()"></div></div>
@@ -1089,10 +1099,10 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
       <li><span>Spring cooling check</span><span><i class="dash" aria-label="Not included"></i></span><span><i class="ck" aria-label="Included"></i></span></li>
       <li><span>Filter reminders + one filter a year</span><span><i class="ck" aria-label="Included"></i></span><span><i class="ck" aria-label="Included"></i></span></li>
       <li><span>Front of the line on no-heat calls</span><span><i class="dash" aria-label="Not included"></i></span><span><i class="ck" aria-label="Included"></i></span></li>
-      <li><span>No after-hours fee</span><span><i class="dash" aria-label="Not included"></i></span><span><i class="ck" aria-label="Included"></i></span></li>
+      <li><span>No after-hours fee (saves $60 a visit)</span><span><i class="dash" aria-label="Not included"></i></span><span><i class="ck" aria-label="Included"></i></span></li>
       <li><span>Off repairs</span><span>10%</span><span>15%</span></li>
     </ul>
-    <div class="plans-cta"><span class="mono">Cancel any time. No contract.</span><span style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><p class="rl" aria-label="Rated 4.9 out of 5 from 212 Google reviews (example figures)"><b aria-hidden="true">4.9</b><span class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span aria-hidden="true">212 Google reviews</span><span class="ex" aria-hidden="true">Example</span></p><a class="btn" href="#quote" data-quote>Add a plan to my visit <span class="ar">→</span></a></span></div>
+    <div class="plans-cta"><span class="mono">Price per heating system. Cancel any time.</span><span style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><p class="rl" aria-label="Rated 4.9 out of 5 from 212 Google reviews (example figures)"><b aria-hidden="true">4.9</b><span class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span aria-hidden="true">212 Google reviews</span><span class="ex" aria-hidden="true">Example</span></p><a class="btn" href="#quote" data-quote data-job="qj5">Book a tune-up <span class="ar">→</span></a></span></div>
   </div>
 </section>
 
@@ -1121,6 +1131,15 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
       <details><summary>Are there rebates?<i></i></summary><div class="a"><p>Often, but programs open and close. You may qualify for federal or utility rebates, especially when leaving oil or baseboard heat. We check what's available at your visit and help with the paperwork. Nothing is promised until the program approves it.</p></div></details>
       <details><summary>How long does an install take?<i></i></summary><div class="a"><p>A furnace swap is usually one day. A heat pump or dual-fuel system is one to two. In a cold snap we bring portable heaters so the house never drops too far.</p></div></details>
       <details><summary>How often should it be serviced?<i></i></summary><div class="a"><p>Once a year for a furnace, before the heating season. Heat pumps do best with a fall and spring visit, since they work all year.</p></div></details>
+      <details><summary>What does a no-heat visit cost?<i></i></summary><div class="a"><p>$129 on weekdays, or $189 on evenings, weekends and holidays, plus HST. It comes off the price if you go ahead with the repair. Most repairs, such as an igniter or a flame sensor, cost $180 to $450. You get the price before we start.</p></div></details>
+      <details><summary>One room is always cold. Do I need a new system?<i></i></summary><div class="a"><p>Usually not. We start with a $189 airflow check of the ducts, the filter and that room. Balancing the ducts or adding a return often fixes it for $250 to $900. We only talk about a new system if the numbers show you need one.</p></div></details>
+      <details><summary>How much is a yearly check, without a plan?<i></i></summary><div class="a"><p>$149 plus HST. We clean the burner and the flame sensor, test for carbon monoxide, check the filter and give you a written report. It takes about an hour.</p></div></details>
+      <details><summary>Can I pay monthly?<i></i></summary><div class="a"><p>Yes, through a lender, if you're approved. As an example, $9,000 over 5 years at 9% is about $187 a month. There's no penalty for paying early. Otherwise it's 10% to book and the rest when it's running.</p></div></details>
+      <details><summary>What could I save by leaving baseboard heat?<i></i></summary><div class="a"><p>A heat pump often uses about half the electricity of baseboards over a winter. Your house decides the real number, so we work it out from last year's hydro bills at the free visit and show you the math.</p></div></details>
+      <details><summary>My insurer wants my oil tank gone. Can you do all of it?<i></i></summary><div class="a"><p>Yes. We drain and remove the tank, put in the new system and give you a letter for your insurer. The usual job costs $15,500 to $24,500, tank removal included. Tell us the deadline and we'll plan around it.</p></div></details>
+      <details><summary>I rent and have no heat. What can I do?<i></i></summary><div class="a"><p>Tell your landlord first, in writing. We can come once they approve the visit, and we bill them directly. If you can't reach them, call 311, because Ottawa has rules on heat in rentals.</p></div></details>
+      <details><summary>Do you look after rental buildings?<i></i></summary><div class="a"><p>Yes. You get one contact, a fall check of every unit, and one invoice a month split by address. We call you before any repair over the limit you set.</p></div></details>
+      <details><summary>Can you hook up a furnace I bought myself?<i></i></summary><div class="a"><p>No. We only install equipment we supply, so we can size it properly and stand behind the warranty.</p></div></details>
     </div>
   </div>
 </section>
@@ -1204,8 +1223,8 @@ footer{background:#0B0C0E;color:#9AA0A7;padding:var(--s4) 0 calc(var(--s4) + env
     <div class="plates">
       <div class="plates-h"><span class="mono">Rating plate · credentials</span><span class="ex">Example</span></div>
       <div class="pl-row">
-        <div class="plate"><span class="mono">Gas · Ontario</span><b>TSSA-registered gas technicians</b><small>Reg. #0000000</small></div>
-        <div class="plate"><span class="mono">Refrigerant</span><b>ODP-certified on every crew</b><small>Card #0000000</small></div>
+        <div class="plate"><span class="mono">Gas · Ontario</span><b>TSSA-registered gas technicians</b><small>Number on every quote</small></div>
+        <div class="plate"><span class="mono">Refrigerant</span><b>ODP-certified on every crew</b><small>Card shown on request</small></div>
         <div class="plate"><span class="mono">Safety</span><b>WSIB cleared</b><small>Clearance on request</small></div>
         <div class="plate"><span class="mono">Insurance</span><b>$5M liability coverage</b><small>Certificate on request</small></div>
         <div class="plate"><span class="mono">Warranty</span><b>10-year parts and labour</b><small>On every full install</small></div>
@@ -1482,10 +1501,10 @@ function calc(){
   var furn=Math.max(40,Math.ceil(load/n/0.96/20000)*20), kw=Math.max(5,Math.ceil((load/n-tons*7200)/3412/5)*5);
   var m=(0.82+0.18*(s/1900))*({old:1.1,mid:1,new:0.95}[age]);
   var rec,why,lo,hi,cap=x+tons+' ton + '+x+furn+'k furnace';
-  if(fuel==='gas'&&ac){rec='Dual-fuel: cold-climate heat pump + 96% furnace';why='Your gas line stays as the deep-cold backup. The heat pump does most of the winter and all of the cooling.';lo=14500;hi=21500;}
-  else if(fuel==='gas'){rec='High-efficiency gas furnace';why='Heat only, lowest upfront cost. Add a heat pump later for about $6,000–$9,000 if you want cooling.';lo=6200;hi=9600;cap=x+furn+'k BTU furnace';}
-  else if(fuel==='oil'){rec='Cold-climate heat pump, electric backup';why='Off oil for good. We plan the tank removal and check which conversion rebates you may qualify for.';lo=15500;hi=24500;cap=x+tons+' ton + '+x+kw+' kW backup';}
-  else {var z=Math.max(2,Math.ceil(s/650));rec='Ductless heat pump, '+z+' zones';why='No ductwork, no torn-up walls. '+z+' indoor heads, baseboards stay as backup.'+(ac?' Cools in summer too.':'');lo=4200+z*2100;hi=6200+z*2900;m=({old:1.08,mid:1,new:0.95}[age]);cap=z+' heads · '+Math.max(1.5,Math.round(s/600*2)/2)+' ton';}
+  if(fuel==='gas'&&ac){rec='Dual-fuel: cold-climate heat pump + 96% furnace';why='Your gas line stays as the deep-cold backup. The heat pump does most of the winter and all of the cooling. A furnace with regular AC costs less, about $9,500 to $16,000.';lo=14500;hi=21500;}
+  else if(fuel==='gas'){rec='High-efficiency gas furnace';why=f.ac.value==='have'?'It works with the AC you have now, if the AC is in good shape. We check it at the visit.':'Heat only, lowest upfront cost. Add a heat pump later for about $6,000–$9,000 if you want cooling.';lo=6200;hi=9600;cap=x+furn+'k BTU furnace';}
+  else if(fuel==='oil'){rec='Cold-climate heat pump, electric backup';why='Off oil for good. The price includes tank removal and a letter for your insurer. We check which rebates you may qualify for.';lo=15500;hi=24500;cap=x+tons+' ton + '+x+kw+' kW backup';}
+  else {var z=Math.max(2,Math.ceil(s/650));rec='Ductless heat pump, '+z+' zones';why='No ductwork, no torn-up walls. '+z+' indoor heads, baseboards stay as backup. Example: if heating costs $3,000 a year now, it could be about $1,500. Your bills give the real number.'+(ac?' Cools in summer too.':'');lo=4200+z*2100;hi=6200+z*2900;m=({old:1.08,mid:1,new:0.95}[age]);cap=z+' heads · '+Math.max(1.5,Math.round(s/600*2)/2)+' ton';}
   if(n>1&&fuel!=='elec'){why+=' A house this size usually needs two units.';lo*=1.35;hi*=1.35}
   var L=lo*m, Hh=hi*m;
   $('#oRec').textContent=rec; $('#oWhy').textContent=why; $('#oCap').textContent=cap;
@@ -1588,6 +1607,7 @@ $$('input[name="home"],input[name="fuel2"]',qc).forEach(function(r){r.addEventLi
 qBack.addEventListener('click',function(){if(qStep>1&&qStep<4)qGo(qStep-1)});
 function fmtPhone(d){return '('+d.slice(0,3)+') '+d.slice(3,6)+'-'+d.slice(6)}
 function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var QP={'No heat / no cooling now':'The visit is $129 by day, $189 on evenings, weekends and holidays. It comes off the repair.','New furnace':'A new furnace usually costs $5,500 to $9,500 installed.','Heat pump':'A heat pump usually costs $9,000 to $18,000 installed.','Air conditioning':'Central AC usually costs $4,500 to $7,500, or $9,500 to $16,000 with a new furnace. Monthly payments are available.','Tune-up':'A tune-up is $149. A repair visit is $129 and comes off the repair.','Not sure yet':'A free visit and quote for a new system. For one cold room, the airflow check is $189.'};
 function qFinish(){
   var raw=$('#qName').value.trim().split(/\s+/)[0]||'there', name=raw.charAt(0).toUpperCase()+raw.slice(1);
   var urg=isUrg(), now=new Date(), h=now.getHours(), m=now.getMinutes();
@@ -1601,12 +1621,12 @@ function qFinish(){
     'If you can\u2019t get through, we\u2019ll call you at '+ph+' within 15 minutes.',
     'Meanwhile, check the furnace switch and the filter. If a CO alarm is going off, get everyone out and call 911 first.'
   ]:[
-    'We\u2019ll call you at '+ph+when+' to book a free home visit. It\u2019ll show up as (613) 555-0142.',
+    'We\u2019ll call you at '+ph+' within one business day to book your visit. It\u2019ll show up as (613) 555-0142.',
     'If you can, snap a photo of the label inside your furnace door. It tells us the age and size of what you have.',
     'The visit takes about an hour. You get a written quote the same day.'
   ];
   $('#qdNext').innerHTML=lines.map(function(l){return '<li>'+esc(l)+'</li>'}).join('');
-  var rc=[['Job',qVal('job')],['Home',qVal('home')],['Heating now',qVal('fuel2')],['Area',$('#qArea').value.trim()]];
+  var rc=[['Job',qVal('job')],['Home',qVal('home')],['Heating now',qVal('fuel2')],['Area',$('#qArea').value.trim()]]; if($('#qNote').value.trim())rc.push(['Notes',$('#qNote').value.trim()]);
   $('#qdRc').innerHTML=rc.map(function(r){return '<div><dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd></div>'}).join('');
   qDone=true; qc.classList.add('done'); qShow(4); upBar();
   $('#qdH').focus({preventScroll:true}); reveal(qc);
@@ -1619,7 +1639,7 @@ qc.addEventListener('submit',function(e){
 /* a quick double-click on Continue must never send a form the visitor has not seen yet */ 
   if(qStep===3&&performance.now()-q3At<600)return;
   if(qStep===1){if(v1())qGo(2)}
-  else if(qStep===2){if(v2()){q3At=performance.now();qGo(3)}}
+  else if(qStep===2){if(v2()){$('#qcP').textContent=QP[qVal('job')]+(isUrg()?' We call back within 15 minutes.':' Before HST. We call back within one business day.');q3At=performance.now();qGo(3)}}
   else if(qStep===3){if(v3())qFinish()}
 });
 qShow(1);
@@ -1920,7 +1940,7 @@ function toQuote(){
   if(lenis)lenis.scrollTo(qc,{offset:off,duration:1.2,onComplete:after});
   else {window.scrollTo({top:scrollY+r.top+off,behavior:RM?'auto':'smooth'});setTimeout(after,RM?0:700)}
 }
-$$('[data-quote]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();toQuote()})});
+$$('[data-quote]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();if(a.dataset.job&&!qDone){$('#'+a.dataset.job).checked=true;syncJob()}toQuote()})});
 
 /* sticky call + quote bar: hidden while the card is on screen or after sending */
 var mbar=$('#mbar'), cardIn=true;

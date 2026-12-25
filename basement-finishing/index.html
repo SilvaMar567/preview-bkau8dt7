@@ -334,7 +334,9 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;heigh
 input[type=range]::-moz-range-thumb{width:20px;height:20px;background:var(--bg);border:1px solid var(--amb);border-radius:0;transform:rotate(45deg)}
 input[type=range]:active::-webkit-slider-thumb{transform:rotate(45deg) scale(1.2)}
 .ticks{display:flex;justify-content:space-between;position:relative}
-.ticks span:nth-child(2){position:absolute;left:41.2%;transform:translateX(-50%)}
+.pl__out>.lbl+.lbl{margin-top:8px}
+@media (max-width:420px){.pj .cap{flex-wrap:wrap}.pj .cap .lbl{white-space:normal;min-width:0}}
+.ticks span:nth-child(2){position:absolute;left:47.4%;transform:translateX(-50%)}
 .addons{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
 .chk{position:relative;display:block;cursor:pointer}
 .chk input{position:absolute;opacity:0;pointer-events:none}
@@ -698,7 +700,7 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
     <nav aria-label="Main"><ul>
       <li><a href="#cut">The build</a></li>
       <li><a href="#rooms">Rooms</a></li>
-      <li><a href="#planner">Planner</a></li>
+      <li><a href="#planner">Prices</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul></nav>
@@ -710,7 +712,7 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
 <nav class="menu" id="menu" aria-label="Mobile">
   <a href="#cut"><span>01</span>The build</a>
   <a href="#rooms"><span>02</span>Rooms</a>
-  <a href="#planner"><span>03</span>Planner</a>
+  <a href="#planner"><span>03</span>Prices</a>
   <a href="#projects"><span>04</span>Projects</a>
   <a href="#faq"><span>05</span>FAQ</a>
   <a href="#quote"><span>06</span>Free quote</a>
@@ -755,11 +757,13 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
             <fieldset class="qc__step is-on" data-step="1">
               <legend><span class="qc__q" id="qcH">What's the job?</span><span class="sr">Step 1 of 3</span></legend>
               <div class="chips">
-                <label class="chip"><input type="radio" name="job" value="Full basement"><span>Full basement</span></label>
-                <label class="chip"><input type="radio" name="job" value="Rec room"><span>Rec room</span></label>
+                <label class="chip"><input type="radio" name="job" value="Full basement"><span>Full or several rooms</span></label>
+                <label class="chip"><input type="radio" name="job" value="Rec room"><span>Rec room or office</span></label>
                 <label class="chip"><input type="radio" name="job" value="Bathroom added"><span>Bathroom added</span></label>
                 <label class="chip"><input type="radio" name="job" value="Bedroom + egress"><span>Bedroom + egress</span></label>
                 <label class="chip"><input type="radio" name="job" value="Waterproofing first"><span>Waterproofing first</span></label>
+                <label class="chip"><input type="radio" name="job" value="Rental unit"><span>Rental unit</span></label>
+                <label class="chip"><input type="radio" name="job" value="Something else"><span>Half-finished or other</span></label>
               </div>
             </fieldset>
             <fieldset class="qc__step" data-step="2" inert>
@@ -779,11 +783,13 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
             </fieldset>
             <fieldset class="qc__step" data-step="3" inert>
               <legend><span class="qc__q">Where do we send it?</span><span class="sr">Step 3 of 3</span></legend>
+              <p id="qP" style="margin:0 0 12px;font-size:14px;line-height:1.45"></p>
               <div class="fields">
                 <div class="field"><label class="lbl" for="qName">First name</label><input id="qName" name="name" autocomplete="given-name" autocapitalize="words" aria-describedby="qNameE"><small class="fe" id="qNameE"></small></div>
                 <div class="field"><label class="lbl" for="qPhone">Phone</label><input id="qPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="613 555 0142" aria-describedby="qPhoneE"><small class="fe" id="qPhoneE"></small></div>
                 <div class="field"><label class="lbl" for="qArea">Postal code or area</label><input id="qArea" name="area" autocomplete="postal-code" autocapitalize="characters" placeholder="K2P or Kanata" aria-describedby="qAreaE"><small class="fe" id="qAreaE"></small></div>
                 <div class="field"><label class="lbl" for="qEmail">Email <i>optional</i></label><input id="qEmail" name="email" type="email" inputmode="email" autocomplete="email" aria-describedby="qEmailE"><small class="fe" id="qEmailE"></small></div>
+                <div class="field" style="grid-column:1/-1"><label class="lbl" for="qNote">Anything else? <i>optional</i></label><input id="qNote" name="note" maxlength="300" placeholder="Low ceiling, walk-in shower"></div>
               </div>
             </fieldset>
           </div>
@@ -798,7 +804,7 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
           <p class="lbl"><b>●</b> Q-01 · Received</p>
           <h3>Got it, <span id="qdName">there</span>.</h3>
           <ol>
-            <li><span>Greg calls you today from (613) 555-0142 to book a free site visit.</span></li>
+            <li><span>Greg calls you within one business day from (613) 555-0142 to book a free site visit.</span></li>
             <li><span id="qdTip">If you've seen water, snap a photo of where it showed up. It helps more than you'd think.</span></li>
             <li><span>At the visit: moisture readings, a tape measure, and a fixed price within a week.</span></li>
           </ol>
@@ -819,7 +825,7 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
     <div><p class="lbl">Insurance</p><strong>$5M liability</strong><small>Your house, covered</small></div>
     <div><p class="lbl">Permits</p><strong>City of Ottawa, pulled by us</strong><small>Every inspection booked</small></div>
     <div><p class="lbl">Warranty</p><strong>10-year workmanship</strong><small>In writing, transferable</small></div>
-    <div><p class="lbl">Water</p><strong>Two-spring dry promise</strong><small>If it leaks, we open it up</small></div>
+    <div><p class="lbl">Water</p><strong>Two-spring dry promise</strong><small>If it leaks, we fix it free</small></div>
   </div>
 </section>
 
@@ -1007,14 +1013,14 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
         <div class="room__plan"><svg viewBox="0 0 200 140" aria-hidden="true"><rect class="w" x="2" y="2" width="196" height="136"/><rect x="40" y="30" width="70" height="90"/><path d="M40 50 h70"/><rect class="a" x="70" y="0" width="60" height="6"/><path d="M150 138 A34 34 0 0 1 184 104 V138" /><path d="M140 20 h40 v40 h-40z"/></svg></div>
         <h3>Guest bedroom</h3>
         <p>A code-sized egress window, a closet, and a door that closes. Your in-laws will stay longer.</p>
-        <dl><div><dt>Adds</dt><dd>$9k–$15k</dd></div><div><dt>Includes</dt><dd>Egress window</dd></div></dl>
+        <dl><div><dt>One whole room</dt><dd>$21k–$31k</dd></div><div><dt>Window alone</dt><dd>$9k–$15k</dd></div></dl>
       </article>
       <article class="room">
         <div class="room__no"><span class="lbl"><b>R-05</b></span><span class="lbl">40–70 sq ft</span></div>
         <div class="room__plan"><svg viewBox="0 0 200 140" aria-hidden="true"><rect class="w" x="2" y="2" width="196" height="136"/><rect class="a" x="120" y="10" width="70" height="70"/><path d="M120 10 L190 80"/><rect x="20" y="20" width="30" height="40" rx="10"/><rect x="70" y="14" width="34" height="22"/><path d="M10 138 A40 40 0 0 1 50 98 V138"/></svg></div>
         <h3>Bathroom</h3>
-        <p>Three pieces and a glass shower. Below-slab rough-in or an up-flush, depending on where your stack sits.</p>
-        <dl><div><dt>Adds</dt><dd>$16k–$26k</dd></div><div><dt>Permit</dt><dd>Plumbing</dd></div></dl>
+        <p>Three pieces and a glass shower. A step-free shower with a seat and grab bars is $19k–$29k.</p>
+        <dl><div><dt>On its own or added</dt><dd>$16k–$26k</dd></div><div><dt>Permit</dt><dd>Plumbing</dd></div></dl>
       </article>
       <article class="room">
         <div class="room__no"><span class="lbl"><b>R-06</b></span><span class="lbl">120–220 sq ft</span></div>
@@ -1028,7 +1034,7 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
         <div class="room__plan"><svg viewBox="0 0 200 140" aria-hidden="true"><rect class="w" x="2" y="2" width="196" height="136"/><path d="M20 20 H120 V46 H20Z"/><circle cx="70" cy="66" r="12"/><rect class="a" x="140" y="0" width="44" height="6"/><path d="M2 100 A36 36 0 0 1 38 136"/></svg></div>
         <h3>Office</h3>
         <p>A quiet desk behind a real door, a data line from the panel, and a window well that lets daylight in.</p>
-        <dl><div><dt>Adds</dt><dd>$4k–$8k</dd></div><div><dt>Wiring</dt><dd>Cat 6</dd></div></dl>
+        <dl><div><dt>One whole room</dt><dd>$12k–$20k</dd></div><div><dt>Wiring</dt><dd>Cat 6</dd></div></dl>
       </article>
     </div>
   </div>
@@ -1170,7 +1176,7 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
     <p class="lbl" id="procH">How a job runs · five steps</p>
     <ol>
       <li data-rv><b>STEP 01</b><h4>Site visit</h4><p>Free. Moisture readings, measurements, and what you want the space to do.</p></li>
-      <li data-rv style="--d:1"><b>STEP 02</b><h4>Drawings + fixed price</h4><p>A scaled plan and one number. It doesn't change unless you change the plan.</p></li>
+      <li data-rv style="--d:1"><b>STEP 02</b><h4>Drawings + fixed price</h4><p>A scaled plan and one number. It doesn't change unless you change the plan. Then 10% books your dates.</p></li>
       <li data-rv style="--d:2"><b>STEP 03</b><h4>Permit filed</h4><p>We submit to the City and book inspections. Usually 2–4 weeks.</p></li>
       <li data-rv style="--d:3"><b>STEP 04</b><h4>Build</h4><p>Dust walls up, the same crew every day, photo updates every Friday.</p></li>
       <li data-rv style="--d:4"><b>STEP 05</b><h4>Final + walkthrough</h4><p>Inspector signs off, we walk it with you, and fix anything on the list.</p></li>
@@ -1191,8 +1197,8 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
         <legend class="lbl">01 · Finished area</legend>
         <div class="sqft"><output id="sqOut" for="sq">900<small>sq ft</small></output><span class="lbl" id="sqHint">Typical bungalow</span></div>
         <label for="sq" class="sr">Square feet to finish</label>
-        <input type="range" id="sq" min="300" max="2000" step="25" value="900">
-        <div class="ticks lbl" aria-hidden="true"><span>300</span><span>1,000</span><span>2,000</span></div>
+        <input type="range" id="sq" min="100" max="2000" step="25" value="900">
+        <div class="ticks lbl" aria-hidden="true"><span>100</span><span>1,000</span><span>2,000</span></div>
       </fieldset>
       <fieldset>
         <legend class="lbl">02 · Add rooms</legend>
@@ -1200,8 +1206,9 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
           <label class="chk"><input type="checkbox" name="add" value="bath"><span><b>Bathroom</b><small>3-piece · +$16k–$26k</small></span></label>
           <label class="chk"><input type="checkbox" name="add" value="bar"><span><b>Wet bar</b><small>Sink + fridge · +$8k–$15k</small></span></label>
           <label class="chk"><input type="checkbox" name="add" value="theatre"><span><b>Home theatre</b><small>Acoustic + wiring · +$7k–$14k</small></span></label>
-          <label class="chk"><input type="checkbox" name="add" value="bed"><span><b>Bedroom + egress</b><small>Window cut in · +$9k–$15k</small></span></label>
+          <label class="chk"><input type="checkbox" name="add" value="bed"><span><b>Bedroom + egress</b><small>On top of the area · +$9k–$15k</small></span></label>
         </div>
+        <p style="margin:16px 0 0;font-size:15px;line-height:1.5">Want a legal rental unit with its own kitchen? Most cost $85,000 to $130,000.</p>
       </fieldset>
     </form>
     <div class="pl__out" id="plOut" aria-live="polite">
@@ -1222,11 +1229,13 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
       </div>
       <p class="price" id="price">$41k <span>–</span> $63k</p>
       <p class="lbl">Range in CAD before tax · fixed price after site visit</p>
+      <p class="lbl" id="plTax"></p>
+      <p class="lbl">10% to book, then by stage · monthly payments possible</p>
       <div class="pl__meta">
         <div><span class="lbl">Build time</span><strong id="weeks">8–10 weeks</strong></div>
         <div><span class="lbl">Rooms</span><strong id="roomsN">Open plan</strong></div>
       </div>
-      <p class="permit"><span aria-hidden="true" style="color:var(--amb);font-family:var(--mono)">✓</span> City of Ottawa building permit, drawings and inspections included in every price.</p>
+      <p class="permit"><span aria-hidden="true" style="color:var(--amb);font-family:var(--mono)">✓</span> Included: drawings, permit, inspections, framing, insulation, drywall, paint, flooring, pot lights and cleanup. Not included: furniture, TVs, digging the floor down for more height, and water repairs, which usually cost $1,500 to $9,000.</p>
       <form class="contact" id="contactForm" novalidate>
         <p class="lbl">03 · Book the free site visit</p>
         <div class="row">
@@ -1240,7 +1249,7 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
       <div class="sent" role="status" tabindex="-1">
         <p class="lbl"><b>●</b> A-05 · Plan received</p>
         <h4>Got it, <span id="plName">thanks</span>.</h4>
-        <p>We'll call you within one business hour from (613) 555-0142 with your plan in hand: <span id="plRecap" style="color:var(--ink)"></span>.</p>
+        <p>We'll call you within one business day from (613) 555-0142 with your plan in hand: <span id="plRecap" style="color:var(--ink)"></span>.</p>
         <p class="demo">This is a demo site by Ottawa Web SEO. Want one like it for your business? <a href="/preview-bkau8dt7/#start">See how →</a></p>
       </div>
     </div>
@@ -1269,25 +1278,25 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
         <h3>Same room, eleven weeks apart.</h3>
         <p>A 1974 pour with old water lines under the window and one bare bulb. We stopped the damp, resealed the same window, framed and insulated to R-22, and lit it like a living room.</p>
       </div>
-      <span class="lbl">Drag to compare · 860 sq ft · 11 wks</span>
+      <span class="lbl">Drag to compare · 860 sq ft · 11 wks · $52,000 before HST</span>
     </div>
   </div>
   <div class="proj">
     <article class="pj pj1">
       <figure class="ph" data-cap="PHOTO · project-kanata.jpg" data-rv="clip"><img src="assets/project-kanata.jpg" srcset="assets/m/project-kanata-640.jpg 640w, assets/m/project-kanata-960.jpg 960w, assets/m/project-kanata-1400.jpg 1400w, assets/project-kanata.jpg 1800w" sizes="(max-width:600px) 71vw, (max-width:1000px) 90vw, 56vw" alt="Finished basement media room in Kanata: a navy feature wall with a wall-mounted TV between two sconces, a deep navy sectional, and a snowy window." loading="lazy" onerror="this.remove()"></figure>
-      <div class="cap"><span class="lbl"><b>P-01</b> · Kanata · Example project</span><span class="lbl">1,150 sq ft · 10 wks</span></div>
+      <div class="cap"><span class="lbl"><b>P-01</b> · Kanata · Example project</span><span class="lbl">1,150 sq ft · 10 wks · $78,000</span></div>
       <h3>A media room built around one navy wall.</h3>
       <p>The old panelling hid a crack at the window well. We sealed it from outside before framing, then built the feature wall with the TV wiring and sconce boxes inside it.</p>
     </article>
     <article class="pj pj2">
       <figure class="ph" data-cap="PHOTO · project-glebe.jpg" data-rv="clip" style="--d:1"><img src="assets/project-glebe.jpg" srcset="assets/m/project-glebe-640.jpg 640w, assets/m/project-glebe-960.jpg 960w, assets/project-glebe.jpg 1440w" sizes="(max-width:600px) 54vw, (max-width:1000px) 69vw, 31vw" alt="Wet bar in a Glebe century-home basement: a lit fieldstone wall with open walnut shelves of glassware, a walnut counter and leather stools." loading="lazy" onerror="this.remove()"></figure>
-      <div class="cap"><span class="lbl"><b>P-02</b> · The Glebe · Example</span><span class="lbl">640 sq ft</span></div>
+      <div class="cap"><span class="lbl"><b>P-02</b> · The Glebe · Example</span><span class="lbl">640 sq ft · $71,000</span></div>
       <h3>A 1920s basement, now a bar.</h3>
       <p>Low ceilings, so we underpinned one bay for 7'-6" clear. The original stone wall was sealed, repointed and lit from below.</p>
     </article>
     <article class="pj pj3">
       <figure class="ph" data-cap="PHOTO · project-barrhaven.jpg" data-rv="clip"><img src="assets/project-barrhaven.jpg" srcset="assets/m/project-barrhaven-640.jpg 640w, assets/m/project-barrhaven-960.jpg 960w, assets/m/project-barrhaven-1400.jpg 1400w, assets/project-barrhaven.jpg 1800w" sizes="(max-width:600px) 65vw, (max-width:1000px) 82vw, 44vw" alt="Basement guest suite in Barrhaven with an egress window and soft daylight." loading="lazy" onerror="this.remove()"></figure>
-      <div class="cap"><span class="lbl"><b>P-03</b> · Barrhaven · Example project</span><span class="lbl">980 sq ft · 9 wks</span></div>
+      <div class="cap"><span class="lbl"><b>P-03</b> · Barrhaven · Example project</span><span class="lbl">980 sq ft · 9 wks · $72,000</span></div>
       <h3>Guest suite with its own way out.</h3>
       <p>New egress window, bedroom, office and a gym corner on rubber floor.</p>
     </article>
@@ -1331,10 +1340,18 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
     <div>
       <details><summary><span>Q-01</span>Do I really need a permit to finish my basement?<i></i></summary><p class="a">In Ottawa, yes, if you're adding walls, a bathroom, a bedroom or changing plumbing. Without one you can run into trouble with insurance and when you sell. We draw the plans and handle the whole application.</p></details>
       <details><summary><span>Q-02</span>My basement got damp last spring. Can it still be finished?<i></i></summary><p class="a">Usually. Most dampness comes from grading, downspouts or a tired sump. We find the source, fix it or tell you who should, and only then frame. If we can't make it dry, we won't build over it.</p></details>
-      <details><summary><span>Q-03</span>How long does it take?<i></i></summary><p class="a">Most basements take 8 to 12 weeks of building, plus 2 to 4 weeks for the permit. Bathrooms and egress windows add time; the planner above gives you an estimate.</p></details>
+      <details><summary><span>Q-03</span>How long does it take?<i></i></summary><p class="a">Most basements take 8 to 12 weeks of building, plus 2 to 4 weeks for the permit. One room takes 3 to 5. New jobs usually start 5 to 6 weeks after you book, and your start date is in the contract. Bathrooms and egress windows add time; the planner above gives you an estimate.</p></details>
       <details><summary><span>Q-04</span>Can we live at home during the work?<i></i></summary><p class="a">Yes. We put up dust walls with zippered doors, run a HEPA scrubber, cover the stairs and keep the mess downstairs. Most clients barely notice us until drywall sanding day.</p></details>
       <details><summary><span>Q-05</span>What about the furnace, ducts and the low beam?<i></i></summary><p class="a">We work around them. Ducts get boxed into tidy bulkheads, the mechanical room stays accessible, and a beam can sometimes be swapped for a flush one. We'll show you the options on the plan.</p></details>
       <details><summary><span>Q-06</span>Is the price really fixed?<i></i></summary><p class="a">Yes, for the drawn scope. If we find something hidden, like a crack behind old panelling, we show you photos and a price before any extra work. Nothing gets added without your OK.</p></details>
+      <details><summary><span>Q-07</span>Can you build a legal rental unit?<i></i></summary><p class="a">Yes. It needs its own way out, fire separation, a kitchen, a bathroom and its own permit, and your lot has to allow it. We check the city's rules before you pay for drawings. Most units cost $85,000 to $130,000 and take 14 to 18 weeks after the permit.</p></details>
+      <details><summary><span>Q-08</span>My ceiling is only 6 foot 6. Can it be finished?<i></i></summary><p class="a">Often, for a rec room or an office. The building code sets lower limits for basements than for upstairs, and we measure under every beam and duct on the free visit. If it's too low, digging the floor down usually adds $30,000 to $60,000, and we'll tell you if it isn't worth it.</p></details>
+      <details><summary><span>Q-09</span>Can you do just one room?<i></i></summary><p class="a">Yes. One finished room starts at about $12,000. An office usually takes 3 to 4 weeks, and a bedroom with an egress window 4 to 5, after the permit. We tell you the start date before you sign.</p></details>
+      <details><summary><span>Q-10</span>What does fixing the water cost first?<i></i></summary><p class="a">Most water repairs cost $1,500 to $9,000. Moving downspouts or changing a sump pump is the low end, and sealing a wall from outside is the high end. We wait for one wet spring or a clean moisture test before we frame.</p></details>
+      <details><summary><span>Q-11</span>Can you make it easy to live downstairs?<i></i></summary><p class="a">Yes. We build curbless showers with a seat and grab bars, stair rails on both sides, wider doors and brighter lights. A curbless bathroom usually costs $19,000 to $29,000. We can also leave space and power for a stair lift.</p></details>
+      <details><summary><span>Q-12</span>How do deposits and payments work?<i></i></summary><p class="a">You pay 10% to book, 30% when framing starts, 30% after insulation passes, 20% when the drywall is done and 10% after the final walk. If a stage isn't finished, you don't pay for it. Monthly payments are available through a lender, if you're approved.</p></details>
+      <details><summary><span>Q-13</span>My last contractor left halfway. Can you finish it?<i></i></summary><p class="a">Yes. We start with a paid check, $450, to see what's safe, what passed inspection and what has to be redone. You get photos, a list and a fixed price to finish. The $450 comes off the job. We can take over the open permit too.</p></details>
+      <details><summary><span>Q-14</span>Do you only paint?<i></i></summary><p class="a">No. We paint the rooms we build. For bare concrete walls, a painter will cost you less.</p></details>
     </div>
   </div>
 </section>
@@ -1636,15 +1653,16 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
   }
   function plan() {
     const v = +sq.value;
-    sq.style.setProperty('--fill', ((v - 300) / 1700 * 100) + '%');
+    sq.style.setProperty('--fill', ((v - 100) / 1900 * 100) + '%');
     sqOut.innerHTML = v.toLocaleString('en-CA') + '<small>sq ft</small>';
-    sqHint.textContent = v < 600 ? 'A room or two' : v < 1000 ? 'Typical bungalow' : v < 1400 ? 'Typical 2-storey' : 'Large footprint';
+    sqHint.textContent = v < 250 ? 'One room' : v < 600 ? 'A room or two' : v < 1000 ? 'Typical bungalow' : v < 1400 ? 'Typical 2-storey' : 'Large footprint';
     const picked = $$('input[name=add]:checked').map(i => i.value);
-    let lo = v * 45, hi = v * 70;
+    let lo = Math.max(12000, v * 45), hi = Math.max(16000, v * 70); // one small room has a minimum
     picked.forEach(p => { lo += ADD[p][0]; hi += ADD[p][1]; });
     tLo = Math.round(lo / 500) * 500; tHi = Math.round(hi / 500) * 500;
     if (!RM) { if (!raf) { pClock.start(); raf = requestAnimationFrame(drawNum); } } else { shownLo = tLo; shownHi = tHi; priceEl.innerHTML = `${k(tLo)} <span>–</span> ${k(tHi)}`; }
-    const wk = Math.round(5 + v / 330 + picked.length * 0.8);
+    $('#plTax').textContent = `With HST: ${k(Math.round(tLo * 1.13 / 500) * 500)} – ${k(Math.round(tHi * 1.13 / 500) * 500)}`;
+    const wk = v < 250 ? 3 + picked.length : Math.round(5 + v / 330 + picked.length * 0.8);
     weeksEl.textContent = `${wk}–${wk + 2} weeks`;
     roomsN.textContent = picked.length ? picked.map(p => ADD[p][2]).join(', ') : 'Open plan';
     // plan drawing
@@ -1743,7 +1761,7 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
     return true;
   }
   let q3At = -1e4; /* a quick double-click on Continue must never send a form the visitor has not seen yet */ 
-  function qNext() { if (qStep === 3 && performance.now() - q3At < 600) return; if (!qValid(qStep)) return; if (qStep < 3) { qShow(qStep + 1); if (qStep === 3) q3At = performance.now(); qFocus(); } else qFinish(); }
+  function qNext() { if (qStep === 3 && performance.now() - q3At < 600) return; if (!qValid(qStep)) return; if (qStep < 3) { qShow(qStep + 1); if (qStep === 3) { q3At = performance.now(); $('#qP').textContent = QP[val('job')] + ' Before HST. Greg calls within one business day.'; } qFocus(); } else qFinish(); }
   // a Continue press that lands just after the card moved on by itself was meant for the step before: don't skip or scold
   // (shorter when the next step is already answered, because there Continue is the next thing to press)
   qf.addEventListener('submit', e => { e.preventDefault(); if (performance.now() - autoAt < (had2 ? 300 : 450)) return; qNext(); });
@@ -1763,6 +1781,7 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
   });
   qf.addEventListener('input', e => { if (e.target.type !== 'radio') autoAt = -1e4; if (e.target.getAttribute('aria-invalid') === 'true') fErr(e.target.id, ''); });
   $('#qPhone').addEventListener('blur', e => { const dg = e.target.value.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, ''); if (dg.length === 10) e.target.value = `(${dg.slice(0, 3)}) ${dg.slice(3, 6)}-${dg.slice(6)}`; });
+  const QP = { 'Full basement': 'A 900 sq ft basement usually costs $41,000 to $63,000.', 'Rec room': 'One room starts at about $12,000. Bigger spaces cost $45 to $70 a square foot.', 'Bathroom added': 'A new basement bathroom usually costs $16,000 to $26,000.', 'Bedroom + egress': 'One bedroom with an egress window usually costs $21,000 to $31,000.', 'Waterproofing first': 'Most water repairs cost $1,500 to $9,000.', 'Rental unit': 'A legal rental unit usually costs $85,000 to $130,000.', 'Something else': 'A half-finished job starts with a $450 check that comes off the price. Other visits are free.' };
   function qFinish() {
     const first = val('name').split(/\s+/)[0];
     $('#qdName').textContent = first.charAt(0).toUpperCase() + first.slice(1);
@@ -1772,7 +1791,7 @@ footer{border-top:1px solid var(--hair);padding:40px var(--pad)}
       : "We'll test the wall and the slab on the visit, so you'll know for sure.";
     const area = /^[a-z]\d[a-z]/i.test(val('area')) ? val('area').toUpperCase() : val('area');
     const rc = $('#qdRecap'); rc.textContent = '';
-    [['Job', val('job')], ['Size', val('size')], ['Water', w === 'Not sure' ? 'Not sure yet' : w], ['Area', area]].forEach(([k, v]) => {
+    [['Job', val('job')], ['Size', val('size')], ['Water', w === 'Not sure' ? 'Not sure yet' : w], ['Area', area]].concat($('#qNote').value.trim() ? [['Notes', $('#qNote').value.trim()]] : []).forEach(([k, v]) => {
       const dt = d.createElement('dt'), dd = d.createElement('dd'); dt.textContent = k; dd.textContent = v; rc.append(dt, dd);
     });
     qc.classList.add('is-done'); qf.inert = true; qDone.inert = false;

@@ -374,6 +374,7 @@ input[type=range]::-moz-range-track{height:1px;background:var(--ink)}
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--page);border:1px solid var(--ink);margin-top:-11px;transition:transform .3s var(--ease)}
 input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--page);border:1px solid var(--ink)}
 input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2);background:var(--brass)}
+.tog+.tog{margin-top:14px}.tog:has(:disabled){opacity:.4}
 .tog{display:flex;align-items:center;gap:14px;cursor:pointer;font-size:15px}
 .tog input{appearance:none;-webkit-appearance:none;width:44px;height:24px;border-radius:99px;border:1px solid var(--ink);position:relative;cursor:pointer;margin:0;flex:none;transition:background .3s}
 .tog input::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--ink);transition:transform .45s var(--ease)}
@@ -497,7 +498,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2);background:v
 .chip input:active+span{transform:scale(.97)}
 .chip input:focus-visible+span{outline:2px solid var(--brass);outline-offset:3px}
 .qc__fl{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}
-.qf{display:block;min-width:0}
+.qf{display:block;min-width:0}.qf--w{grid-column:1/-1}
 .qf>span{display:block;font-size:10px;margin-bottom:2px}
 .qf>span i{text-transform:none;letter-spacing:0;line-height:0;font-family:var(--serif);font-size:13px}
 .qf input{width:100%;padding:8px 0 7px;border:0;border-bottom:1px solid var(--hair2);background:transparent;border-radius:0;font-size:16px;transition:border-color .3s}
@@ -802,7 +803,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2);background:v
         <span data-r="line" class="hl" style="--d:.1s"><span>around the way</span></span>
         <span data-r="line" class="hl" style="--d:.2s"><span>you <em>live.</em></span></span>
       </h1>
-      <p class="hero__lede" data-r="fade" style="--d:.45s">We design and build full kitchen renovations in Ottawa, and you get one fixed price, in writing, before anything comes off the wall.</p>
+      <p class="hero__lede" data-r="fade" style="--d:.45s">We design and build kitchens in Ottawa, from new doors and counters at $11k to full renovations from $24k. You get one fixed price, in writing, before anything comes off the wall.</p>
       <div class="hero__cta" data-r="fade" style="--d:.55s">
         <a class="lk" href="#materials">Try the material board ↓</a>
         <a class="lk" href="#estimate">Price it in detail ↓</a>
@@ -820,6 +821,9 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2);background:v
               <label class="chip"><input type="radio" name="job" value="Cabinets &amp; counters"><span>Cabinets &amp; counters</span></label>
               <label class="chip"><input type="radio" name="job" value="Island added"><span>Island added</span></label>
               <label class="chip"><input type="radio" name="job" value="Layout change"><span>Layout change</span></label>
+              <label class="chip"><input type="radio" name="job" value="Accessible kitchen"><span>Accessible kitchen</span></label>
+              <label class="chip"><input type="radio" name="job" value="Water damage"><span>Water damage</span></label>
+              <label class="chip"><input type="radio" name="job" value="I have drawings"><span>I have drawings</span></label>
               <label class="chip"><input type="radio" name="job" value="Not sure yet"><span>Not sure yet</span></label>
             </div>
           </fieldset>
@@ -833,8 +837,8 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2);background:v
             </div>
             <span class="qc__sub mono" id="qcTm">Timing</span>
             <div class="chips" role="radiogroup" aria-labelledby="qcTm">
-              <label class="chip"><input type="radio" name="when" value="This spring"><span>This spring</span></label>
-              <label class="chip"><input type="radio" name="when" value="This year"><span>This year</span></label>
+              <label class="chip"><input type="radio" name="when" value="As soon as possible"><span>As soon as possible</span></label>
+              <label class="chip"><input type="radio" name="when" value="By a set date"><span>By a set date</span></label>
               <label class="chip"><input type="radio" name="when" value="Just planning"><span>Just planning</span></label>
             </div>
           </fieldset>
@@ -845,6 +849,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2);background:v
               <label class="qf"><span class="mono">Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="m-phone"><em class="qf__m" id="m-phone"></em></label>
               <label class="qf"><span class="mono">Postal code or area</span><input name="where" autocomplete="postal-code" list="hoodList" required aria-describedby="m-where"><em class="qf__m" id="m-where"></em></label>
               <label class="qf"><span class="mono">Email <i>(optional)</i></span><input name="email" type="email" inputmode="email" autocomplete="email" aria-describedby="m-email"><em class="qf__m" id="m-email"></em></label>
+              <label class="qf qf--w"><span class="mono">Anything else? <i>(optional)</i></span><input name="note" maxlength="300" placeholder="A wall to remove, a finish date, condo rules" aria-describedby="m-note"><em class="qf__m" id="m-note"></em></label>
             </div>
             <datalist id="hoodList"></datalist>
           </fieldset>
@@ -861,7 +866,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2);background:v
         <div class="qc__bar" aria-hidden="true"><i style="--p:1"></i></div>
         <h2 class="qc__got">Got it, <em id="tyName">friend</em>.</h2>
         <ol class="qc__next">
-          <li><span class="mono">Today</span><span>Mara calls you from <a href="tel:+16135550142">(613) 555-0142</a>, usually within the hour.</span></li>
+          <li><span class="mono">First</span><span>Mara calls you from <a href="tel:+16135550142">(613) 555-0142</a>, within one business hour.</span></li>
           <li><span class="mono">Handy</span><span>Photos of the kitchen, or a rough floor plan, if you have them.</span></li>
           <li><span class="mono">Then</span><span>A free design visit at your kitchen table, with the material board.</span></li>
         </ol>
@@ -888,11 +893,11 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2);background:v
 <section class="sec promise wrap" aria-labelledby="h-promise">
   <div class="grid">
     <div class="sec__lab mono" style="grid-column:1/-1;margin:0"><span class="n">§ 02</span><span>The promise</span></div>
-    <h2 class="promise__st" id="h-promise" data-r="fade">The price is <em>fixed</em> before a single cabinet comes off the wall. If it changes, it's because you changed it.</h2>
+    <h2 class="promise__st" id="h-promise" data-r="fade">The price is <em>fixed</em> before a single cabinet comes off the wall. We never raise it without asking you first.</h2>
     <div class="promise__side mono" data-r="fade">Most renovation stress is money you didn't see coming.</div>
     <div class="promise__body" data-r="fade" style="--d:.1s">
       <p>We open up what we need to before quoting: a look behind the sink, under the floor, at the panel. Then we draw the kitchen, price every line, and sign it.</p>
-      <p>Found knob-and-tube wiring after demolition? That's ours to cover if we should have caught it. Want a second oven halfway through? You'll see that price in writing before anyone orders it.</p>
+      <p>Found something we should have caught, like old wiring? We pay for it. Something nobody could have seen, like a cracked pipe inside a wall? We stop, show you, and give you a written price before we touch it. Want a second oven halfway through? You'll see that price in writing before anyone orders it.</p>
     </div>
     <ul class="ledger" data-r="fade" style="--d:.2s" aria-label="What the fixed price includes">
       <li><span>Design &amp; drawings</span><span></span><span>Included</span></li>
@@ -933,7 +938,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2);background:v
             </div>
             <div class="mb__out">
               <div>
-                <div class="mono" style="margin-bottom:6px">Materials, installed · <span class="mb__tier" id="mbTier" style="text-transform:none;letter-spacing:0;font-size:15px">Considered</span></div>
+                <div class="mono" style="margin-bottom:6px">Medium kitchen, materials installed · <span class="mb__tier" id="mbTier" style="text-transform:none;letter-spacing:0;font-size:15px">Considered</span></div>
                 <div class="mb__price" id="mbPrice" aria-live="polite">$32k – $45k</div>
               </div>
               <a class="lk" href="#estimate" id="mbUse">Use this spec →</a>
@@ -1080,8 +1085,8 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2);background:v
     <ol class="proc__steps" id="procSteps" style="list-style:none;padding:0">
       <li class="proc__line" aria-hidden="true"><i></i></li>
       <li class="step"><span class="step__n">i.</span><span class="mono">2–3 weeks</span><h3>Design</h3><p>A visit at your table, measurements, then drawings and the material board until it feels like yours.</p></li>
-      <li class="step"><span class="step__n">ii.</span><span class="mono">1 week</span><h3>Fixed price</h3><p>Every line priced and signed. Permits filed. Cabinets ordered only after you say yes.</p></li>
-      <li class="step"><span class="step__n">iii.</span><span class="mono">6–10 weeks</span><h3>Build</h3><p>One project lead on site. A temporary kitchen in your dining room. A text every Friday with photos.</p></li>
+      <li class="step"><span class="step__n">ii.</span><span class="mono">1 week, then 5–6 for cabinets</span><h3>Fixed price</h3><p>Every line priced and signed, with your start and finish dates. Cabinets are ordered only after you say yes, and you keep using your kitchen while they're made.</p></li>
+      <li class="step"><span class="step__n">iii.</span><span class="mono">6–11 weeks</span><h3>Build</h3><p>One project lead on site. A temporary kitchen in your dining room. A text every Friday with photos.</p></li>
       <li class="step"><span class="step__n">iv.</span><span class="mono">1 afternoon</span><h3>Walkthrough</h3><p>We open every drawer with you, fix anything on the list, and come back at six months to adjust the doors.</p></li>
     </ol>
   </div>
@@ -1139,8 +1144,10 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2);background:v
             </div>
           </fieldset>
           <fieldset class="fs">
-            <legend class="mono"><span>04 · Plumbing</span></legend>
+            <legend class="mono"><span>04 · What changes</span></legend>
+            <label class="tog"><input type="checkbox" id="dc"> Only new doors and counters, same layout</label>
             <label class="tog"><input type="checkbox" id="mv"> Move the sink or range to a new wall</label>
+            <label class="tog"><input type="checkbox" id="wl"> Take out a wall</label>
           </fieldset>
         </form>
       </div>
@@ -1148,7 +1155,8 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2);background:v
         <div class="sheet" aria-live="polite">
           <div class="sheet__h mono"><span>Ballpark · fixed after design</span><span id="estTag">L-shape</span></div>
           <div class="sheet__num" id="estNum">$45k <span>–</span> $65k</div>
-          <div class="mono">Typical all-in range, taxes extra</div>
+          <div class="mono">Typical all-in range, before HST</div>
+          <p id="estTax" style="margin:8px 0 0;font-size:15px"></p>
           <dl>
             <dt>Layout</dt><dd id="dLay">L-shape</dd>
             <dt>Size</dt><dd id="dSq">140 sq ft</dd>
@@ -1183,9 +1191,17 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2);background:v
       <div class="qa"><button aria-expanded="false">How can you fix the price before demolition?<i></i></button><div class="qa__a"><div><p>We do a small amount of opening before we quote: a look under the sink, a check of the panel and the floor. Old Ottawa houses hide the same things over and over, and we price for them up front.</p></div></div></div>
       <div class="qa"><button aria-expanded="false">What if you find something behind the walls?<i></i></button><div class="qa__a"><div><p>If it's something we should have caught, it's on us. If it's truly hidden (a cracked drain stack inside a wall, say), you'll get a written price before any work on it, and you decide.</p></div></div></div>
       <div class="qa"><button aria-expanded="false">Do I need a permit?<i></i></button><div class="qa__a"><div><p>Usually, yes, once plumbing, electrical or walls move. We draw, file and close the City of Ottawa permit as part of the fixed price.</p></div></div></div>
-      <div class="qa"><button aria-expanded="false">How long will we be without a kitchen?<i></i></button><div class="qa__a"><div><p>Six to ten weeks on site for most kitchens. We set up a temporary kitchen (sink, fridge, induction plate) in another room so you're not living on takeout.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">How long will we be without a kitchen?<i></i></button><div class="qa__a"><div><p>Six to eleven weeks on site for most kitchens, one or two for doors and counters only. We set up a temporary kitchen (sink, fridge, induction plate) in another room so you're not living on takeout.</p></div></div></div>
       <div class="qa"><button aria-expanded="false">Can you work through the winter?<i></i></button><div class="qa__a"><div><p>Yes. Kitchens are inside work. The only winter wrinkle is delivery days at −25°C, when we protect floors and keep doors closed as much as we can.</p></div></div></div>
       <div class="qa"><button aria-expanded="false">Do you do design only?<i></i></button><div class="qa__a"><div><p>We do, for a flat fee that comes off the build if you go ahead with us. You keep the drawings either way.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Can you build from my own drawings?<i></i></button><div class="qa__a"><div><p>Yes. Send them after our first call. We check measurements on site, flag anything that won't work, and give you a fixed price to build them as drawn. You don't pay for design.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">How do deposits and payments work?<i></i></button><div class="qa__a"><div><p>10% when you sign, 40% when the cabinets arrive, 40% when the counters are in, and the last 10% after the walkthrough, when you're happy with it. We never ask for cash or the full amount up front.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">How can I check you're legitimate?<i></i></button><div class="qa__a"><div><p>Ask us before you sign. With your fixed price we send the insurance and WSIB certificates, the plumber's and electrician's licence numbers, and the phone numbers of two recent clients.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Can you finish by a certain date?<i></i></button><div class="qa__a"><div><p>Tell us the date on the first call. From the first visit to the walkthrough, a full kitchen usually takes four to five months, and doors and counters about two. If your date is too tight, we say so before you sign.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Do you only do full kitchens?<i></i></button><div class="qa__a"><div><p>No. If your cabinet boxes are solid, we can replace just the doors, counters and hardware, from $11,000. For a loose hinge or a paint touch-up, a handyman will be cheaper.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Do you work in condos?<i></i></button><div class="qa__a"><div><p>Yes. We send your condo board the plans and insurance papers, book the elevator, and keep noisy work inside the building's hours.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Can you make a kitchen accessible?<i></i></button><div class="qa__a"><div><p>Yes. We plan lower or adjustable counters, open space under the sink and cooktop, pull-out storage and turning room for a wheelchair, measured with the person who will use it. If you're applying for a grant, we give you the drawings and itemized quote the application needs.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Can you work with my insurance after a leak?<i></i></button><div class="qa__a"><div><p>Yes. Stop the water and call your insurer first. We photograph the damage, write an itemized quote your adjuster can use, and price any upgrades separately so you know what's yours to pay. We can put in a temporary sink while you wait.</p></div></div></div>
     </div>
   </div>
 </section>
@@ -1262,7 +1278,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2);background:v
     <div class="fin__row">
       <div><a class="btn fill" href="#quote">Get a free quote <span class="ar">→</span></a>
       <div class="rate rate--lt" style="margin-top:14px"><b>4.9</b><span class="stars" aria-label="4.9 out of 5 stars">★★★★★</span><span class="mono">212 Google reviews</span><span class="pill">Example</span></div></div>
-      <div class="fin__c"><a href="tel:+16135550142">(613) 555-0142</a><a href="mailto:hello@hearthandstone.example">hello@hearthandstone.example</a></div>
+      <div class="fin__c"><a href="tel:+16135550142">(613) 555-0142</a><span class="mono">Mon to Fri, 8 am to 5 pm · Closed holidays</span><a href="mailto:hello@hearthandstone.example">hello@hearthandstone.example</a></div>
     </div>
     <ul class="cred" aria-label="Warranty and credentials (example)">
       <li><b>10 years</b><span class="mono">Workmanship warranty, in writing</span></li>
@@ -1524,9 +1540,13 @@ var nLo=new Spring(45000,120,22),nHi=new Spring(65000,120,22),numEl=$('#estNum')
 function calc(){
   var f=new FormData($('#estForm'));var l=LAY[f.get('lay')]||LAY.l,t=TIER[f.get('tier')]||TIER.considered,sq=+$('#sq').value,mv=$('#mv').checked;
   var lo=Math.max(24000,sq*t.lo*l.f+(mv?3000:0)),hi=Math.max(36000,sq*t.hi*l.f+(mv?6500:0));
+  var dc=$('#dc').checked,wl=$('#wl').checked&&!dc;$('#mv').disabled=$('#wl').disabled=dc;
+  if(wl){lo+=6000;hi+=14000}
+  if(dc){lo=Math.max(11000,sq*t.lo*.38);hi=Math.max(16000,sq*t.hi*.38)}
+  $('#estTax').textContent='About $'+Math.round(lo*1.13/1000)+'k to $'+Math.round(hi*1.13/1000)+'k with HST.';
   nLo.t=Math.round(lo/1000)*1000;nHi.t=Math.round(hi/1000)*1000;
   var wk=Math.round(5+sq/70+t.w+(l.f>1.1?1:0));
-  $('#sqOut').textContent=sq+' sq ft';$('#dSq').textContent=sq+' sq ft';$('#dLay').textContent=l.n;$('#estTag').textContent=l.n;$('#dTier').textContent=t.n;$('#dWk').textContent=wk+'–'+(wk+3)+' weeks';
+  $('#sqOut').textContent=sq+' sq ft';$('#dSq').textContent=sq+' sq ft';$('#dLay').textContent=l.n;$('#estTag').textContent=l.n;$('#dTier').textContent=t.n;if(wl)wk++;$('#dWk').textContent=dc?'1–2 weeks':wk+'–'+(wk+3)+' weeks';if(dc){$('#dLay').textContent=$('#estTag').textContent='Doors + counters'}
   if(RM){nLo.x=nLo.t;nHi.x=nHi.t}
   tickNum();
 }
@@ -1559,6 +1579,7 @@ var pressing=false,afterPress=[],pressT=0;
 window.addEventListener('pointerdown',function(){clearTimeout(pressT);pressing=true},true);
 ['pointerup','pointercancel'].forEach(function(t){window.addEventListener(t,function(){clearTimeout(pressT);pressT=setTimeout(function(){pressing=false;afterPress.splice(0).forEach(function(f){f()})},t==='pointerup'?60:0)},true)});
 var FMSG={
+  note:function(){return ''},
   fname:function(v){return v.trim()?'':'What should we call you?'},
   phone:function(v){var d=v.replace(/\s*(ext\.?|x|#)\s*\d*\s*$/i,'').replace(/\D/g,'');return (d.length===10||(d.length===11&&d[0]==='1'))?'':(d.length?'That number looks '+(d.length<10?'short':'long')+'. Ten digits, like 613 555 0142.':'A phone number, so we can call you back.')},
   where:function(v){return v.trim().length>=2?'':'A postal code like K1S, or a neighbourhood, is plenty.'},
@@ -1589,7 +1610,7 @@ function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'
 function qDone(){
   var f=new FormData(qf),nm=(f.get('fname')||'').trim().split(/\s+/)[0];nm=nm.charAt(0).toUpperCase()+nm.slice(1);
   $('#tyName').textContent=nm;
-  var rows=[['Job',f.get('job')],['Size',f.get('size')],['Timing',f.get('when')],['Area',(f.get('where')||'').trim()]];
+  var rows=[['Job',f.get('job')],['Size',f.get('size')],['Timing',f.get('when')],['Area',(f.get('where')||'').trim()]];if((f.get('note')||'').trim())rows.push(['Note',f.get('note').trim()]);
   $('#tyRecap').innerHTML=rows.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+esc(String(r[1]||''))+'</dd>'}).join('');
   qf.hidden=true;qty.hidden=false;qty.focus({preventScroll:true});qcDone=true;
   qty.style.pointerEvents='none';setTimeout(function(){qty.style.pointerEvents=''},500); // the second half of a double tap on Send must not press a link that just appeared under it

@@ -431,6 +431,8 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
 .c4 .qo span{justify-content:center;padding:9px 6px;font-size:13px}
 .c4 .qo span::before{display:none}
 .qq__fields{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+.qq__fields .qw{grid-column:1/-1}
+.qq__p{margin:0 0 12px;font-size:14px;line-height:1.45}
 .qq .field label{display:flex;justify-content:space-between;gap:8px}
 .qq .field label em{font-style:normal;color:rgba(139,135,124,.8);letter-spacing:.08em}
 .qq .field input{width:100%;min-width:0}
@@ -460,6 +462,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
 .qq__again:hover{color:var(--ink)}
 .qq.pulse{animation:qqp 1.4s var(--ease)}
 @keyframes qqp{0%{box-shadow:inset 0 0 0 1px var(--live),0 0 0 0 rgba(242,193,78,.45),0 50px 90px -40px rgba(0,0,0,.95)}100%{box-shadow:inset 0 0 0 1px rgba(243,241,234,.13),0 0 0 18px rgba(242,193,78,0),0 50px 90px -40px rgba(0,0,0,.95)}}
+.hero .alt .tlink{line-height:1.6}
 .hero .alt{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
 .hero .alt a{position:relative;font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase}
 .hero .alt a::after{content:"";position:absolute;inset:-9px 0 -7px}
@@ -588,7 +591,8 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
 .chkOut.no i{background:#8b877c}
 .areaL.sm{columns:2;column-gap:var(--s6);margin-top:26px}
 .areaL.sm li{font-size:15px;padding:11px 0}
-@media (max-width:900px){.mapw{grid-template-columns:1fr}}
+@media (max-width:900px){.mapw{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:350px){#chkF{flex-wrap:wrap}#chkF input{min-width:0}}
 
 /* ===== owner + crew ===== */
 .own{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(40px,6vw,110px);align-items:center}
@@ -666,7 +670,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
     <div class="hero__copy lum">
       <p class="sub">Panel upgrades, EV chargers and old-house rewiring across Ottawa. Every job permitted, inspected, and explained in plain English.</p>
       <div class="alt">
-        <a class="tlink" href="tel:+16135550118">Call (613) 555-0118</a>
+        <a class="tlink" href="tel:+16135550118">Call (613) 555-0118 <span style="white-space:nowrap">7am to 9pm daily</span></a>
         <a class="tlink" href="#quote">Or price it line by line →</a>
       </div>
       <p class="lbl hint" id="hint"><i aria-hidden="true"></i><span>Flip the switch</span></p>
@@ -692,7 +696,9 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
               <label class="qo"><input type="radio" name="job" value="Pot lights"><span>Pot lights</span></label>
               <label class="qo"><input type="radio" name="job" value="Knob-and-tube"><span>Knob-and-tube</span></label>
               <label class="qo"><input type="radio" name="job" value="Something's not working"><span>Something's not working</span></label>
-              <label class="qo"><input type="radio" name="job" value="Other"><span>Something else</span></label>
+              <label class="qo"><input type="radio" name="job" value="Renovation"><span>Renovation</span></label>
+              <label class="qo"><input type="radio" name="job" value="Backup power"><span>Backup power</span></label>
+              <label class="qo"><input type="radio" name="job" value="Small job or other"><span>Small job or other</span></label>
             </div>
             <p class="qq__fine">No obligation. An electrician calls you back, not a call centre.</p>
           </fieldset>
@@ -715,11 +721,13 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
           </fieldset>
           <fieldset class="qq__pane" data-s="3">
             <legend>Where do we send it?</legend>
+            <p class="qq__p" id="qqP"></p>
             <div class="qq__fields">
               <div class="field"><label class="lbl" for="qqName">First name</label><input id="qqName" name="name" autocomplete="given-name" autocapitalize="words" enterkeyhint="next"></div>
               <div class="field"><label class="lbl" for="qqPhone">Phone</label><input id="qqPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="next"></div>
               <div class="field"><label class="lbl" for="qqWhere">Postal code or area</label><input id="qqWhere" name="where" autocomplete="postal-code" autocapitalize="characters" enterkeyhint="next"></div>
-              <div class="field"><label class="lbl" for="qqEmail">Email <em>optional</em></label><input id="qqEmail" name="email" type="email" inputmode="email" autocomplete="email" enterkeyhint="send"></div>
+              <div class="field"><label class="lbl" for="qqEmail">Email <em>optional</em></label><input id="qqEmail" name="email" type="email" inputmode="email" autocomplete="email" enterkeyhint="next"></div>
+              <div class="field qw"><label class="lbl" for="qqNote">Anything else? <em>optional</em></label><input id="qqNote" maxlength="300" enterkeyhint="send" placeholder="Insurance deadline, condo garage"></div>
             </div>
           </fieldset>
         </div>
@@ -744,7 +752,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
 
 <!-- CREDENTIALS -->
 <div class="creds" role="list" aria-label="Licences, insurance and warranty (example)">
-  <span class="cred" role="listitem"><i aria-hidden="true"></i><span>ESA Licensed Electrical Contractor <small>· LEC&nbsp;#0000000</small></span></span>
+  <span class="cred" role="listitem"><i aria-hidden="true"></i><span>ESA Licensed Electrical Contractor <small>· licence number on every quote</small></span></span>
   <span class="cred" role="listitem"><i aria-hidden="true"></i>Master electrician on every job</span>
   <span class="cred" role="listitem"><i aria-hidden="true"></i>WSIB cleared</span>
   <span class="cred" role="listitem"><i aria-hidden="true"></i>$5M liability insurance</span>
@@ -774,7 +782,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
   <div class="lum2">
     <p class="lbl kicker"><i></i>CKT 02 · Services</p>
     <h2 class="h2" id="svH" data-rv>The panel directory.</h2>
-    <p class="intro" data-rv style="--d:1">Everything we do, labelled the way your panel should be. Flip a breaker to read more.</p>
+    <p class="intro" data-rv style="--d:1">Everything we do, labelled the way your panel should be. Flip a breaker to read more. Small jobs are welcome too: hanging a ceiling fan is $185, changing a dimmer is $95.</p>
     <div class="panel" data-rv style="--d:2">
       <div class="panel__head"><span class="lbl">Brightwire · Residential</span><span class="lbl"><b>200A</b> main · 10 circuits</span></div>
       <div class="panel__cols">
@@ -786,7 +794,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
           <div class="bk"><button class="bk__btn" aria-expanded="false" aria-controls="b5"><span class="bk__no">09</span><span class="bk__tog" aria-hidden="true"></span><span class="bk__name">Renovation wiring</span><span class="bk__amp">Per room</span></button><div class="bk__body" id="b5"><div><p>Kitchens, basements, additions. We work to your contractor's schedule and pass rough-in inspection first time.</p><p class="lbl">From $1,800 per room</p></div></div></div>
         </div>
         <div>
-          <div class="bk"><button class="bk__btn" aria-expanded="false" aria-controls="b6"><span class="bk__no">02</span><span class="bk__tog" aria-hidden="true"></span><span class="bk__name">Generator interlock</span><span class="bk__amp">30A</span></button><div class="bk__body" id="b6"><div><p>A safe way to run your portable generator through the panel during an ice storm. No back-feeding.</p><p class="lbl">From $900</p></div></div></div>
+          <div class="bk"><button class="bk__btn" aria-expanded="false" aria-controls="b6"><span class="bk__no">02</span><span class="bk__tog" aria-hidden="true"></span><span class="bk__name">Generator interlock</span><span class="bk__amp">30A</span></button><div class="bk__body" id="b6"><div><p>A safe way to run your portable generator through the panel during an ice storm. No back-feeding. We also supply and install automatic standby generators, from $9,000.</p><p class="lbl">From $900</p></div></div></div>
           <div class="bk"><button class="bk__btn" aria-expanded="false" aria-controls="b7"><span class="bk__no">04</span><span class="bk__tog" aria-hidden="true"></span><span class="bk__name">Heat pump circuits</span><span class="bk__amp">40A</span></button><div class="bk__body" id="b7"><div><p>Dedicated circuits and disconnects for your heat pump install, coordinated with your HVAC contractor.</p><p class="lbl">From $750</p></div></div></div>
           <div class="bk"><button class="bk__btn" aria-expanded="false" aria-controls="b8"><span class="bk__no">06</span><span class="bk__tog" aria-hidden="true"></span><span class="bk__name">Smoke + CO alarms</span><span class="bk__amp">15A</span></button><div class="bk__body" id="b8"><div><p>Hardwired, interconnected alarms on every level. One goes off, they all go off.</p><p class="lbl">From $140 per alarm</p></div></div></div>
           <div class="bk"><button class="bk__btn" aria-expanded="false" aria-controls="b9"><span class="bk__no">08</span><span class="bk__tog" aria-hidden="true"></span><span class="bk__name">Outdoor + hot tub</span><span class="bk__amp">50A</span></button><div class="bk__body" id="b9"><div><p>Hot tub feeds, GFCI outlets, landscape and soffit lighting rated for −30°C.</p><p class="lbl">From $1,200</p></div></div></div>
@@ -830,7 +838,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
     <div>
       <p class="lbl kicker"><i></i>CKT 04 · EV charging</p>
       <h2 class="h2" id="evH" data-rv>Full by morning.</h2>
-      <p class="intro" data-rv style="--d:1">A regular outlet adds a few kilometres an hour. A Level 2 charger on its own 240V circuit adds enough overnight for a week of Ottawa commuting, even at −20°C.</p>
+      <p class="intro" data-rv style="--d:1">A regular outlet adds a few kilometres an hour. A Level 2 charger on its own 240V circuit adds enough overnight for a week of Ottawa commuting, even at −20°C. Shared condo garages too: we prepare the papers your board asks for.</p>
       <div class="evTool" data-rv style="--d:2">
         <p class="lbl">Charger</p>
         <div class="chips" role="radiogroup" aria-label="Charger type">
@@ -917,7 +925,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
         </div>
         <div class="qrow" data-q="ev">
           <span class="tg"><input type="checkbox" id="qEv" aria-label="EV charger, Level 2"><span></span></span>
-          <div><h3>EV charger, Level 2</h3><p>Distance from your panel sets the cable run.</p></div>
+          <div><h3>EV charger, Level 2</h3><p>Distance from your panel sets the cable run. The charger itself is extra, usually $600 to $900, or bring your own.</p></div>
           <span class="lbl ctl" id="evDistOut">25 ft</span>
           <div class="sub"><label class="sr" for="qDist">Distance from panel in feet</label><input type="range" id="qDist" min="5" max="100" step="5" value="25"></div>
         </div>
@@ -928,12 +936,17 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
         </div>
         <div class="qrow" data-q="kt">
           <span class="tg"><input type="checkbox" id="qKt" aria-label="Knob-and-tube replacement"><span></span></span>
-          <div><h3>Knob-and-tube replacement</h3><p>Whole-home rewire, priced by size.</p></div>
+          <div><h3>Knob-and-tube replacement</h3><p>Whole-home rewire, priced by size. Patching and priming are included. Plaster walls, finished ceilings and a new panel move the price up.</p></div>
           <select class="sel ctl" id="qKtSize" aria-label="Home size"><option value="s">Under 1,200 sq ft</option><option value="m" selected>1,200–2,000 sq ft</option><option value="l">Over 2,000 sq ft</option></select>
+        </div>
+        <div class="qrow" data-q="outs">
+          <span class="tg"><input type="checkbox" id="qOuts" aria-label="Extra outlets"><span></span></span>
+          <div><h3>Extra outlets</h3><p>On a nearby circuit, wall patched after.</p></div>
+          <span class="step ctl"><button type="button" data-step="outs" data-d="-1" aria-label="Fewer outlets">−</button><output id="outsN">3</output><button type="button" data-step="outs" data-d="1" aria-label="More outlets">+</button></span>
         </div>
         <div class="qrow" data-q="reno">
           <span class="tg"><input type="checkbox" id="qReno" aria-label="Renovation wiring"><span></span></span>
-          <div><h3>Renovation wiring</h3><p>Kitchen, basement, bath, addition.</p></div>
+          <div><h3>Renovation wiring</h3><p>Kitchen, basement, bath, addition. A kitchen covers outlets, appliance circuits and a range hood. Add pot lights above.</p></div>
           <span class="step ctl"><button type="button" data-step="reno" data-d="-1" aria-label="Fewer rooms">−</button><output id="renoN">2</output><button type="button" data-step="reno" data-d="1" aria-label="More rooms">+</button></span>
         </div>
       </form>
@@ -956,13 +969,14 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
             <div class="field"><label class="lbl" for="cName">Name</label><input id="cName" autocomplete="name" required></div>
             <div class="field"><label class="lbl" for="cPhone">Phone</label><input id="cPhone" type="tel" autocomplete="tel" required></div>
           </div>
+          <div class="field"><label class="lbl" for="cNote">Anything else? (optional)</label><input id="cNote" maxlength="300"></div>
           <p class="qq__err" id="cErr" aria-live="polite" style="margin:0"></p>
           <button class="btn btn--live" type="submit" style="justify-self:start">Send my quote <span class="arr" aria-hidden="true">→</span></button>
           <p class="rate"><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span><b>4.9</b> <span class="sr">out of 5</span> · 212 Google reviews</span><span class="ex">Example</span></p>
         </form>
         <div class="sent" role="status" tabindex="-1">
           <p class="lbl"><b>●</b> Sent</p>
-          <h4>Sent: we'll call within 1 business hour.</h4>
+          <h4>Sent: we'll call within one business day.</h4>
           <p>This is a concept site, so nothing was actually sent.</p>
           <button type="button" class="qq__again" id="cAgain">Change it or send again</button>
         </div>
@@ -990,7 +1004,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
         <div class="ph sfph rev" data-cap="PHOTO · crew-panel.jpg"><img src="assets/crew-panel.jpg" srcset="assets/m/crew-panel-640.jpg 640w, assets/m/crew-panel-960.jpg 960w, assets/crew-panel.jpg 1440w" sizes="(max-width:600px) 62vw, (max-width:1000px) 81vw, 29vw" alt="An electrician's gloved hands torquing a breaker into an open panel, tester clipped to the bus, warm work-light against a dark basement." loading="lazy" onerror="this.remove()"></div>
       </div>
       <div class="nt" data-rv><p class="lbl"><b>N-01</b></p><h3>Knob-and-tube</h3><p>Common in Ottawa homes built before about 1950: the Glebe, Old Ottawa South, Westboro. Many insurers won't cover it. We replace it room by room.</p></div>
-      <div class="nt" data-rv style="--d:1"><p class="lbl"><b>N-02</b></p><h3>Aluminum wiring</h3><p>Found in some homes from the late '60s and '70s. It can be made safe with approved connectors at every device, without a full rewire.</p></div>
+      <div class="nt" data-rv style="--d:1"><p class="lbl"><b>N-02</b></p><h3>Aluminum wiring</h3><p>Found in some homes from the late '60s and '70s. It can be made safe with approved connectors at every device, without a full rewire. Selling? A check with a written report is $325, usually within three business days.</p></div>
       <div class="nt" data-rv style="--d:2"><p class="lbl"><b>N-03</b></p><h3>100A panels</h3><p>Add an EV charger and a heat pump and a 100A service can run out of room. A load calculation tells us if you need 200A. Rebates may apply to some upgrades.</p></div>
     </div>
   </div>
@@ -1003,7 +1017,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
     <h2 class="h2" id="rvH" data-rv>Lights on in Ottawa.</h2>
     <div class="revs">
       <figure class="rv" data-rv><div class="ph rvph rev" data-cap="PHOTO · job-kanata.jpg"><img src="assets/job-kanata.jpg" srcset="assets/m/job-kanata-640.jpg 640w, assets/m/job-kanata-960.jpg 960w, assets/m/job-kanata-1400.jpg 1400w, assets/job-kanata.jpg 1800w" sizes="(max-width:600px) 62vw, (max-width:1000px) 81vw, 55vw" alt="A new 200A panel with neatly dressed, labelled circuits in a Kanata basement, the door open, a work light on the floor." loading="lazy" onerror="this.remove()"></div><span class="pill">Example review</span><span class="dots" aria-label="5 out of 5, example rating"><i></i><i></i><i></i><i></i><i></i></span><blockquote>“Panel upgrade and EV charger in one day. The inspector came the next week and signed it off without a note.”</blockquote><figcaption><cite>Hannah W. · Kanata</cite></figcaption></figure>
-      <figure class="rv" data-rv style="--d:1"><div class="ph rvph rev" data-cap="PHOTO · job-glebe.jpg"><img src="assets/job-glebe.jpg" srcset="assets/m/job-glebe-640.jpg 640w, assets/m/job-glebe-960.jpg 960w, assets/m/job-glebe-1400.jpg 1400w, assets/job-glebe.jpg 1800w" sizes="(max-width:600px) 62vw, (max-width:1000px) 81vw, 37vw" alt="A Glebe hallway mid-rewire: old knob-and-tube cleats beside new cable, a small neat access hole in the plaster, drop sheet on the floor." loading="lazy" onerror="this.remove()"></div><span class="pill">Example review</span><span class="dots" aria-label="5 out of 5, example rating"><i></i><i></i><i></i><i></i><i></i></span><blockquote>“Our insurer gave us 60 days to get rid of the knob-and-tube. They did it in two weeks with hardly any plaster damage.”</blockquote><figcaption><cite>Sam K. · The Glebe</cite></figcaption></figure>
+      <figure class="rv" data-rv style="--d:1"><div class="ph rvph rev" data-cap="PHOTO · job-glebe.jpg"><img src="assets/job-glebe.jpg" srcset="assets/m/job-glebe-640.jpg 640w, assets/m/job-glebe-960.jpg 960w, assets/m/job-glebe-1400.jpg 1400w, assets/job-glebe.jpg 1800w" sizes="(max-width:600px) 62vw, (max-width:1000px) 81vw, 37vw" alt="A Glebe hallway mid-rewire: old knob-and-tube cleats beside new cable, a small neat access hole in the plaster, drop sheet on the floor." loading="lazy" onerror="this.remove()"></div><span class="pill">Example review</span><span class="dots" aria-label="5 out of 5, example rating"><i></i><i></i><i></i><i></i><i></i></span><blockquote>“Our insurer gave us 60 days to get rid of the knob-and-tube. They did it in two weeks, then patched every hole.”</blockquote><figcaption><cite>Sam K. · The Glebe · photo taken mid-job</cite></figcaption></figure>
       <figure class="rv" data-rv style="--d:2"><div class="ph rvph rev" data-cap="PHOTO · job-orleans.jpg"><img src="assets/job-orleans.jpg" srcset="assets/m/job-orleans-640.jpg 640w, assets/m/job-orleans-960.jpg 960w, assets/m/job-orleans-1400.jpg 1400w, assets/job-orleans.jpg 1800w" sizes="(max-width:600px) 62vw, (max-width:1000px) 81vw, 44vw" alt="An Orléans living room at dusk with new slim LED pot lights glowing warm in a clean white ceiling." loading="lazy" onerror="this.remove()"></div><span class="pill">Example review</span><span class="dots" aria-label="5 out of 5, example rating"><i></i><i></i><i></i><i></i><i></i></span><blockquote>“Twelve pot lights, zero dust on the couch. The quote was the bill.”</blockquote><figcaption><cite>Louis-Philippe R. · Orléans</cite></figcaption></figure>
     </div>
   </div>
@@ -1017,10 +1031,18 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
     <div class="faq">
       <details><summary>Do I really need a permit for this?<i aria-hidden="true"></i></summary><p class="a">For anything beyond replacing a fixture or a switch like-for-like, usually yes. We file the ESA notification, book the inspection and give you the certificate when it passes. It's in every price.</p></details>
       <details><summary>How long will my power be off for a panel upgrade?<i aria-hidden="true"></i></summary><p class="a">Most of a working day. The utility disconnects the service in the morning and reconnects after the new panel passes its inspection. We'll give you the date in advance so you can plan around the fridge.</p></details>
-      <details><summary>Can I get an EV charger without upgrading my panel?<i aria-hidden="true"></i></summary><p class="a">Often, yes. A load calculation tells us. If you're close to the limit, a load management device can share capacity between the charger and the rest of the house instead of a full upgrade.</p></details>
+      <details><summary>Can I get an EV charger without upgrading my panel?<i aria-hidden="true"></i></summary><p class="a">Often, yes. A load calculation tells us. If you're close to the limit, a load management device can share capacity between the charger and the rest of the house instead of a full upgrade. It usually adds $700 to $1,100, against $3,800 or more for a new panel. We're booking installs about two weeks out.</p></details>
       <details><summary>Will you leave holes in my walls?<i aria-hidden="true"></i></summary><p class="a">Small ones, then we patch them. Pot lights and fished wiring mean a few access holes; we patch and prime them so they're ready for your paint.</p></details>
-      <details><summary>Do you come out for emergencies?<i aria-hidden="true"></i></summary><p class="a">We answer from 7am to 9pm, seven days. If something is sparking, smoking or smells like burning, turn the breaker off and call the fire department first, then us.</p></details>
+      <details><summary>Do you come out for emergencies?<i aria-hidden="true"></i></summary><p class="a">We answer from 7am to 9pm, seven days, holidays included. For a burning smell or lost power, we come the same evening. An evening or holiday visit is $245 for the first hour. If something is sparking, smoking or smells like burning, turn the breaker off and call the fire department first, then us.</p></details>
       <details><summary>Are there rebates?<i aria-hidden="true"></i></summary><p class="a">Some upgrades tied to heat pumps or EV charging may qualify for rebates, depending on the program running at the time. We'll point you to what's current; we don't promise amounts.</p></details>
+      <details><summary>My insurer gave me a deadline for knob-and-tube. Can you make it?<i aria-hidden="true"></i></summary><p class="a">Usually, yes. A whole home takes 1 to 3 weeks, and we start insurance jobs within about 3 weeks. We give you a letter with the dates for your insurer, then the ESA certificate when it's done. You can stay in the house, and we work one floor at a time.</p></details>
+      <details><summary>Is my job too small?<i aria-hidden="true"></i></summary><p class="a">No. Hanging a ceiling fan is $185 and changing a dimmer is $95, when there's already wiring and you have the fan. The smallest visit is $145 plus HST, so save up a few small jobs for one trip.</p></details>
+      <details><summary>I live in a condo. Can I get a charger in the shared garage?<i aria-hidden="true"></i></summary><p class="a">Often, yes. The condo board has to approve it first. We visit the garage, then write the drawing, load numbers and insurance papers the board asks for. Most condo chargers cost $2,500 to $5,500, depending on the distance to your meter.</p></details>
+      <details><summary>Do you work with my own contractor?<i aria-hidden="true"></i></summary><p class="a">Yes. You get one electrician as your contact, and that person talks to your contractor about dates, rough-in and inspection. You approve every change in writing, with its price. We bill you or your contractor, whichever you prefer. One kitchen usually runs $1,800 to $3,600, with pot lights extra.</p></details>
+      <details><summary>How do I keep power on in an ice storm?<i aria-hidden="true"></i></summary><p class="a">A portable generator with an interlock is the cheapest way, from $900 plus the generator. An automatic standby generator on gas usually costs $9,000 to $14,000 installed. A battery that runs the furnace, fridge and lights starts at about $8,000.</p></details>
+      <details><summary>I need a check or a letter for a house sale. How fast?<i aria-hidden="true"></i></summary><p class="a">Usually within three business days. We check the panel and a sample of outlets, look for aluminum or knob-and-tube wiring, and send a written report with photos. It's $325 plus HST. It's our report, not an ESA certificate.</p></details>
+      <details><summary>Can you pull a permit for wiring I do myself?<i aria-hidden="true"></i></summary><p class="a">No. We can only put our name on work we did. Homeowners can file their own notification with the Electrical Safety Authority.</p></details>
+      <details><summary>How do payments work?<i aria-hidden="true"></i></summary><p class="a">Small jobs are paid when they're done, by card, e-Transfer or cash. Over $2,000, it's 25% to book, 50% when the wiring is in and 25% after the inspection passes. Monthly payments are available through a lender, if you're approved.</p></details>
     </div>
   </div>
 </section>
@@ -1080,7 +1102,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
       <p class="sig" data-rv style="--d:2"><b>Dave R.</b><span class="lbl">Owner · Master electrician</span><span class="ex">Example</span></p>
       <div class="crew" data-rv style="--d:3">
         <div class="ph rev" data-cap="PHOTO · crew-panel.jpg"><img src="assets/crew-panel.jpg" srcset="assets/m/crew-panel-640.jpg 640w, assets/m/crew-panel-960.jpg 960w, assets/crew-panel.jpg 1440w" sizes="(max-width:600px) 62vw, (max-width:1000px) 81vw, 29vw" alt="A Brightwire electrician seating a breaker in an open panel under a work light." loading="lazy" onerror="this.remove()"></div>
-        <div><p>Four licensed electricians and two apprentices. Same faces from the quote to the inspection.</p><p class="lbl">Booking about two weeks out <span class="ex">Example</span></p></div>
+        <div><p>Four licensed electricians and two apprentices. Same faces from the quote to the inspection.</p><p class="lbl">Installs: about two weeks out. Repairs and checks: within three business days <span class="ex">Example</span></p></div>
       </div>
     </div>
   </div>
@@ -1358,7 +1380,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
   /* ================= QUOTE BUILDER ================= */
   const ticks = $('#gTicks');
   for (let i = 0; i <= 10; i++) { const a = Math.PI + i / 10 * Math.PI, r1 = 90, r2 = i % 5 ? 82 : 76; mk('line', { x1: 120 + Math.cos(a) * r1, y1: 120 + Math.sin(a) * r1, x2: 120 + Math.cos(a) * r2, y2: 120 + Math.sin(a) * r2, class: i % 5 ? 'tk' : 'tk big' }, ticks); }
-  const cnt = { pots: 8, reno: 2 };
+  const cnt = { pots: 8, outs: 3, reno: 2 };
   const KT = { s: [12000, 18000], m: [16000, 26000], l: [24000, 36000] };
   // round once, before adding, so the lines always add up to the total shown
   const rd = n => n < 1000 ? n : Math.round(n / 100) * 100;
@@ -1380,15 +1402,16 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
     if ($('#qPanel').checked) { lines.push(['Panel upgrade 100A → 200A', 3800, 6500]); }
     if ($('#qEv').checked) { const extra = Math.max(0, dist - 15); lines.push([`EV charger · ${dist} ft run`, 1100 + extra * 14, 1700 + extra * 22]); }
     if ($('#qPots').checked) { lines.push([`${cnt.pots} pot lights`, cnt.pots * 165, cnt.pots * 245]); }
+    if ($('#qOuts').checked) { lines.push([`${cnt.outs} extra outlet${cnt.outs > 1 ? 's' : ''}`, cnt.outs * 160, cnt.outs * 240]); }
     if ($('#qKt').checked) { const s = $('#qKtSize').value; lines.push(['Knob-and-tube replacement', KT[s][0], KT[s][1]]); }
     if ($('#qReno').checked) { lines.push([`Renovation wiring · ${cnt.reno} room${cnt.reno > 1 ? 's' : ''}`, cnt.reno * 1800, cnt.reno * 3600]); }
     lines.forEach(l => { l[1] = rd(l[1]); l[2] = rd(l[2]); lo += l[1]; hi += l[2]; });
     lo = rd(lo); hi = rd(hi);
-    [['pots', 40], ['reno', 8]].forEach(([k, mx]) => $$(`[data-step=${k}]`).forEach(b => b.setAttribute('aria-disabled', cnt[k] === (b.dataset.d < 0 ? 1 : mx) && $(`[data-q=${k}] .tg input`).checked)));
+    [['pots', 40], ['outs', 20], ['reno', 8]].forEach(([k, mx]) => $$(`[data-step=${k}]`).forEach(b => b.setAttribute('aria-disabled', cnt[k] === (b.dataset.d < 0 ? 1 : mx) && $(`[data-q=${k}] .tg input`).checked)));
     $('#qOut').classList.remove('is-sent'); $('#cErr').textContent = '';
     $('#qLines').innerHTML = lines.length ? lines.map(l => `<li><span>${l[0]}</span><span>${k$(l[1])}–${k$(l[2])}</span></li>`).join('') : '<li class="none"><span>No circuits on yet</span><span>—</span></li>';
     $('#qTotal').classList.toggle('empty', !lines.length);
-    $('#qTotal').innerHTML = lines.length ? `${k$(lo)} – ${k$(hi)}<small>CAD before tax · ballpark · ESA included</small>` : 'Switch something on<small>CAD before tax · ballpark</small>';
+    $('#qTotal').innerHTML = lines.length ? `${k$(lo)} – ${k$(hi)}<small>CAD before tax · ballpark · ESA included</small><small>With HST: ${k$(Math.round(lo*1.13))} – ${k$(Math.round(hi*1.13))}</small>` : 'Switch something on<small>CAD before tax · ballpark</small>';
     gt = lines.length ? clamp(((lo + hi) / 2) / 50000, 0.02, 1) : 0;
     if (motion) { if (!gRaf) gRaf = requestAnimationFrame(gTick); } else { gv = gt; gvel = 0; gTick(); }
   }
@@ -1397,7 +1420,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
   $$('.qrow').forEach(row => row.addEventListener('click', e => { if (e.target.closest('.tg, .step, .sel, .sub')) return; const t = $('.tg input', row); t.checked = !t.checked; quote(); }));
   $('#qKtSize').addEventListener('change', () => { $('#qKt').checked = true; quote(); });
   $$('[data-step]').forEach(b => b.addEventListener('click', () => {
-    const k = b.dataset.step, lim = k === 'pots' ? [1, 40] : [1, 8];
+    const k = b.dataset.step, lim = [1, { pots: 40, outs: 20, reno: 8 }[k]];
     cnt[k] = clamp(cnt[k] + +b.dataset.d, lim[0], lim[1]);
     $('#' + k + 'N').textContent = cnt[k];
     const row = b.closest('.qrow'), tg = row.querySelector('.tg input'); if (!tg.checked) tg.checked = true;
@@ -1434,6 +1457,7 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
     const y = Math.max(0, b.top + scrollY - Math.min(110, innerHeight * 0.2));
     if (lenis) lenis.scrollTo(y, { duration: 0.6 }); else scrollTo({ top: y, behavior: RM ? 'auto' : 'smooth' });
   }
+  const QP = { 'Panel upgrade': 'A 100A to 200A panel usually costs $3,800 to $6,500.', 'EV charger': 'A charger circuit usually costs $1,100 to $1,900, plus the charger.', 'Pot lights': 'Pot lights start at $165 each.', 'Knob-and-tube': 'A whole-home rewire starts at $12,000.', "Something's not working": 'The first hour is $145.', 'Backup power': 'A generator interlock starts at $900, an automatic generator at $9,000.', 'Renovation': 'Renovation wiring starts at $1,800 per room.', 'Small job or other': 'The smallest visit is $145. A house sale check with a report is $325.' };
   function showStep(n, focus, auto) {
     const prev = qs; qs = n;
     clearTimeout(advT); clearTimeout(focT); stepAt = performance.now(); autoStep = !!auto;
@@ -1441,7 +1465,8 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
     setCounter(n);
     qqBack.setAttribute('aria-hidden', n === 1); qqBack.tabIndex = n === 1 ? -1 : 0;
     $('#qqGoT').textContent = n === 3 ? 'Send it' : 'Continue';
-    qqErr.textContent = '';
+    qqErr.innerHTML = n === 2 && val('job') === "Something's not working" ? 'Burning smell or heat? Switch that breaker off, then call <a href="tel:+16135550118">(613) 555-0118</a>. Smoke or sparks: 911.' : '';
+    if (n === 3)$('#qqP').textContent = (QP[val('job')] || 'You get a written price before any work starts.') + (val('job') === "Something's not working" ? ' We call back within the hour, 7am to 9pm.' : ' Before HST. We call back within one business day.');
     if (focus) {
       const f = steps[n - 1];
       const t = f.querySelector('input:checked') || f.querySelector('input');
@@ -1500,13 +1525,14 @@ footer{border-top:1px solid var(--hair);padding:36px var(--pad) 110px;color:var(
     const urgent = job === "Something's not working";
     $('#qqThanks').textContent = `Got it, ${name.charAt(0).toUpperCase() + name.slice(1)}.`;
     const next = [
-      urgent ? 'We\'ll call you within the hour from <a href="tel:+16135550118">(613) 555-0118</a>.' : 'Dave or someone on the crew will call you today from <a href="tel:+16135550118">(613) 555-0118</a>.',
+      urgent ? 'We\'ll call you within the hour, 7am to 9pm, from <a href="tel:+16135550118">(613) 555-0118</a>.' : 'Dave or someone on the crew will call you within one business day from <a href="tel:+16135550118">(613) 555-0118</a>.',
       job === 'EV charger' ? 'Have two photos ready: your panel with the door open, and where you park.' : 'Have a photo of your panel with the door open ready. It\'s often all we need to price it.',
-      'Your written price follows within one business day, ESA permit included.'
+      'Your written price follows one business day after that, ESA permit included.'
     ];
     $('#qqNext').innerHTML = next.map(l => `<li><span>${l}</span></li>`).join('') + (urgent ? '<li class="qq__urgent" style="display:block">If anything is warm, buzzing or smells like burning, switch that breaker off now. Smoke or sparks: call 911 first.</li>' : '');
     const rows = [['Job', job === 'Other' ? 'Something else' : job], ['Panel', panel], ['Timing', when], ['Area', where]];
     if (email) rows.push(['Email', email]);
+    if ($('#qqNote').value.trim()) rows.push(['Notes', $('#qqNote').value.trim()]);
     $('#qqRecap').innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('');
     qDone = true;
     $('#qqN').textContent = '03'; $('#qqBar').style.setProperty('--p', '100%');

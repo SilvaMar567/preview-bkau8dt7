@@ -536,6 +536,8 @@ body{background:var(--tone,#EFE7DA);transition:background-color .7s var(--ease)}
 .area h2 em{color:#F0B07E}
 .a-check{display:grid;gap:12px}
 .a-check label{color:#C3C8AF}
+.a-head>*{min-width:0}
+@media (max-width:350px){.a-head{grid-template-columns:minmax(0,1fr)!important}#areaTitle{font-size:34px}.a-check{grid-template-columns:minmax(0,1fr)!important}.a-check *{min-width:0}}
 .a-row{display:flex;gap:10px;align-items:stretch}
 .a-row input{flex:1;min-width:0;border:0;border-bottom:1px solid rgba(238,232,216,.55);background:transparent;color:#EEE8D8;padding:10px 0;font-size:17px;border-radius:0}
 .a-row input::placeholder{color:rgba(238,232,216,.45)}
@@ -792,11 +794,12 @@ body{background:var(--tone,#EFE7DA);transition:background-color .7s var(--ease)}
                 <button type="button" class="qchip" aria-pressed="false" data-v="Fence">Fence</button>
                 <button type="button" class="qchip" aria-pressed="false" data-v="Deck + fence">Deck + fence</button>
                 <button type="button" class="qchip" aria-pressed="false" data-v="Repair">Repair</button>
+                <button type="button" class="qchip" aria-pressed="false" data-v="Ramp or other">Ramp or other</button>
               </div>
               <p class="qc-msg" aria-live="polite"></p>
             </fieldset>
             <fieldset class="qc-step" data-step="2" hidden>
-              <legend class="qc-q" tabindex="-1">How big, and in what?</legend>
+              <legend class="qc-q" id="qT2" tabindex="-1">How big, and in what?</legend>
               <p class="qc-sub mono" id="qSizeL">Deck size</p>
               <div class="qc-chips" data-name="size" role="group" aria-labelledby="qSizeL"></div>
               <p class="qc-sub mono" id="qMatL">Material</p>
@@ -805,11 +808,13 @@ body{background:var(--tone,#EFE7DA);transition:background-color .7s var(--ease)}
             </fieldset>
             <fieldset class="qc-step" data-step="3" hidden>
               <legend class="qc-q" tabindex="-1">Where do we send it?</legend>
+              <p id="qP" style="margin:0 0 14px;font-size:14px;line-height:1.45;color:var(--muted)"></p>
               <div class="qc-fields">
                 <div class="qc-f"><label for="qName">First name</label><input id="qName" name="name" autocomplete="given-name" autocapitalize="words" enterkeyhint="next" aria-describedby="qNameE"><span class="qc-err" id="qNameE" aria-live="polite"></span></div>
                 <div class="qc-f"><label for="qArea">Postal code or area</label><input id="qArea" name="area" autocomplete="postal-code" autocapitalize="characters" placeholder="K2S or Kanata" enterkeyhint="next" aria-describedby="qAreaE"><span class="qc-err" id="qAreaE" aria-live="polite"></span></div>
                 <div class="qc-f full"><label for="qPhone">Phone</label><input id="qPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="613 555 0123" enterkeyhint="next" aria-describedby="qPhoneE"><span class="qc-err" id="qPhoneE" aria-live="polite"></span></div>
                 <div class="qc-f full"><label for="qEmail">Email <small>(optional)</small></label><input id="qEmail" name="email" type="email" inputmode="email" autocomplete="email" enterkeyhint="send" aria-describedby="qEmailE"><span class="qc-err" id="qEmailE" aria-live="polite"></span></div>
+                <div class="qc-f full"><label for="qNote">Anything else? <small>(optional)</small></label><input id="qNote" name="note" maxlength="300" placeholder="Pool, dog, condo rules"></div>
               </div>
             </fieldset>
           </div>
@@ -938,10 +943,10 @@ body{background:var(--tone,#EFE7DA);transition:background-color .7s var(--ease)}
           <div class="price">
             <span class="mono" style="color:var(--muted)">Ballpark, installed, with permit</span>
             <span class="num" id="rPrice">$12,900 – $18,200</span>
-            <small>Plus HST. Final price is fixed in writing after we measure.</small>
+            <small><span id="rTax"></span>Final price is fixed in writing after we measure.</small>
           </div>
           <div class="cta-pair" id="toStep2Row">
-            <button class="pill solid" type="button" id="toStep2" style="cursor:pointer">Send me this plan <span class="ar">→</span></button>
+            <button class="pill solid" type="button" id="toStep2" style="cursor:pointer">Get this deck measured <span class="ar">→</span></button>
             <p class="rvl"><span class="sr">Rated </span><b>4.9</b><span class="stars" aria-hidden="true">★★★★★</span><span>212 Google reviews</span><span class="tag">Example</span></p>
           </div>
           <form class="step2" id="deckForm" novalidate>
@@ -949,9 +954,10 @@ body{background:var(--tone,#EFE7DA);transition:background-color .7s var(--ease)}
             <div class="field"><label for="dp">Phone</label><input id="dp" name="phone" type="tel" autocomplete="tel" required aria-describedby="dpE"><span class="qc-err" id="dpE" aria-live="polite"></span></div>
             <div class="field"><label for="dh">Neighbourhood</label>
               <select id="dh" name="hood"><option>Westboro</option><option>The Glebe</option><option>Kanata</option><option>Orléans</option><option>Barrhaven</option><option>Stittsville</option><option>Nepean</option><option>Manotick</option><option>Alta Vista</option><option>Other</option></select></div>
+            <p style="margin:0;font-size:14px;line-height:1.45;color:var(--muted)">Ben calls within one business day to book a free 45-minute measure. Your plan comes with us.</p>
             <button class="pill" type="submit" style="justify-self:start;cursor:pointer;background:none">Book a free measure <span class="ar">→</span></button>
           </form>
-          <div class="sent" id="deckSent" role="status"><span class="mono">Sent</span><b>We'll call within 1 business hour.</b><span id="deckSummary" style="color:var(--muted);font-size:14px"></span></div>
+          <div class="sent" id="deckSent" role="status"><span class="mono">Sent</span><b>We'll call within one business day.</b><span id="deckSummary" style="color:var(--muted);font-size:14px"></span></div>
         </div>
       </div>
     </div>
@@ -972,7 +978,7 @@ body{background:var(--tone,#EFE7DA);transition:background-color .7s var(--ease)}
         <table class="cmp">
           <thead><tr><th scope="col"><span class="sr">Question</span></th><th scope="col"><span class="chip chip-cedar"><i></i>Cedar</span></th><th scope="col"><span class="chip chip-comp"><i></i>Composite</span></th></tr></thead>
           <tbody>
-            <tr><th scope="row">Upfront</th><td><b>Lower.</b> Roughly $52–72 per sq ft installed.</td><td><b>Higher.</b> Roughly $82–112 per sq ft installed.</td></tr>
+            <tr><th scope="row">Upfront</th><td><b>Lower.</b> Roughly $52–72 per sq ft, plus railing, stairs and permit.</td><td><b>Higher.</b> Roughly $82–112 per sq ft, plus railing, stairs and permit.</td></tr>
             <tr><th scope="row">Upkeep</th><td>Wash and re-stain every 2–3 years, or let it silver.</td><td>Wash it in spring. No stain, no sanding.</td></tr>
             <tr><th scope="row">July, bare feet</th><td>Stays comfortable in full sun.</td><td>Darker colours get hot. Pick a light one for a south deck.</td></tr>
             <tr><th scope="row">Year ten</th><td>Some checking and a few boards to swap. Character, if you like that.</td><td>Looks close to new. Some fading in the first year, then it settles.</td></tr>
@@ -1040,7 +1046,7 @@ body{background:var(--tone,#EFE7DA);transition:background-color .7s var(--ease)}
       <div>
         <p class="eyebrow mono" data-r>04 — Fences</p>
         <h2 id="fenceTitle" style="margin-top:22px"><span class="ln" data-l><span>Good fences,</span></span><span class="ln" data-l><span><em>quick</em> quote.</span></span></h2>
-        <p class="lead" data-r style="margin-top:24px">Posts set in concrete below the frost line, every 8 feet. Pick a style and the length of your property line.</p>
+        <p class="lead" data-r style="margin-top:24px">Posts set in concrete below the frost line, every 8 feet. Pick a style and the length of your property line. Pool fences, storm repairs and one fence split between two neighbours are fine too. <a href="#faq" style="text-decoration:underline">See how each works</a>.</p>
         <div class="f-tool" data-r style="--d:.1s">
           <fieldset style="border:0;padding:0;margin:0">
             <legend class="mono" style="color:var(--muted);margin-bottom:12px">Style</legend>
@@ -1126,7 +1132,7 @@ body{background:var(--tone,#EFE7DA);transition:background-color .7s var(--ease)}
     <div class="p-track" id="pTrack">
       <div class="p-line" aria-hidden="true"><i></i></div>
       <div class="p-step" data-r><span class="n">01</span><h3>Measure</h3><p>We walk the yard with you, check grade and drainage, and take the photos for the drawing.</p><span class="mono">45 min · free</span></div>
-      <div class="p-step" data-r style="--d:.08s"><span class="n">02</span><h3>Drawing + price</h3><p>A scaled plan and one fixed price in writing. Change it as many times as you like before you sign.</p><span class="mono">Within 5 business days</span></div>
+      <div class="p-step" data-r style="--d:.08s"><span class="n">02</span><h3>Drawing + price</h3><p>A scaled plan and one fixed price in writing. Change it as many times as you like before you sign. Then 10% books your dates.</p><span class="mono">Within 5 business days</span></div>
       <div class="p-step" data-r style="--d:.16s"><span class="n">03</span><h3>Permit</h3><p>If your deck needs a City of Ottawa permit, we prepare the drawings and pull it.</p><span class="mono">Usually 2–4 weeks</span></div>
       <div class="p-step" data-r style="--d:.24s"><span class="n">04</span><h3>Footings + frame</h3><p>Footings to 4 ft below grade, so frost can't lift them. Then the frame, square and level.</p><span class="mono">Day 1–2</span></div>
       <div class="p-step" data-r style="--d:.32s"><span class="n">05</span><h3>Boards + walk</h3><p>Boards, stairs and rail. We walk the finished deck with you and leave a care sheet for each season.</p><span class="mono">Day 3–6</span></div>
@@ -1169,9 +1175,17 @@ body{background:var(--tone,#EFE7DA);transition:background-color .7s var(--ease)}
       <details><summary>Do I need a permit for my deck?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Often, yes. In Ottawa a deck usually needs a building permit once it's more than about 24 inches off the ground, and the rules change if it's attached to the house. We check your lot, draw it to code and pull the permit for you.</p></div></details>
       <details><summary>Why do footings go 4 feet down?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Frost in Ottawa reaches about 4 feet. A footing that stops above that gets pushed up when the ground freezes and drops when it thaws. That is why decks go out of level. Ours sit below it.</p></div></details>
       <details><summary>How long does a build take?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Most decks take 3 to 6 working days once the permit is in hand. Fences usually take 1 to 3 days. Weather is the only thing that moves the date.</p></div></details>
-      <details><summary>When should I book?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Book the measure in winter or early spring. Permits take a few weeks, and June fills up fast. Fences can go in any time the ground isn't frozen.</p></div></details>
+      <details><summary>When should I book?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Book the measure in winter or early spring. Permits take a few weeks, and June fills up fast. New fences go in any time the ground isn't frozen. A fence that blew down in winter gets braced or a temporary panel within three business days.</p></div></details>
       <details><summary>Can you build over my old deck's footings?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Sometimes. If they are deep enough and sized for the new load, we reuse them and pass the savings on. If not, we'll show you why before we pour new ones.</p></div></details>
       <details><summary>What does the price include?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Drawings, permit, materials, footings, labour, hidden fasteners on composite, and haul-away of the old deck. It does not include HST, electrical for lights, or landscaping repairs beyond the work area.</p></div></details>
+      <details><summary>Is a small repair worth calling about?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Yes. Loose steps, a wobbly railing or a few soft boards usually cost $350 to $1,500, and the smallest visit is $250. A loose railing or stair goes to the front of the line, and we make it safe on the first visit.</p></div></details>
+      <details><summary>My fence blew down. How fast can you come?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Usually within three business days to brace it or put up a temporary panel, from $250. New posts go in once the ground thaws, or sooner with a core drill if it can't wait. A section with two new posts usually costs $900 to $1,600.</p></div></details>
+      <details><summary>Can my neighbour and I split a fence?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Yes. We write one quote with two shares, and each of you signs and pays your own part. Agree on the style and the line first. If you don't know where the line is, a survey settles it before we dig.</p></div></details>
+      <details><summary>Do you build pool fences?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Yes. Ottawa needs a permit and an approved fence before a pool is filled. We build to the city's rules on height, gaps and a self-closing, locking gate, and we meet the inspector. Pool-rated aluminium usually runs $75 to $105 a foot.</p></div></details>
+      <details><summary>My townhouse has a condo board. Can you help?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Yes. We prepare the drawing, the materials list and our insurance papers for your board. We don't order anything until you have their approval in writing, and the drawing costs nothing if they say no.</p></div></details>
+      <details><summary>Can you build a ramp or a step-free deck?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Yes. We build ramps at 1 foot of length for every inch of height, with a flat landing at the door, handrails and boards laid so wheels roll smoothly. A wood ramp usually costs $4,000 to $9,000. We measure with the person who will use it, if they'd like to be there.</p></div></details>
+      <details><summary>How do deposits and payments work?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>You pay 10% to book, 40% when the materials arrive, 40% when the frame is up and 10% after the final walk. Every payment is written in the contract. Monthly payments are available through a lender, if you're approved.</p></div></details>
+      <details><summary>Do you sell boards on their own?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>No, we only supply wood for the decks and fences we build. A lumber yard will give you a better price.</p></div></details>
     </div>
   </div>
 </section>
@@ -1490,6 +1504,7 @@ function computePrice(){
   var m=P[st.mat], rr=P.rail[st.rail], sr=P.stairs[st.mat];
   target.lo = Math.floor((area*m[0]+rl*rr[0]+sr[0]+P.permit[0])/100)*100;
   target.hi = Math.ceil((area*m[1]+rl*rr[1]+sr[1]+P.permit[1])/100)*100;
+  $('#rTax').textContent = 'With HST: '+money(Math.round(target.lo*1.13/100)*100)+' – '+money(Math.round(target.hi*1.13/100)*100)+'. ';
   $('#rArea').textContent = area;
   $('#rRail').textContent = rl;
   $('#rBoards').textContent = Math.ceil(D*12/5.75)+' rows';
@@ -1568,7 +1583,7 @@ function fenceQuote(){
   fTarget.lo = Math.floor((fence.len*p[0]*k + fence.gates*600)/100)*100;
   fTarget.hi = Math.ceil((fence.len*p[1]*k + fence.gates*900)/100)*100;
   var postsN = Math.ceil(fence.len/8)+1;
-  $('#fNote').textContent = postsN+' posts · '+fence.gates+(fence.gates===1?' gate':' gates')+' · locates called before we dig';
+  $('#fNote').textContent = postsN+' posts · '+fence.gates+(fence.gates===1?' gate':' gates')+' · with HST '+money(Math.round(fTarget.lo*1.13/100)*100)+' – '+money(Math.round(fTarget.hi*1.13/100)*100);
   $('#fLenOut').textContent = fence.len+' ft';
   $('#gMinus').setAttribute('aria-disabled', fence.gates===0); $('#gPlus').setAttribute('aria-disabled', fence.gates===3);
   var r=$('#fLen'); r.style.setProperty('--p', ((fence.len-16)/(320-16)*100)+'%');
@@ -1625,17 +1640,20 @@ var qc=$('#quote'), qForm=$('#qcForm'), qSteps=$$('.qc-step',qc), qBack=$('#qcBa
 var Q={step:1, job:'', size:'', mat:'', done:false}, qcVis=false;
 var QOPT={
   deck:{sizeL:'Deck size', size:[['Small','under 150 sq ft'],['Medium','150–400 sq ft'],['Large','400+ sq ft']], mat:[['Cedar'],['Composite'],['Not sure']]},
-  fence:{sizeL:'Fence length', size:[['Short','under 60 ft'],['Medium','60–150 ft'],['Long','150 ft +']], mat:[['Cedar'],['Black aluminium'],['Not sure']]}
+  fence:{sizeL:'Fence length', size:[['Short','under 60 ft'],['Medium','60–150 ft'],['Long','150 ft +']], mat:[['Cedar'],['Black aluminium'],['Not sure']]},
+  repair:{sizeL:'What needs fixing', size:[['Steps or railing'],['Soft boards'],['Fence down']], matL:'How soon', mat:[['As soon as you can'],['This spring']]}
 };
+var QP={'New deck':'A 16 by 12 foot deck with stairs and permit usually costs $12,900 in cedar to $28,800 in composite.','Replace a deck':'A 16 by 12 foot deck usually costs $12,900 in cedar to $28,800 in composite, with the old deck taken away.','Fence':'A cedar fence usually costs $60 to $100 a foot installed.','Deck + fence':'A 16 by 12 foot deck usually costs $12,900 to $28,800, a fence $60 to $100 a foot.','Repair':'Most repairs cost $350 to $1,500. The smallest visit is $250.','Ramp or other':'A wood ramp usually costs $4,000 to $9,000 installed.'};
+function qOpt(){ return QOPT[Q.job==='Repair'?'repair':qKind()]; }
 var qCount=$('#qcCount'), qCount0=qCount.innerHTML;
 function qKind(){ return Q.job==='Fence' ? 'fence' : 'deck'; }
 function qVal(o){ return o[0]+(o[1]?' · '+o[1]:''); }
 function qChip(o,sel){ var v=qVal(o); return '<button type="button" class="qchip" aria-pressed="'+(sel===v)+'" data-v="'+esc(v)+'">'+esc(o[0])+(o[1]?' <small>'+esc(o[1])+'</small>':'')+'</button>'; }
 function qFill2(){
-  var k=QOPT[qKind()];
+  var k=qOpt();
   if(k.size.map(qVal).indexOf(Q.size)<0) Q.size='';
   if(k.mat.map(qVal).indexOf(Q.mat)<0) Q.mat='';
-  $('#qSizeL').textContent=k.sizeL;
+  $('#qT2').textContent=Q.job==='Repair'?'What happened?':'How big, and in what?'; $('#qSizeL').textContent=k.sizeL; $('#qMatL').textContent=k.matL||'Material';
   $('[data-name="size"]',qc).innerHTML=k.size.map(function(o){return qChip(o,Q.size)}).join('');
   $('[data-name="mat"]',qc).innerHTML=k.mat.map(function(o){return qChip(o,Q.mat)}).join('');
 }
@@ -1701,7 +1719,8 @@ qForm.addEventListener('submit', function(e){
   var s=qSteps[Q.step-1], msg=$('.qc-msg',s);
   if(Q.step===1){ if(!Q.job){ msg.textContent='Pick the closest one. We\u2019ll sort out the details on the phone.'; qFocusStep(); return; } qShow(2); return; }
   if(Q.step===2){
-    if(!Q.size || !Q.mat){ msg.textContent = !Q.size ? 'Pick a rough size. A guess is fine.' : 'Pick a material, or \u201cNot sure\u201d.'; var g=$(!Q.size?'[data-name="size"] .qchip':'[data-name="mat"] .qchip',s); if(g) g.focus(); return; }
+    if(!Q.size || !Q.mat){ msg.textContent = !Q.size ? (Q.job==='Repair' ? 'Pick the closest one.' : 'Pick a rough size. A guess is fine.') : (Q.job==='Repair' ? 'Pick a timing.' : 'Pick a material, or \u201cNot sure\u201d.'); var g=$(!Q.size?'[data-name="size"] .qchip':'[data-name="mat"] .qchip',s); if(g) g.focus(); return; }
+    $('#qP').textContent=QP[Q.job]+' Before HST. Ben calls within one business day. The measure is free.';
     q3At=performance.now(); qShow(3); return;
   }
   var first=null; QORDER.forEach(function(k){ if(!qCheck(k) && !first) first=QF[k]; });
@@ -1723,14 +1742,15 @@ function qFinish(){
   $('#qdName').textContent=nm;
   $('#qdRef').textContent='CR-'+(2400+Math.floor(Math.random()*480));
   var k=qKind(), L=[];
-  L.push('Ben will call you today from <a href="tel:+16135550143">(613) 555-0143</a> to book a free '+(k==='fence'?'walk of your property line.':'45-minute measure.'));
+  L.push('Ben will call you within one business day from <a href="tel:+16135550143">(613) 555-0143</a> to book a free '+(k==='fence'?'walk of your property line.':'45-minute measure.'));
   if(Q.job==='Repair') L.push('Until we\u2019ve seen it, keep people off any soft boards or loose railing.');
   else if(k==='fence') L.push('If you know where your survey pins are, great. We call in the locates before anyone digs.');
   else L.push('On the visit we check the grade, mark frost-safe footing spots and take the photos for your drawing.');
   L.push('Have photos of the yard? Send two to <a href="mailto:hello@cedarandrail.example">hello@cedarandrail.example</a>: one from the back door, one from the far corner.');
   $('#qdNext').innerHTML=L.map(function(l){return '<li>'+l+'</li>'}).join('');
-  var rows=[['Job',Q.job],[k==='fence'?'Length':'Size',Q.size],['Material',Q.mat],['Where',QF.area.value.trim()],['Call',fmtPhone(QF.phone.value)]];
+  var rows=[['Job',Q.job],[Q.job==='Repair'?'Fix':k==='fence'?'Length':'Size',Q.size],[Q.job==='Repair'?'Timing':'Material',Q.mat],['Where',QF.area.value.trim()],['Call',fmtPhone(QF.phone.value)]];
   if(QF.email.value.trim()) rows.push(['Email',QF.email.value.trim()]);
+  if($('#qNote').value.trim()) rows.push(['Notes',$('#qNote').value.trim()]);
   $('#qdRecap').innerHTML=rows.map(function(r){return '<dt>'+esc(r[0])+'</dt><dd>'+esc(r[1])+'</dd>'}).join('');
   qForm.hidden=true; qDone.hidden=false; qChrome();
   qCount.innerHTML='<b>Sent</b>';
